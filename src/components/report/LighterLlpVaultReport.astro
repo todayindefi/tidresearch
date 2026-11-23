@@ -1,0 +1,27 @@
+---
+import RiskBadge from "./RiskBadge.astro";
+const { data: v } = Astro.props;
+---
+<article class="container-page py-12" data-vault-report={v.slug} data-category="perp-lp" data-identity-kind={v.identity_kind} data-pool-id={v.pool_id} data-canonical-asset-id={v.canonical_asset_id} data-assessment-version={v.assessment_version} data-evidence-version={v.evidence_version} data-score-status={v.score_status} data-source-content-sha256={v.source_content_sha256} data-source-payload-sha256={v.source_payload_sha256}>
+  <nav aria-label="Vault navigation" class="mb-6"><a class="text-sm text-primary" href="/vaults/">← Vault reports</a></nav>
+  <div class="grid lg:grid-cols-[minmax(0,1fr)_280px] gap-10">
+    <div class="prose-report min-w-0 [overflow-wrap:anywhere]"><slot /></div>
+    <aside class="min-w-0 bg-card border border-border p-6 space-y-6 lg:sticky lg:top-28 lg:self-start [overflow-wrap:anywhere]" aria-label="Vault score and identity">
+      <div><div class="eyebrow mb-2">Overall vault score</div><RiskBadge score={v.overall_score} size="lg" /><p class="text-sm text-muted-foreground mt-2">Completed scoped assessment<br />Scale 0–10 · higher is safer</p></div>
+      <dl class="text-sm space-y-4">
+        <div><dt class="eyebrow mb-1">Identity</dt><dd>Lighter Core native exchange-ledger pool<br /><code>{v.pool_id}</code></dd></div>
+        <div><dt class="eyebrow mb-1">Canonical asset</dt><dd><code>{v.canonical_asset_id}</code></dd></div>
+        <div><dt class="eyebrow mb-1">Denomination</dt><dd>{v.denomination}</dd></div>
+        <div><dt class="eyebrow mb-1">Assessment date</dt><dd>{v.score_assessed.toISOString().slice(0,10)}<br /><span class="text-muted-foreground">Not an observation timestamp</span></dd></div>
+        <div><dt class="eyebrow mb-1">Native pool observation</dt><dd>Timestamp and block unavailable</dd></div>
+        <div><dt class="eyebrow mb-1">Accounting NAV / free exit cash</dt><dd>Unavailable · not zero</dd></div>
+      </dl>
+      <a class="block text-primary text-sm" href="/vaults/methodology/">Vault methodology →</a>
+    </aside>
+  </div>
+</article>
+
+<style>
+  article :global(.eyebrow), article :global(.text-muted-foreground) { color: #b7bdc9; }
+  article :global(a.text-primary) { color: #ff6675; }
+</style>

@@ -372,7 +372,7 @@ const protocolReport = z.object({
   fork_of: z.string().optional(),
 });
 
-const vaultReport = z.object({
+const erc20VaultReport = z.object({
   vault: z.string(), symbol: z.string(), slug: z.string(),
   protocol: z.string(), chain: z.string(),
   vault_address: z.string().regex(/^0x[0-9a-fA-F]{40}$/),
@@ -385,6 +385,26 @@ const vaultReport = z.object({
   overall_score: score.optional(),
   published: z.boolean().default(true), production: z.boolean().default(false),
 });
+
+// Exact native LLP assessment: unknown observations remain null, never synthetic ERC-4626 data.
+const lighterLlpVaultReport = z.object({
+  vault: z.literal("Lighter Core LLP"), symbol: z.literal("LLP"), slug: z.literal("lighter-llp"),
+  protocol: z.literal("Lighter"), category: z.literal("perp-lp"),
+  identity_kind: z.literal("exchange-ledger"), chain: z.literal("lighter"),
+  chain_id: z.literal("lighter:mainnet"), pool_id: z.literal("281474976710654"),
+  canonical_asset_id: z.literal("lighter:281474976710654"),
+  vault_address: z.null(), strategy_address: z.null(), denomination: z.literal("USDC"),
+  assessment_status: z.literal("reviewed_scoped"), score_status: z.literal("assessed_scoped"),
+  risk_summary: z.string(), date: z.coerce.date(), score_assessed: z.coerce.date(),
+  snapshot_block: z.null(), snapshot_at: z.null(), total_assets: z.null(), idle_assets: z.null(),
+  largest_allocation_pct: z.null(),
+  documentary_observed_at: z.null(), venue_observed_at: z.null(), ethereum_observed_at: z.null(),
+  overall_score: score, assessment_version: z.string(), evidence_version: z.string(),
+  source_content_sha256: z.string().regex(/^[0-9a-f]{64}$/),
+  source_payload_sha256: z.string().regex(/^[0-9a-f]{64}$/),
+  published: z.literal(true), production: z.literal(false),
+});
+const vaultReport = z.union([erc20VaultReport, lighterLlpVaultReport]);
 
 export const collections = {
   vaults: defineCollection({
