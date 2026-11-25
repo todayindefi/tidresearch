@@ -1,0 +1,41 @@
+{
+  "all_passed": true,
+  "cases": [
+    {
+      "width": 1440,
+      "preference": "light",
+      "actual_theme": "fixed dark",
+      "score_scope_date_source_body_parity": true,
+      "no_overflow_or_js_errors": true
+    },
+    {
+      "width": 1440,
+      "preference": "dark",
+      "actual_theme": "fixed dark",
+      "score_scope_date_source_body_parity": true,
+      "no_overflow_or_js_errors": true
+    },
+    {
+      "width": 1440,
+      "index_default_monad_arc_grade_parity": true
+    },
+    {
+      "width": 390,
+      "preference": "light",
+      "actual_theme": "fixed dark",
+      "score_scope_date_source_body_parity": true,
+      "no_overflow_or_js_errors": true
+    },
+    {
+      "width": 390,
+      "preference": "dark",
+      "actual_theme": "fixed dark",
+      "score_scope_date_source_body_parity": true,
+      "no_overflow_or_js_errors": true
+    },
+    {
+      "width": 390,
+      "index_default_monad_arc_grade_parity": true
+    }
+  ]
+}

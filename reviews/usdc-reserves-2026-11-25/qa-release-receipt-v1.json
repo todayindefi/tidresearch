@@ -1,0 +1,129 @@
+{
+  "state": "production_published_review_preview_verified_canonical_staging_blocked",
+  "completed_utc": "2026-11-25T08:21:56.469221+00:00",
+  "production_url": "https://tidresearch.com/reports/usdc/",
+  "review_preview_url": "https://6b0699d65bfc90649314804b--tidresearch.netlify.app/reports/usdc/",
+  "production_deploy_id": "6b0699d65bfc90649314804b",
+  "previous_production_deploy_id": "6b068ec56a9585b64de63aae",
+  "canonical_staging": {
+    "url": "https://staging.tidresearch.com/reports/usdc/",
+    "deploy_id": "6b069692ae14cf18f5361b29",
+    "unchanged": true,
+    "blocker": "The fc96ce6 Git-triggered rebuild replaced the previously approved USDC page with the old committed entry. The current staging function digest eaa830ce517b76d9f6afe4a395f35be507f7eb2e3960e7c436d653e43f5166c9 is required by the isolated draft and no byte-identical local package was found. Do not replace/drop that unrelated function.",
+    "prepared_delta": [
+      "/reports/usdc/index.html",
+      "/reports/index.html USDC row/card only",
+      "one referenced stylesheet"
+    ],
+    "resolution": "Recover exact staging function artifact or approved supported reuse, complete canonical staging deployment and run the prepared browser checks."
+  },
+  "source_file": "src/content/reports/usdc.md",
+  "source_sha256": "b5e686ff5906757ddc702b8cf7d9707894d0021ead9deacd7487430d00feb3ba",
+  "assessment_version": "usdc-monad-assurance-2026-11-25-v1",
+  "evidence_version": "sha256:d525e31858590790552e8dbd6241021720d203114974202674b1c821ea308d50",
+  "reserve_revision_version": "usdc-reserve-source-2026-11-25-v1",
+  "scores": {
+    "peg_mechanism_score": 9.0,
+    "backing_score": 9.0,
+    "liquidity_score": 9.5,
+    "underlying_score": 7.0,
+    "structural_score": 3.0,
+    "issuer_score": 8.0,
+    "overall_score": 7.5
+  },
+  "chain_overrides": {
+    "monad": {
+      "liquidity_score": 7.0,
+      "structural_score": 3.0,
+      "overall_score": 7.0
+    },
+    "arc": {
+      "peg_mechanism_score": null,
+      "backing_score": null,
+      "liquidity_score": null,
+      "underlying_score": null,
+      "structural_score": null,
+      "issuer_score": null,
+      "overall_score": 6.0
+    }
+  },
+  "last_verified": "2026-08-24",
+  "last_revised": "2026-11-25",
+  "frontmatter_unchanged": true,
+  "scope_unchanged": true,
+  "source_clocks": {
+    "weekly_disclosure": "2026-11-23",
+    "exam_report_dates": [
+      "2026-09-04T23:59:00Z",
+      "2026-09-30T23:59:00Z"
+    ],
+    "exam_signed": "2026-10-26",
+    "November_amounts": "unverified",
+    "later_examinations": "unverified"
+  },
+  "exam_september30": {
+    "reserves_usd": 73956687701,
+    "USDC_circulation_per_criteria": 73878861314,
+    "excess_usd": 77826387,
+    "gross_supply_denominator": false
+  },
+  "source_documents": {
+    "official": {
+      "url": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2026/2026%20USDC_Examination%20Report%20September%2026.pdf",
+      "sha256": "3c7d773aedb18078d92d8f9be3e6d26fb1e219446ee17624e0f6a376e9399e6a",
+      "bytes": 522322
+    },
+    "mirror": {
+      "url": "https://circle-reserves-visualizer.vercel.app/pdfs/usdc/2026-09.pdf",
+      "sha256": "3c7d773aedb18078d92d8f9be3e6d26fb1e219446ee17624e0f6a376e9399e6a",
+      "bytes": 522322
+    },
+    "transparency": {
+      "url": "https://www.circle.com/transparency",
+      "sha256": "355a6274f1d03c84d942fc877333b02dcaa0b4ebc077482d3a0d5013cae89d08",
+      "bytes": 424128
+    }
+  },
+  "source_links": {
+    "official_pdf": {
+      "http_status": 200,
+      "sha256": "3c7d773aedb18078d92d8f9be3e6d26fb1e219446ee17624e0f6a376e9399e6a"
+    },
+    "circle_transparency": {
+      "http_status": 200,
+      "sha256": "355a6274f1d03c84d942fc877333b02dcaa0b4ebc077482d3a0d5013cae89d08"
+    }
+  },
+  "official_and_mirror_byte_identical": true,
+  "validation": {
+    "build_and_spec_checks": "passed",
+    "immutable_review_browser_cases": 6,
+    "production_browser_cases": 6,
+    "viewports": [
+      1440,
+      390
+    ],
+    "browser_preferences": [
+      "light",
+      "dark"
+    ],
+    "actual_report_theme": "fixed dark",
+    "authored_body_canonical_immutable_parity": true,
+    "default_monad_arc_index_filters": "passed",
+    "no_horizontal_overflow_or_JS_errors": true,
+    "production_file_manifest_hashes_matched": 198,
+    "unchanged_other_production_files": 197,
+    "only_changed_production_file": "/reports/usdc/index.html",
+    "same_function_artifact_runtime_routes_schedules": true,
+    "native_USDC_dashboard_created": false,
+    "isolated_commit_build": "passed",
+    "isolated_commit_browser_cases": 6
+  },
+  "production_report_artifact_sha1": "22d65999c8c51f670fd7e86fbf5ab145ef8cfe4d",
+  "production_canonical_html_sha256": "67cfd46666ada6d9f1e04f09a325830174f8e3201f28a78898c8b1abbc45b89f",
+  "authored_body_sha256": "27a42e203b2ba69085af742fffe2105d5fa3c0e4841587ff43e2b5ce63d43a62",
+  "no_commit_or_push": false,
+  "riskanalyst_internal_assessment_commit": "2a82845",
+  "commit_scope": "USDC source and minimum schema/sidebar/index support; served deployment QA belongs to the recorded immutable release, not a new deployment.",
+  "not_pushed": true
+}

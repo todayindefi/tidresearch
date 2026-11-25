@@ -27,13 +27,14 @@ const score = z.number().min(0).max(10);
 
 const chainOverride = z
   .object({
-    peg_mechanism_score: score.optional(),
-    backing_score: score.optional(),
-    issuer_score: score.optional(),
+    peg_mechanism_score: score.nullable().optional(),
+    underlying_score: score.nullable().optional(),
+    backing_score: score.nullable().optional(),
+    issuer_score: score.nullable().optional(),
     volatility_score: score.optional(),
-    structural_score: score.optional(),
+    structural_score: score.nullable().optional(),
     redemption_score: score.optional(),
-    liquidity_score: score.optional(),
+    liquidity_score: score.nullable().optional(),
     overall_score: score.optional(),
   })
   .partial();
@@ -102,6 +103,8 @@ const axisExemption = z.object({
 });
 
 const common = {
+  score_assessed: z.coerce.date().optional(),
+  score_status: z.enum(["provisional", "final"]).optional(),
   assessment_version: z.string().optional(),
   evidence_version: z.string().optional(),
   token_address: z.string().optional(),

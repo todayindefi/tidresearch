@@ -20,11 +20,15 @@ const rows = all
     chains: r.data.chains,
     chain_labels: Array.from(new Set(r.data.chains.map(chainLabel))),
     overall_score: r.data.overall_score,
-    chain_scores: r.data.slug === "usdt" && r.data.assessment_version === "usdt-targeted-1bb9e9d-2026-11-25-v1"
+    chain_scores: r.data.slug === "usdc" && r.data.assessment_version === "usdc-monad-assurance-2026-11-25-v1"
+      ? { Monad: r.data.chain_overrides?.monad?.overall_score ?? null, Arc: r.data.chain_overrides?.arc?.overall_score ?? null }
+      : r.data.slug === "usdt" && r.data.assessment_version === "usdt-targeted-1bb9e9d-2026-11-25-v1"
       ? Object.fromEntries(r.data.chains.filter((c) => c !== "eth").map((c) => [chainLabel(c), null])) : undefined,
-    score_scope_label: r.data.slug === "usdt" && r.data.assessment_version === "usdt-targeted-1bb9e9d-2026-11-25-v1"
+    score_scope_label: r.data.slug === "usdc" && r.data.assessment_version === "usdc-monad-assurance-2026-11-25-v1"
+      ? "Default 7.5 · Monad 7.0 provisional · Arc 6.0 (separate basis)"
+      : r.data.slug === "usdt" && r.data.assessment_version === "usdt-targeted-1bb9e9d-2026-11-25-v1"
       ? "Native Ethereum controls · other rails not refreshed" : undefined,
-    assessment_version: r.data.slug === "usdt" ? r.data.assessment_version : undefined,
+    assessment_version: ["usdt", "usdc"].includes(r.data.slug) ? r.data.assessment_version : undefined,
     has_dashboard: assetHasDashboard(r.data),
     is_dependency: isDependency(r.data),
     last_verified: r.data.last_verified ? new Date(r.data.last_verified).toISOString().slice(0, 10) : undefined,

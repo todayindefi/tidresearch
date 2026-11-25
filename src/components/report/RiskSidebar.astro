@@ -11,6 +11,7 @@ interface Props {
 }
 
 const { data, dashboardUrl } = Astro.props;
+const targetedUsdc = data.slug === "usdc" && data.assessment_version === "usdc-monad-assurance-2026-11-25-v1";
 const targetedUsdt = data.slug === "usdt" && data.assessment_version === "usdt-targeted-1bb9e9d-2026-11-25-v1";
 // Prefer the derived single-source URL threaded from the layout (covers DASHBOARD_SLUGS
 // assets without live_dashboard_url, e.g. syrup); fall back to frontmatter for robustness.
@@ -425,6 +426,8 @@ const categoryLabel = (c: string) =>
       </div>
     </div>
 
+    {targetedUsdc && <div data-usdc-deployment-grades class="text-sm space-y-2"><div class="eyebrow">Scoped grades</div><p>Default {data.overall_score.toFixed(1)}</p><p>Native Monad {data.chain_overrides.monad.overall_score.toFixed(1)} · provisional</p><p>Arc {data.chain_overrides.arc.overall_score.toFixed(1)} · separate basis</p><p class="text-xs text-muted-foreground">{data.assessment_scope}</p></div>}
+
     {/* ⚠️ ONE date, the LATER of the two, labelled "Last reviewed" — owner
        decision 2026-09-07. A page saying "Verified" after a partial pass claims
        a full re-check that did not happen. Both fields STAY IN THE DATA:
@@ -432,14 +435,14 @@ const categoryLabel = (c: string) =>
        only surviving date were "last touched" a one-line fix would reset that
        clock silently. ⚠️ Accepted tradeoff: a reader can no longer see how much
        of a partially-refreshed page is old. */}
-    {targetedUsdt ? (
+    {targetedUsdt || targetedUsdc ? (
       <>
         <div data-full-verification-date={fmtDate(data.last_verified)}>
-          <div class="eyebrow mb-1">Last full verification</div>
+          <div class="eyebrow mb-1">{targetedUsdc ? "Public report baseline" : "Last full verification"}</div>
           <div class="font-mono">{fmtDate(data.last_verified)}</div>
         </div>
         <div data-targeted-review-date={fmtDate(data.last_revised)}>
-          <div class="eyebrow mb-1">Q3 reserve / Ethereum control review</div>
+          <div class="eyebrow mb-1">{targetedUsdc ? "Documentary / Monad review" : "Q3 reserve / Ethereum control review"}</div>
           <div class="font-mono">{fmtDate(data.last_revised)}</div>
           <p class="text-xs text-muted-foreground mt-2">Source measurement dates differ; other-chain verification clocks remain unchanged.</p>
         </div>
