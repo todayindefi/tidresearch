@@ -1,0 +1,20 @@
+{
+  "all_passed": true,
+  "routes": [
+    {
+      "route": "canonical",
+      "url": "https://tidresearch.com/reports/cbeth/",
+      "status": 200,
+      "html_sha256": "f24935f40c1a67f16c93a0ff8a54039dcabc673c68a95072b1cfe9859edff55c",
+      "authored_body_sha256": "0478b4ef6bc2b2f5f3826f983a1b94e5f4144dee8d1ede7d652da39727bc9aa7"
+    },
+    {
+      "route": "pinned",
+      "url": "https://6b06d5566fc4777fd403d04f--tidresearch.netlify.app/reports/cbeth/",
+      "status": 200,
+      "html_sha256": "89a00650b4b15c18ebc462d30289eac33079f8c075846fac5c52c744ae1931d5",
+      "authored_body_sha256": "0478b4ef6bc2b2f5f3826f983a1b94e5f4144dee8d1ede7d652da39727bc9aa7"
+    }
+  ],
+  "approved_staging_v3_body_identical": true
+}

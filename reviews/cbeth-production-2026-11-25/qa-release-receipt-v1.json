@@ -1,0 +1,155 @@
+{
+  "state": "published",
+  "release_complete": true,
+  "completed_utc": "2026-11-25T12:34:21.780155+00:00",
+  "url": "https://tidresearch.com/reports/cbeth/",
+  "pinned_url": "https://6b06d5566fc4777fd403d04f--tidresearch.netlify.app/reports/cbeth/",
+  "deploy_id": "6b06d5566fc4777fd403d04f",
+  "previous_production_deploy_id": "6b0699d65bfc90649314804b",
+  "accepted_staging_deploy_id": "6b06d37bfb4350e09129b93e",
+  "accepted_staging_receipt_sha256": "8f10a7343183e01a15b44b3a506a96ccb67502dfd9f9b1af7ea8feff443c17f7",
+  "assessment_version": "cbeth-targeted-2026-11-25-v3",
+  "evidence_version": "sha256:514451d0443d90414a65fb6b3672c6aceb382bce6a2af587dae421db8b693acd",
+  "scope": [
+    {
+      "project": "coinbase",
+      "component": "cbeth",
+      "chain_id": "eip155:1",
+      "identifiers": [
+        "0xBe9895146f7AF43049ca1c1AE358B0541Ea49704"
+      ]
+    },
+    {
+      "project": "coinbase",
+      "component": "cbeth",
+      "chain_id": "eip155:8453",
+      "identifiers": [
+        "0x2Ae3F1Ec7F1F5012CFEab0185bfc7aa3cf0DEc22"
+      ]
+    }
+  ],
+  "scores": {
+    "volatility_score": 7.5,
+    "liquidity_score": 6.5,
+    "structural_score": 5.5,
+    "redemption_score": 5.0,
+    "overall_score": 6.0
+  },
+  "base_override": {
+    "structural_score": 5.0,
+    "overall_score": 6.0
+  },
+  "all_scores_unchanged": true,
+  "source_clocks": {
+    "whole_report_verification": "2026-05-26",
+    "historical_ethereum_backing_read": {
+      "date": "2026-11-02",
+      "block": 26326005
+    },
+    "ethereum_controls": {
+      "block": 26491517,
+      "observed_at": "2026-11-25T10:11:47Z"
+    },
+    "base_controls": {
+      "block": 62055724,
+      "observed_at": "2026-11-25T10:12:00Z"
+    },
+    "quote_receipts": "2026-11-25T10:13:45Z\u201310:13:53Z",
+    "nominal_USD_sizing_reference": "2026-11-24",
+    "provider_clock_offset_seconds_approx": 23,
+    "funded_simulations": {
+      "ethereum_block": 26491871,
+      "base_block": 62077048,
+      "exact_wall_clock_times": null,
+      "hash_pinned_per_released_source": true
+    },
+    "L2_bridge_controller": "Ethereum Base Governance Safe alias; corroborating historical deposited transaction; original origin completeness remains open",
+    "assessment_date": "2026-11-25"
+  },
+  "unrated_axes": [
+    "Backing",
+    "Dependencies",
+    "Issuer"
+  ],
+  "quote_display": {
+    "numerical_quote_outputs_published": false,
+    "reason": "No publicly linked producer export in released scope; successful simulations and quote findings described qualitatively, with synthetic funding and original pins/clocks distinguished.",
+    "original_quote_batch_state_pin": null,
+    "funded_simulations": {
+      "successful_both_chains": true,
+      "synthetic_balance_and_allowance": true,
+      "ethereum_block": 26491871,
+      "base_block": 62077048,
+      "hash_pinned_per_released_source": true,
+      "raw_pin_hashes_not_provided_in_public_brief": true,
+      "decoded_minimum_satisfied_before_gas": true,
+      "larger_routes_built_only": true,
+      "actual_holder_settlement": false,
+      "exact_wall_clock_times": null
+    },
+    "verified_expiry_or_min_out": null,
+    "settlement_or_cash_conversion_verified": false
+  },
+  "remaining_gaps": [
+    "Independent validator backing and account-specific Coinbase redemption",
+    "Signer independence, custody, full emergency recovery and complete historical origin evidence",
+    "Exact deployed fixes, installed-build tests, formal proof and bounty eligibility",
+    "No publicly linked numerical quote/simulation export; deadline enforcement, charged fees, settlement and cash conversion remain open; larger routes built only"
+  ],
+  "source_report_sha256": "57e37f6c7f21455baf127cf6da4bb7d37490b822d83cecbbb9915bf2222d0ff3",
+  "source_body_unchanged_production_flag_only": true,
+  "approved_staging_body_sha256": "0478b4ef6bc2b2f5f3826f983a1b94e5f4144dee8d1ede7d652da39727bc9aa7",
+  "qa": {
+    "draft_browser_cases": 6,
+    "canonical_browser_cases": 6,
+    "viewports": [
+      1440,
+      390
+    ],
+    "browser_preferences": [
+      "light",
+      "dark"
+    ],
+    "actual_report_theme": "fixed dark",
+    "visual_desktop_mobile_reviewed": true,
+    "served_routes": [
+      {
+        "route": "canonical",
+        "url": "https://tidresearch.com/reports/cbeth/",
+        "status": 200,
+        "html_sha256": "f24935f40c1a67f16c93a0ff8a54039dcabc673c68a95072b1cfe9859edff55c",
+        "authored_body_sha256": "0478b4ef6bc2b2f5f3826f983a1b94e5f4144dee8d1ede7d652da39727bc9aa7"
+      },
+      {
+        "route": "pinned",
+        "url": "https://6b06d5566fc4777fd403d04f--tidresearch.netlify.app/reports/cbeth/",
+        "status": 200,
+        "html_sha256": "89a00650b4b15c18ebc462d30289eac33079f8c075846fac5c52c744ae1931d5",
+        "authored_body_sha256": "0478b4ef6bc2b2f5f3826f983a1b94e5f4144dee8d1ede7d652da39727bc9aa7"
+      }
+    ],
+    "no_overflow_js_errors_or_private_context": true,
+    "file_manifest_hashes_matched": 200,
+    "other_hydrated_index_cards_unchanged": 49,
+    "index_cbeth_provisional6_ethereum_base_parity": true,
+    "sitemap_cbeth_url_once": true,
+    "build_method": "Exact artifact selection from approved staging v3; no full dirty-tree build or unrelated content propagation"
+  },
+  "boundaries": {
+    "only_cbeth_first_publication": true,
+    "unrelated_promotions": false,
+    "unchanged_existing_production_files": 196,
+    "changed_existing": [
+      "/reports/index.html cbETH row/card only",
+      "/sitemap-0.xml cbETH URL only"
+    ],
+    "new_files": [
+      "/reports/cbeth/index.html",
+      "/_astro/_slug_.dUVu5wSq.css"
+    ],
+    "staging_unchanged": true,
+    "same_function_artifact_runtime_routes_and_schedules": true,
+    "no_jobs_trades_private_packets_or_function_invocations": true,
+    "commit_or_push": false
+  }
+}

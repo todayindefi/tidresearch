@@ -1,0 +1,53 @@
+{
+  "published_deploy_id": "6b06d5566fc4777fd403d04f",
+  "scope": "cbETH source and minimum sidebar/index support only",
+  "authored_report_sha256": "57e37f6c7f21455baf127cf6da4bb7d37490b822d83cecbbb9915bf2222d0ff3",
+  "published_report_source_matches": true,
+  "isolated_build_exit_code": 0,
+  "browser_qa": {
+    "all_passed": true,
+    "cases": [
+      {
+        "width": 1440,
+        "preference": "light",
+        "actual_theme": "fixed dark",
+        "score_scope_source_clock_hash_parity": true,
+        "no_numeric_quotes_or_unrated_axis_inheritance": true,
+        "no_overflow_or_js_errors": true
+      },
+      {
+        "width": 1440,
+        "preference": "dark",
+        "actual_theme": "fixed dark",
+        "score_scope_source_clock_hash_parity": true,
+        "no_numeric_quotes_or_unrated_axis_inheritance": true,
+        "no_overflow_or_js_errors": true
+      },
+      {
+        "width": 1440,
+        "index_card_score_scope_version_date_and_base_filter": true
+      },
+      {
+        "width": 390,
+        "preference": "light",
+        "actual_theme": "fixed dark",
+        "score_scope_source_clock_hash_parity": true,
+        "no_numeric_quotes_or_unrated_axis_inheritance": true,
+        "no_overflow_or_js_errors": true
+      },
+      {
+        "width": 390,
+        "preference": "dark",
+        "actual_theme": "fixed dark",
+        "score_scope_source_clock_hash_parity": true,
+        "no_numeric_quotes_or_unrated_axis_inheritance": true,
+        "no_overflow_or_js_errors": true
+      },
+      {
+        "width": 390,
+        "index_card_score_scope_version_date_and_base_filter": true
+      }
+    ]
+  },
+  "no_push_or_new_deploy": true
+}

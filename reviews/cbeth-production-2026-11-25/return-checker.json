@@ -1,0 +1,141 @@
+{
+  "manifest": "/home/danger/tidresearch/reviews/cbeth-production-2026-11-25/handoff-production-v1.json",
+  "exit_code": 0,
+  "checks": [
+    {
+      "status": "PASS",
+      "check": "contract",
+      "detail": "Shared handoff v1 structure"
+    },
+    {
+      "status": "PASS",
+      "check": "authority",
+      "detail": "Scope consistent; authorization reference is not independently verified"
+    },
+    {
+      "status": "GAP",
+      "check": "accepted_staging",
+      "detail": "Observation time unknown: TIDR authored/QA publication artifact, not fresh financial or on-chain evidence; original clocks remain in the report and receipt."
+    },
+    {
+      "status": "GAP",
+      "check": "accepted_staging",
+      "detail": "Retrieval time unknown: TIDR authored/QA publication artifact, not fresh financial or on-chain evidence; original clocks remain in the report and receipt."
+    },
+    {
+      "status": "PASS",
+      "check": "accepted_staging",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "GAP",
+      "check": "authored_ethereum",
+      "detail": "Observation time unknown: TIDR authored/QA publication artifact, not fresh financial or on-chain evidence; original clocks remain in the report and receipt."
+    },
+    {
+      "status": "GAP",
+      "check": "authored_ethereum",
+      "detail": "Retrieval time unknown: TIDR authored/QA publication artifact, not fresh financial or on-chain evidence; original clocks remain in the report and receipt."
+    },
+    {
+      "status": "PASS",
+      "check": "authored_ethereum",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "GAP",
+      "check": "authored_base",
+      "detail": "Observation time unknown: TIDR authored/QA publication artifact, not fresh financial or on-chain evidence; original clocks remain in the report and receipt."
+    },
+    {
+      "status": "GAP",
+      "check": "authored_base",
+      "detail": "Retrieval time unknown: TIDR authored/QA publication artifact, not fresh financial or on-chain evidence; original clocks remain in the report and receipt."
+    },
+    {
+      "status": "PASS",
+      "check": "authored_base",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "GAP",
+      "check": "production_qa",
+      "detail": "Observation time unknown: TIDR authored/QA publication artifact, not fresh financial or on-chain evidence; original clocks remain in the report and receipt."
+    },
+    {
+      "status": "GAP",
+      "check": "production_qa",
+      "detail": "Retrieval time unknown: TIDR authored/QA publication artifact, not fresh financial or on-chain evidence; original clocks remain in the report and receipt."
+    },
+    {
+      "status": "PASS",
+      "check": "production_qa",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "GAP",
+      "check": "served_hashes",
+      "detail": "Observation time unknown: TIDR authored/QA publication artifact, not fresh financial or on-chain evidence; original clocks remain in the report and receipt."
+    },
+    {
+      "status": "GAP",
+      "check": "served_hashes",
+      "detail": "Retrieval time unknown: TIDR authored/QA publication artifact, not fresh financial or on-chain evidence; original clocks remain in the report and receipt."
+    },
+    {
+      "status": "PASS",
+      "check": "served_hashes",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "GAP",
+      "check": "draft_browser",
+      "detail": "Observation time unknown: TIDR authored/QA publication artifact, not fresh financial or on-chain evidence; original clocks remain in the report and receipt."
+    },
+    {
+      "status": "GAP",
+      "check": "draft_browser",
+      "detail": "Retrieval time unknown: TIDR authored/QA publication artifact, not fresh financial or on-chain evidence; original clocks remain in the report and receipt."
+    },
+    {
+      "status": "PASS",
+      "check": "draft_browser",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "GAP",
+      "check": "canonical_browser",
+      "detail": "Observation time unknown: TIDR authored/QA publication artifact, not fresh financial or on-chain evidence; original clocks remain in the report and receipt."
+    },
+    {
+      "status": "GAP",
+      "check": "canonical_browser",
+      "detail": "Retrieval time unknown: TIDR authored/QA publication artifact, not fresh financial or on-chain evidence; original clocks remain in the report and receipt."
+    },
+    {
+      "status": "PASS",
+      "check": "canonical_browser",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "ATTESTED",
+      "check": "evidence_acceptance",
+      "detail": "Recorded review by tidresearch; judgment not machine-verified"
+    },
+    {
+      "status": "PASS",
+      "check": "score_parity",
+      "detail": "JSON values match"
+    },
+    {
+      "status": "PASS",
+      "check": "release_complete",
+      "detail": "JSON values match"
+    },
+    {
+      "status": "GAP",
+      "check": "retained_risk_limits",
+      "detail": "Unresolved validator backing, account-specific redemption, signer/custody/emergency assurance, deadline enforcement, charged fees, live settlement and cash conversion remain explicit. Synthetic read-only simulations are not transactions.; reopen: Further assessed public-safe evidence release"
+    }
+  ]
+}
