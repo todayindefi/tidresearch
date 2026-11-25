@@ -11,6 +11,7 @@ interface Props {
 }
 
 const { data, dashboardUrl } = Astro.props;
+const targetedUsdt = data.slug === "usdt" && data.assessment_version === "usdt-targeted-1bb9e9d-2026-11-25-v1";
 // Prefer the derived single-source URL threaded from the layout (covers DASHBOARD_SLUGS
 // assets without live_dashboard_url, e.g. syrup); fall back to frontmatter for robustness.
 const liveDashboardUrl: string | undefined =
@@ -431,6 +432,19 @@ const categoryLabel = (c: string) =>
        only surviving date were "last touched" a one-line fix would reset that
        clock silently. ⚠️ Accepted tradeoff: a reader can no longer see how much
        of a partially-refreshed page is old. */}
+    {targetedUsdt ? (
+      <>
+        <div data-full-verification-date={fmtDate(data.last_verified)}>
+          <div class="eyebrow mb-1">Last full verification</div>
+          <div class="font-mono">{fmtDate(data.last_verified)}</div>
+        </div>
+        <div data-targeted-review-date={fmtDate(data.last_revised)}>
+          <div class="eyebrow mb-1">Q3 reserve / Ethereum control review</div>
+          <div class="font-mono">{fmtDate(data.last_revised)}</div>
+          <p class="text-xs text-muted-foreground mt-2">Source measurement dates differ; other-chain verification clocks remain unchanged.</p>
+        </div>
+      </>
+    ) : (
     <div>
       <div class="eyebrow mb-1">Last Reviewed</div>
       <div class="font-mono">{fmtDate(
@@ -439,6 +453,7 @@ const categoryLabel = (c: string) =>
           : data.last_verified
       )}</div>
     </div>
+    )}
   </div>
 
   {

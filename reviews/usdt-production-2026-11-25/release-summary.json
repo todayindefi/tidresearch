@@ -1,0 +1,45 @@
+{
+  "state": "published",
+  "accepted": true,
+  "source_assessment": "RiskAnalyst1bb9e9d",
+  "staging_url": "https://staging.tidresearch.com/reports/usdt/",
+  "production_url": "https://tidresearch.com/reports/usdt/",
+  "staging_deploy_id": "6b068c9d0fe4529a2023ed40",
+  "production_deploy_id": "6b068ec56a9585b64de63aae",
+  "completed_utc": "2026-11-25T07:39:20.905247+00:00",
+  "scores": {
+    "peg_mechanism_score": 7.5,
+    "backing_score": 6.0,
+    "liquidity_score": 9.5,
+    "underlying_score": 4.0,
+    "structural_score": 3.5,
+    "issuer_score": 5.0,
+    "overall_score": 6.0
+  },
+  "all_scores_unchanged": true,
+  "assessment_version": "usdt-targeted-1bb9e9d-2026-11-25-v1",
+  "evidence_version": "usdt-1bb9e9d-bdo-2026-09-30-ethereum-2026-11-25-v1",
+  "native_scope": {
+    "chain_id": "eip155:1",
+    "token": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "block": 26490414,
+    "observed_at": "2026-11-25T06:30:11Z",
+    "other_chain_clocks_not_renewed": true,
+    "USDT0_and_wrappers_excluded": true
+  },
+  "clocks": {
+    "whole_report_baseline": "2026-08-25",
+    "targeted_revision": "2026-11-25",
+    "BDO_snapshot": "2026-09-30T23:59:00Z",
+    "publication": "2026-10-30",
+    "Ethereum_controls": "2026-11-25T06:30:11Z"
+  },
+  "authored_report_sha256": "f5d0a308e417774e8557571b0b73a00253b9a615bd150229a038ed400be4e6da",
+  "validation": {
+    "staging_served_hashes": 376,
+    "production_served_hashes": 198,
+    "browser_cases": 36,
+    "public_citations_http_200": 12,
+    "return_checker_exit": 0
+  }
+}

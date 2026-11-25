@@ -10,6 +10,9 @@ export interface ReportRow {
   chains: string[];
   chain_labels: string[];
   overall_score: number;
+  chain_scores?: Record<string, number | null>;
+  assessment_version?: string;
+  score_scope_label?: string;
   last_verified?: string;
   last_revised?: string;
   featured?: boolean;
@@ -46,6 +49,11 @@ function tone(s: number) {
   return "bg-primary/20 text-primary border-primary/50";
 }
 
+function scopedScore(r: ReportRow, chain: string): number | null {
+  return chain !== "all" && r.chain_scores && Object.prototype.hasOwnProperty.call(r.chain_scores, chain)
+    ? r.chain_scores[chain] : r.overall_score;
+}
+
 export default function ReportsFilter({
   reports,
   basePath = "/reports",
@@ -76,7 +84,8 @@ export default function ReportsFilter({
     return reports.filter((r) => {
       if (category !== "all" && r.category !== category) return false;
       if (chain !== "all" && !r.chain_labels.includes(chain)) return false;
-      if (!bandFn(r.overall_score)) return false;
+      const selectedScore = scopedScore(r, chain);
+      if (band !== "any" && (selectedScore === null || !bandFn(selectedScore))) return false;
       if (monitoredOnly && !r.has_dashboard) return false;
       if (qq && ![r.asset, ...(r.aliases ?? [])].some((name) => name.toLowerCase().includes(qq))) return false;
       return true;
@@ -148,6 +157,7 @@ export default function ReportsFilter({
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {filtered.map((r) => {
+            const selectedScore = scopedScore(r, chain);
             const isInstitutional = r.audience === "institutional";
             const href = isInstitutional
               ? `${basePath}/${r.slug}/request`
@@ -155,6 +165,9 @@ export default function ReportsFilter({
             return (
             <a
               key={r.slug}
+              data-selected-score={selectedScore ?? "unscored"}
+              data-selected-score-context={chain}
+              data-assessment-version={r.assessment_version}
               href={href}
               className="block bg-card border border-border/60 hover:border-primary/60 transition-colors p-6 group"
             >
@@ -185,12 +198,13 @@ export default function ReportsFilter({
                   </h3>
                 </div>
                 <span
-                  className={`inline-flex items-center gap-1 font-mono font-bold border px-2.5 py-1 text-sm shrink-0 ${tone(r.overall_score)}`}
+                  className={`inline-flex items-center gap-1 font-mono font-bold border px-2.5 py-1 text-sm shrink-0 ${selectedScore === null ? "text-muted-foreground" : tone(selectedScore)}`}
                 >
                   <span className="opacity-70 font-normal mr-1">Score</span>
-                  {r.overall_score.toFixed(1)}
+                  {selectedScore === null ? "Unscored" : selectedScore.toFixed(1)}
                 </span>
               </div>
+              {r.score_scope_label && <p className="text-xs text-muted-foreground mb-3">{r.score_scope_label}</p>}
               <div className="flex flex-wrap gap-1 mb-3">
                 {r.is_dependency && (
                   <span

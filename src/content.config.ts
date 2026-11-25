@@ -102,6 +102,11 @@ const axisExemption = z.object({
 });
 
 const common = {
+  assessment_version: z.string().optional(),
+  evidence_version: z.string().optional(),
+  token_address: z.string().optional(),
+  assessment_scope: z.string().optional(),
+  unassessed_chains: z.array(z.string()).optional(),
   axis_frame: AXIS_FRAME,
   axis_exemptions: z.array(axisExemption).optional(),
   asset: z.string(),
