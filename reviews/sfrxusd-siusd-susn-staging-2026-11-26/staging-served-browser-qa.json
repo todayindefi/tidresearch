@@ -1,0 +1,200 @@
+{
+  "all_passed": true,
+  "cases": [
+    {
+      "slug": "sfrxusd",
+      "width": 390,
+      "browser_preference": "light",
+      "actual_theme": "fixed dark",
+      "scores": [
+        4.5,
+        6.5,
+        5.0,
+        5.0,
+        4.0,
+        3.5,
+        5.0
+      ],
+      "scope_dates_versions_content_no_overflow_errors": true
+    },
+    {
+      "slug": "sfrxusd",
+      "width": 390,
+      "browser_preference": "dark",
+      "actual_theme": "fixed dark",
+      "scores": [
+        4.5,
+        6.5,
+        5.0,
+        5.0,
+        4.0,
+        3.5,
+        5.0
+      ],
+      "scope_dates_versions_content_no_overflow_errors": true
+    },
+    {
+      "slug": "sfrxusd",
+      "width": 1440,
+      "browser_preference": "light",
+      "actual_theme": "fixed dark",
+      "scores": [
+        4.5,
+        6.5,
+        5.0,
+        5.0,
+        4.0,
+        3.5,
+        5.0
+      ],
+      "scope_dates_versions_content_no_overflow_errors": true
+    },
+    {
+      "slug": "sfrxusd",
+      "width": 1440,
+      "browser_preference": "dark",
+      "actual_theme": "fixed dark",
+      "scores": [
+        4.5,
+        6.5,
+        5.0,
+        5.0,
+        4.0,
+        3.5,
+        5.0
+      ],
+      "scope_dates_versions_content_no_overflow_errors": true
+    },
+    {
+      "slug": "siusd",
+      "width": 390,
+      "browser_preference": "light",
+      "actual_theme": "fixed dark",
+      "scores": [
+        3.5,
+        4.5,
+        3.5,
+        3.0,
+        3.5,
+        4.0,
+        3.5
+      ],
+      "scope_dates_versions_content_no_overflow_errors": true
+    },
+    {
+      "slug": "siusd",
+      "width": 390,
+      "browser_preference": "dark",
+      "actual_theme": "fixed dark",
+      "scores": [
+        3.5,
+        4.5,
+        3.5,
+        3.0,
+        3.5,
+        4.0,
+        3.5
+      ],
+      "scope_dates_versions_content_no_overflow_errors": true
+    },
+    {
+      "slug": "siusd",
+      "width": 1440,
+      "browser_preference": "light",
+      "actual_theme": "fixed dark",
+      "scores": [
+        3.5,
+        4.5,
+        3.5,
+        3.0,
+        3.5,
+        4.0,
+        3.5
+      ],
+      "scope_dates_versions_content_no_overflow_errors": true
+    },
+    {
+      "slug": "siusd",
+      "width": 1440,
+      "browser_preference": "dark",
+      "actual_theme": "fixed dark",
+      "scores": [
+        3.5,
+        4.5,
+        3.5,
+        3.0,
+        3.5,
+        4.0,
+        3.5
+      ],
+      "scope_dates_versions_content_no_overflow_errors": true
+    },
+    {
+      "slug": "susn",
+      "width": 390,
+      "browser_preference": "light",
+      "actual_theme": "fixed dark",
+      "scores": [
+        3.5,
+        4.5,
+        3.0,
+        3.5,
+        3.0,
+        4.0,
+        3.5
+      ],
+      "scope_dates_versions_content_no_overflow_errors": true
+    },
+    {
+      "slug": "susn",
+      "width": 390,
+      "browser_preference": "dark",
+      "actual_theme": "fixed dark",
+      "scores": [
+        3.5,
+        4.5,
+        3.0,
+        3.5,
+        3.0,
+        4.0,
+        3.5
+      ],
+      "scope_dates_versions_content_no_overflow_errors": true
+    },
+    {
+      "slug": "susn",
+      "width": 1440,
+      "browser_preference": "light",
+      "actual_theme": "fixed dark",
+      "scores": [
+        3.5,
+        4.5,
+        3.0,
+        3.5,
+        3.0,
+        4.0,
+        3.5
+      ],
+      "scope_dates_versions_content_no_overflow_errors": true
+    },
+    {
+      "slug": "susn",
+      "width": 1440,
+      "browser_preference": "dark",
+      "actual_theme": "fixed dark",
+      "scores": [
+        3.5,
+        4.5,
+        3.0,
+        3.5,
+        3.0,
+        4.0,
+        3.5
+      ],
+      "scope_dates_versions_content_no_overflow_errors": true
+    }
+  ],
+  "index_mobile_desktop": true,
+  "unrelated_hydrated_cards_unchanged": 74,
+  "normal_verified_TLS": true
+}

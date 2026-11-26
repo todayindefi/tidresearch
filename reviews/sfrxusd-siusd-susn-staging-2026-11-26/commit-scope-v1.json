@@ -1,0 +1,62 @@
+{
+  "deploy_id": "6b07ce3e410b477ac2f77b85",
+  "scope": "Commit exact reviewed staging candidates and necessary hash/QA/renderer-overlay records only. Canonical sources, production flags, deployed sites and unrelated files untouched.",
+  "files": [
+    {
+      "path": "reviews/sfrxusd-siusd-susn-staging-2026-11-26/completion-receipt-v1.json",
+      "sha256": "8bec545fedf9088846ff48d9414142ca1c3af1eaa1204dc0d9925c119208495a"
+    },
+    {
+      "path": "reviews/sfrxusd-siusd-susn-staging-2026-11-26/selection.json",
+      "sha256": "5d9939d7d586f5bba2fba5da5bf72eac1feda46ee8be7f1f354339f6c8d5b1d2"
+    },
+    {
+      "path": "reviews/sfrxusd-siusd-susn-staging-2026-11-26/staging-served-browser-qa.json",
+      "sha256": "8325d9b7aec2f5eb5975319475d31f25065012227186555bc0ff800f32410c67"
+    },
+    {
+      "path": "reviews/sfrxusd-siusd-susn-staging-2026-11-26/staging-release-file-map.json",
+      "sha256": "dfdd993da3867b6203badb6dcd40f6f0ed1375637c77b8bbdb878a1cd1ed3b53"
+    },
+    {
+      "path": "reviews/sfrxusd-siusd-susn-staging-2026-11-26/public-source-link-checks.json",
+      "sha256": "2a3d6cd4e84d9329cec62bf9985e0ea922ae755868e1f61e346aba6ae5804811"
+    },
+    {
+      "path": "reviews/sfrxusd-siusd-susn-staging-2026-11-26/sfrxusd-candidate.md",
+      "sha256": "50c1b1e2bd6e2f114e3e87fda2ec6780b1ef08df8eb5b4e007d0e18643f74c01"
+    },
+    {
+      "path": "reviews/sfrxusd-siusd-susn-staging-2026-11-26/siusd-candidate.md",
+      "sha256": "28f090d00987bfa5e2667ad3fd4f6e53b3aa865939deb59f10fd069b3c426764"
+    },
+    {
+      "path": "reviews/sfrxusd-siusd-susn-staging-2026-11-26/susn-candidate.md",
+      "sha256": "f4db90062318a11bb2058ceaf55913b2eb1c239952d56b8006adabae079cb4e8"
+    },
+    {
+      "path": "reviews/sfrxusd-siusd-susn-staging-2026-11-26/handoff-staged-v1.json",
+      "sha256": "d6667dda1f3d1ced3591be4dce92dca707a8f265fcea6e24af98cfac893604fe"
+    },
+    {
+      "path": "reviews/sfrxusd-siusd-susn-staging-2026-11-26/checker-staged-v1.json",
+      "sha256": "d52ae87771063689e89e54c007b6f429b90adf300051f882ca7bd07386fffb67"
+    },
+    {
+      "path": "reviews/sfrxusd-siusd-susn-staging-2026-11-26/staging-preservation.json",
+      "sha256": "d88731e5d4b77d7070798af61711cb900102b951adfac431395ee1208327403e"
+    },
+    {
+      "path": "reviews/sfrxusd-siusd-susn-staging-2026-11-26/scoped-sidebar-date-overlay.patch",
+      "sha256": "80e134b4bc2ca65775e50a64e788ca8486730ba2b18a49268e2b400462fde75e"
+    }
+  ],
+  "production_flags": "All three verified candidates retain production:true exactly; no source flag edits.",
+  "canonical_sources_unchanged": {
+    "src/content/reports/sfrxusd.md": "5b50bbf00799dce30834414cfc9d5076321d64083e1011d76e58b7f3c3ff0b93",
+    "src/content/reports/siusd.md": "a302a85d352b7a537d5755f0c077c605d6cb56a0d89c23d22d39985318ea525c",
+    "src/content/reports/susn.md": "b14805b7d5fe34e811f7812baf85c074a4fd31cf01e70f3fc2f30fb0ac51c20e"
+  },
+  "render_overlay": "Apply in isolated builder only after copying the selected candidates; no shared component adoption in this commit. The three version-qualified date displays match deployed staging behavior.",
+  "no_push_or_deployment": true
+}

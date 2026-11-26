@@ -1,0 +1,136 @@
+{
+  "staging_complete": true,
+  "checked_at": "2026-11-26T06:15:31.134698+00:00",
+  "deploy_id": "6b07ce3e410b477ac2f77b85",
+  "reports": [
+    {
+      "slug": "sfrxusd",
+      "candidate": "/home/danger/tidresearch/reviews/sfrxusd-siusd-susn-staging-2026-11-26/sfrxusd-candidate.md",
+      "candidate_sha256": "50c1b1e2bd6e2f114e3e87fda2ec6780b1ef08df8eb5b4e007d0e18643f74c01",
+      "scores": {
+        "volatility_score": 6.5,
+        "backing_score": 5.0,
+        "liquidity_score": 5.0,
+        "underlying_score": 4.0,
+        "structural_score": 3.5,
+        "issuer_score": 5.0,
+        "redemption_score": 5.0,
+        "overall_score": 4.5
+      },
+      "last_verified": "2026-10-15",
+      "assessment_version": "sfrxusd-targeted-financial-2026-11-26-v1",
+      "evidence_version": "sha256:b985fa2309c32bfca173303cfd4ae1b73e34f934ab2cfd9fedf00cab33030755",
+      "wrapper": "[data-savings-three-refresh]",
+      "prior_source": "src/content/reports/sfrxusd.md",
+      "prior_source_sha256": "5b50bbf00799dce30834414cfc9d5076321d64083e1011d76e58b7f3c3ff0b93",
+      "staging_url": "https://staging.tidresearch.com/reports/sfrxusd/",
+      "pinned_url": "https://6b07ce3e410b477ac2f77b85--tidresearch-staging.netlify.app/reports/sfrxusd/",
+      "pinned_sha256": "121cda9e9b2e8f9d516f22471e9f08c8c580c76485236791aba15c1174838c1f",
+      "canonical_sha256": "121cda9e9b2e8f9d516f22471e9f08c8c580c76485236791aba15c1174838c1f",
+      "deployment_sha1": "cb6ab5af2e86ce0d02e1a99d7dc1b907c3e8f5c8",
+      "authored_body_parity": true
+    },
+    {
+      "slug": "siusd",
+      "candidate": "/home/danger/tidresearch/reviews/sfrxusd-siusd-susn-staging-2026-11-26/siusd-candidate.md",
+      "candidate_sha256": "28f090d00987bfa5e2667ad3fd4f6e53b3aa865939deb59f10fd069b3c426764",
+      "scores": {
+        "volatility_score": 4.5,
+        "backing_score": 3.5,
+        "liquidity_score": 3.0,
+        "underlying_score": 3.5,
+        "structural_score": 4.0,
+        "issuer_score": 3.5,
+        "overall_score": 3.5
+      },
+      "last_verified": "2026-06-07",
+      "assessment_version": "siusd-targeted-financial-2026-11-26-v1",
+      "evidence_version": "sha256:b985fa2309c32bfca173303cfd4ae1b73e34f934ab2cfd9fedf00cab33030755",
+      "wrapper": "[data-savings-three-refresh]",
+      "prior_source": "src/content/reports/siusd.md",
+      "prior_source_sha256": "a302a85d352b7a537d5755f0c077c605d6cb56a0d89c23d22d39985318ea525c",
+      "staging_url": "https://staging.tidresearch.com/reports/siusd/",
+      "pinned_url": "https://6b07ce3e410b477ac2f77b85--tidresearch-staging.netlify.app/reports/siusd/",
+      "pinned_sha256": "a76c74da754febeb3545cd1d1fa7f1cfa1ea83952438e5ab687f1d35667f93ac",
+      "canonical_sha256": "a76c74da754febeb3545cd1d1fa7f1cfa1ea83952438e5ab687f1d35667f93ac",
+      "deployment_sha1": "c9859631bf66beff54f5197bcbe336c80332ffa2",
+      "authored_body_parity": true
+    },
+    {
+      "slug": "susn",
+      "candidate": "/home/danger/tidresearch/reviews/sfrxusd-siusd-susn-staging-2026-11-26/susn-candidate.md",
+      "candidate_sha256": "f4db90062318a11bb2058ceaf55913b2eb1c239952d56b8006adabae079cb4e8",
+      "scores": {
+        "volatility_score": 4.5,
+        "backing_score": 3.0,
+        "liquidity_score": 3.5,
+        "underlying_score": 3.0,
+        "structural_score": 4.0,
+        "issuer_score": 3.5,
+        "overall_score": 3.5
+      },
+      "last_verified": "2026-06-07",
+      "assessment_version": "susn-targeted-financial-2026-11-26-v1",
+      "evidence_version": "sha256:b985fa2309c32bfca173303cfd4ae1b73e34f934ab2cfd9fedf00cab33030755",
+      "wrapper": "[data-savings-three-refresh]",
+      "prior_source": "src/content/reports/susn.md",
+      "prior_source_sha256": "b14805b7d5fe34e811f7812baf85c074a4fd31cf01e70f3fc2f30fb0ac51c20e",
+      "staging_url": "https://staging.tidresearch.com/reports/susn/",
+      "pinned_url": "https://6b07ce3e410b477ac2f77b85--tidresearch-staging.netlify.app/reports/susn/",
+      "pinned_sha256": "a5fed69903838ac6842d899556deb9bd6f77ea43cf7a829e3b54d84a9f992def",
+      "canonical_sha256": "a5fed69903838ac6842d899556deb9bd6f77ea43cf7a829e3b54d84a9f992def",
+      "deployment_sha1": "ce3c6099fab3b7df20788dfaaabcab2b0087248e",
+      "authored_body_parity": true
+    }
+  ],
+  "production_deploy_unchanged": "6b07a1b14cde44b59a328301",
+  "browser_cases": 12,
+  "index_cases": 2,
+  "full_prebuild_and_build_passed": true,
+  "file_manifest_count": 221,
+  "scoped_preservation": {
+    "changed_existing": [
+      "/reports/index.html",
+      "/reports/sfrxusd/index.html"
+    ],
+    "restored_staging_reports": [
+      "siusd",
+      "susn"
+    ],
+    "new_assets": [],
+    "unrelated_existing_files_unchanged": 217,
+    "other_report_promotions": false
+  },
+  "public_source_links": [
+    {
+      "url": "https://tidresearch.com/dashboards/data/sfrxusd_backing.json",
+      "status": 200,
+      "sha256": "8b602eaef3778ae03d8bb7194e98fa49e91826c5519c77b615ee5903d674ddfd"
+    },
+    {
+      "url": "https://etherscan.io/block/26497465",
+      "status": 200,
+      "sha256": "3e0b0b5ba03175a8eb528ca8c1223e5485d76890647f69377f01d6c8e5afee65"
+    },
+    {
+      "url": "https://docs.frax.com/frxusd/stake-and-unstake-quickstart-ethereum",
+      "status": 200,
+      "sha256": "638f18d548720b9c27bccdafe5263d930bd60f8780e77d2f1c551645389ccbea"
+    }
+  ],
+  "scope_scores_whole_report_clocks_preserved": true,
+  "no_new_axis_fields": true,
+  "no_private_evidence_or_dashboard_changes": true,
+  "visual_review": "Mobile siUSD book claim and desktop sfrxUSD summary reviewed; clear scope and separate accounting/settlement clocks, no overflow or alert clutter.",
+  "retained_gaps": [
+    "sfrxUSD independent global coverage unestablished; LP reconstruction difference and mixed liability marks retained.",
+    "Shared Fraxtal inventory and tested route legs do not establish reserved Ethereum capacity, final cash or completed cross-chain settlement.",
+    "siUSD/sUSN exact wrapper getters and held balances reconcile book claims only; farm/strategy recovery, buffer allocation, aggregate unstaking obligations and cash access remain unresolved."
+  ],
+  "restored_missing_staging_entries": [
+    "siusd",
+    "susn"
+  ],
+  "original_score_assessed": "2026-11-05 for siUSD/sUSN, original snapshot/assessment IDs retained",
+  "source_files": "Versioned candidates and isolated Ethereum-qualified sidebar date branch; canonical production sources not replaced; no commit/push."
+}

@@ -1,0 +1,76 @@
+{
+  "manifest": "reviews/sfrxusd-siusd-susn-staging-2026-11-26/handoff-staged-v1.json",
+  "exit_code": 0,
+  "checks": [
+    {
+      "status": "PASS",
+      "check": "contract",
+      "detail": "Shared handoff v1 structure"
+    },
+    {
+      "status": "PASS",
+      "check": "authority",
+      "detail": "Scope consistent; authorization reference is not independently verified"
+    },
+    {
+      "status": "PASS",
+      "check": "completion_receipt_v1",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "selection",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "staging_served_browser_qa",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "staging_release_file_map",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "public_source_link_checks",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "sfrxusd_candidate",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "siusd_candidate",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "susn_candidate",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "ATTESTED",
+      "check": "evidence_acceptance",
+      "detail": "Recorded review by tidresearch; judgment not machine-verified"
+    },
+    {
+      "status": "PASS",
+      "check": "staging_complete",
+      "detail": "JSON values match"
+    },
+    {
+      "status": "PASS",
+      "check": "browser_pass",
+      "detail": "JSON values match"
+    },
+    {
+      "status": "GAP",
+      "check": "retained_evidence_limits",
+      "detail": "sfrxUSD independent global coverage unestablished; LP reconstruction difference and mixed liability marks retained.; Shared Fraxtal inventory and tested route legs do not establish reserved Ethereum capacity, final cash or completed cross-chain settlement.; siUSD/sUSN exact wrapper getters and held balances reconcile book claims only; farm/strategy recovery, buffer allocation, aggregate unstaking obligations and cash access remain unresolved.; reopen: Separately released independent reserve/strategy and liability reconciliation, end-to-end cross-chain settlement and exact wrapper holder cash execution."
+    }
+  ]
+}

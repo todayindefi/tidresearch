@@ -1,0 +1,63 @@
+[
+  {
+    "slug": "sfrxusd",
+    "candidate": "/home/danger/tidresearch/reviews/sfrxusd-siusd-susn-staging-2026-11-26/sfrxusd-candidate.md",
+    "candidate_sha256": "50c1b1e2bd6e2f114e3e87fda2ec6780b1ef08df8eb5b4e007d0e18643f74c01",
+    "scores": {
+      "volatility_score": 6.5,
+      "backing_score": 5.0,
+      "liquidity_score": 5.0,
+      "underlying_score": 4.0,
+      "structural_score": 3.5,
+      "issuer_score": 5.0,
+      "redemption_score": 5.0,
+      "overall_score": 4.5
+    },
+    "last_verified": "2026-10-15",
+    "assessment_version": "sfrxusd-targeted-financial-2026-11-26-v1",
+    "evidence_version": "sha256:b985fa2309c32bfca173303cfd4ae1b73e34f934ab2cfd9fedf00cab33030755",
+    "wrapper": "[data-savings-three-refresh]",
+    "prior_source": "src/content/reports/sfrxusd.md",
+    "prior_source_sha256": "5b50bbf00799dce30834414cfc9d5076321d64083e1011d76e58b7f3c3ff0b93"
+  },
+  {
+    "slug": "siusd",
+    "candidate": "/home/danger/tidresearch/reviews/sfrxusd-siusd-susn-staging-2026-11-26/siusd-candidate.md",
+    "candidate_sha256": "28f090d00987bfa5e2667ad3fd4f6e53b3aa865939deb59f10fd069b3c426764",
+    "scores": {
+      "volatility_score": 4.5,
+      "backing_score": 3.5,
+      "liquidity_score": 3.0,
+      "underlying_score": 3.5,
+      "structural_score": 4.0,
+      "issuer_score": 3.5,
+      "overall_score": 3.5
+    },
+    "last_verified": "2026-06-07",
+    "assessment_version": "siusd-targeted-financial-2026-11-26-v1",
+    "evidence_version": "sha256:b985fa2309c32bfca173303cfd4ae1b73e34f934ab2cfd9fedf00cab33030755",
+    "wrapper": "[data-savings-three-refresh]",
+    "prior_source": "src/content/reports/siusd.md",
+    "prior_source_sha256": "a302a85d352b7a537d5755f0c077c605d6cb56a0d89c23d22d39985318ea525c"
+  },
+  {
+    "slug": "susn",
+    "candidate": "/home/danger/tidresearch/reviews/sfrxusd-siusd-susn-staging-2026-11-26/susn-candidate.md",
+    "candidate_sha256": "f4db90062318a11bb2058ceaf55913b2eb1c239952d56b8006adabae079cb4e8",
+    "scores": {
+      "volatility_score": 4.5,
+      "backing_score": 3.0,
+      "liquidity_score": 3.5,
+      "underlying_score": 3.0,
+      "structural_score": 4.0,
+      "issuer_score": 3.5,
+      "overall_score": 3.5
+    },
+    "last_verified": "2026-06-07",
+    "assessment_version": "susn-targeted-financial-2026-11-26-v1",
+    "evidence_version": "sha256:b985fa2309c32bfca173303cfd4ae1b73e34f934ab2cfd9fedf00cab33030755",
+    "wrapper": "[data-savings-three-refresh]",
+    "prior_source": "src/content/reports/susn.md",
+    "prior_source_sha256": "b14805b7d5fe34e811f7812baf85c074a4fd31cf01e70f3fc2f30fb0ac51c20e"
+  }
+]

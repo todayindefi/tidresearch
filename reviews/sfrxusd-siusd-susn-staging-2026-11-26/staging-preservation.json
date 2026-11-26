@@ -1,0 +1,13 @@
+{
+  "changed_existing": [
+    "/reports/index.html",
+    "/reports/sfrxusd/index.html"
+  ],
+  "restored_staging_reports": [
+    "siusd",
+    "susn"
+  ],
+  "new_assets": [],
+  "unrelated_existing_files_unchanged": 217,
+  "other_report_promotions": false
+}

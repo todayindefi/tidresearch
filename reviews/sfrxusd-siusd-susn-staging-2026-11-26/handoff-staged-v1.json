@@ -1,0 +1,247 @@
+{
+  "contract_version": 1,
+  "task_id": "sfrxusd-siusd-susn-staging-2026-11-26-v1",
+  "summary": "sfrxUSD issuer accounting/cross-chain inventory and siUSD/sUSN exact wrapper book claims staged",
+  "owner": "tidresearch",
+  "recipient": "riskAnalyst",
+  "state": "evidence_ready",
+  "authority": {
+    "max_stage": "staging",
+    "reference": "User authorized continuing the three prioritized asset refreshes without routine pauses"
+  },
+  "scope": [
+    {
+      "project": "frax",
+      "component": "sfrxusd",
+      "chain_id": "eip155:1",
+      "identifiers": [
+        "0xcf62F905562626CfcDD2261162a51fd02Fc9c5b6"
+      ]
+    },
+    {
+      "project": "infinifi",
+      "component": "siusd",
+      "chain_id": "eip155:1",
+      "identifiers": [
+        "0xdbdc1ef57537e34680b898e1febd3d68c7389bcb"
+      ]
+    },
+    {
+      "project": "noon",
+      "component": "susn",
+      "chain_id": "eip155:1",
+      "identifiers": [
+        "0xe24a3dc889621612422a64e6388927901608b91d"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "completion_receipt_v1",
+      "path": "/home/danger/tidresearch/reviews/sfrxusd-siusd-susn-staging-2026-11-26/completion-receipt-v1.json",
+      "sha256": "8bec545fedf9088846ff48d9414142ca1c3af1eaa1204dc0d9925c119208495a",
+      "scope": {
+        "project": "frax",
+        "component": "sfrxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcf62F905562626CfcDD2261162a51fd02Fc9c5b6"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/sfrxusd/",
+        "https://staging.tidresearch.com/reports/siusd/",
+        "https://staging.tidresearch.com/reports/susn/"
+      ],
+      "observed_at": "2026-11-26T06:15:31.134698+00:00",
+      "retrieved_at": "2026-11-26T06:15:31.134698+00:00",
+      "clock_note": "Consumer staging QA time only; original accounting/allocation/control and full-verification dates retained."
+    },
+    {
+      "id": "selection",
+      "path": "/home/danger/tidresearch/reviews/sfrxusd-siusd-susn-staging-2026-11-26/selection.json",
+      "sha256": "5d9939d7d586f5bba2fba5da5bf72eac1feda46ee8be7f1f354339f6c8d5b1d2",
+      "scope": {
+        "project": "frax",
+        "component": "sfrxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcf62F905562626CfcDD2261162a51fd02Fc9c5b6"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/sfrxusd/",
+        "https://staging.tidresearch.com/reports/siusd/",
+        "https://staging.tidresearch.com/reports/susn/"
+      ],
+      "observed_at": "2026-11-26T06:15:31.134698+00:00",
+      "retrieved_at": "2026-11-26T06:15:31.134698+00:00",
+      "clock_note": "Consumer staging QA time only; original accounting/allocation/control and full-verification dates retained."
+    },
+    {
+      "id": "staging_served_browser_qa",
+      "path": "/home/danger/tidresearch/reviews/sfrxusd-siusd-susn-staging-2026-11-26/staging-served-browser-qa.json",
+      "sha256": "8325d9b7aec2f5eb5975319475d31f25065012227186555bc0ff800f32410c67",
+      "scope": {
+        "project": "frax",
+        "component": "sfrxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcf62F905562626CfcDD2261162a51fd02Fc9c5b6"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/sfrxusd/",
+        "https://staging.tidresearch.com/reports/siusd/",
+        "https://staging.tidresearch.com/reports/susn/"
+      ],
+      "observed_at": "2026-11-26T06:15:31.134698+00:00",
+      "retrieved_at": "2026-11-26T06:15:31.134698+00:00",
+      "clock_note": "Consumer staging QA time only; original accounting/allocation/control and full-verification dates retained."
+    },
+    {
+      "id": "staging_release_file_map",
+      "path": "/home/danger/tidresearch/reviews/sfrxusd-siusd-susn-staging-2026-11-26/staging-release-file-map.json",
+      "sha256": "dfdd993da3867b6203badb6dcd40f6f0ed1375637c77b8bbdb878a1cd1ed3b53",
+      "scope": {
+        "project": "frax",
+        "component": "sfrxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcf62F905562626CfcDD2261162a51fd02Fc9c5b6"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/sfrxusd/",
+        "https://staging.tidresearch.com/reports/siusd/",
+        "https://staging.tidresearch.com/reports/susn/"
+      ],
+      "observed_at": "2026-11-26T06:15:31.134698+00:00",
+      "retrieved_at": "2026-11-26T06:15:31.134698+00:00",
+      "clock_note": "Consumer staging QA time only; original accounting/allocation/control and full-verification dates retained."
+    },
+    {
+      "id": "public_source_link_checks",
+      "path": "/home/danger/tidresearch/reviews/sfrxusd-siusd-susn-staging-2026-11-26/public-source-link-checks.json",
+      "sha256": "2a3d6cd4e84d9329cec62bf9985e0ea922ae755868e1f61e346aba6ae5804811",
+      "scope": {
+        "project": "frax",
+        "component": "sfrxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcf62F905562626CfcDD2261162a51fd02Fc9c5b6"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/sfrxusd/",
+        "https://staging.tidresearch.com/reports/siusd/",
+        "https://staging.tidresearch.com/reports/susn/"
+      ],
+      "observed_at": "2026-11-26T06:15:31.134698+00:00",
+      "retrieved_at": "2026-11-26T06:15:31.134698+00:00",
+      "clock_note": "Consumer staging QA time only; original accounting/allocation/control and full-verification dates retained."
+    },
+    {
+      "id": "sfrxusd_candidate",
+      "path": "/home/danger/tidresearch/reviews/sfrxusd-siusd-susn-staging-2026-11-26/sfrxusd-candidate.md",
+      "sha256": "50c1b1e2bd6e2f114e3e87fda2ec6780b1ef08df8eb5b4e007d0e18643f74c01",
+      "scope": {
+        "project": "frax",
+        "component": "sfrxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcf62F905562626CfcDD2261162a51fd02Fc9c5b6"
+        ]
+      },
+      "version": "sfrxusd-targeted-financial-2026-11-26-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/sfrxusd/"
+      ],
+      "observed_at": "2026-11-26T06:15:31.134698+00:00",
+      "retrieved_at": "2026-11-26T06:15:31.134698+00:00",
+      "clock_note": "Authored candidate check time, not fresh underlying observations."
+    },
+    {
+      "id": "siusd_candidate",
+      "path": "/home/danger/tidresearch/reviews/sfrxusd-siusd-susn-staging-2026-11-26/siusd-candidate.md",
+      "sha256": "28f090d00987bfa5e2667ad3fd4f6e53b3aa865939deb59f10fd069b3c426764",
+      "scope": {
+        "project": "infinifi",
+        "component": "siusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xdbdc1ef57537e34680b898e1febd3d68c7389bcb"
+        ]
+      },
+      "version": "siusd-targeted-financial-2026-11-26-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/siusd/"
+      ],
+      "observed_at": "2026-11-26T06:15:31.134698+00:00",
+      "retrieved_at": "2026-11-26T06:15:31.134698+00:00",
+      "clock_note": "Authored candidate check time, not fresh underlying observations."
+    },
+    {
+      "id": "susn_candidate",
+      "path": "/home/danger/tidresearch/reviews/sfrxusd-siusd-susn-staging-2026-11-26/susn-candidate.md",
+      "sha256": "f4db90062318a11bb2058ceaf55913b2eb1c239952d56b8006adabae079cb4e8",
+      "scope": {
+        "project": "noon",
+        "component": "susn",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xe24a3dc889621612422a64e6388927901608b91d"
+        ]
+      },
+      "version": "susn-targeted-financial-2026-11-26-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/susn/"
+      ],
+      "observed_at": "2026-11-26T06:15:31.134698+00:00",
+      "retrieved_at": "2026-11-26T06:15:31.134698+00:00",
+      "clock_note": "Authored candidate check time, not fresh underlying observations."
+    }
+  ],
+  "checks": [
+    {
+      "id": "evidence_acceptance",
+      "kind": "review",
+      "required": true,
+      "status": "accepted",
+      "reviewer": "tidresearch",
+      "artifact": "completion_receipt_v1",
+      "note": "Scoped public brief hash, prior released candidate continuity, grades/full dates, exact identities, sfrxUSD issuer versus independent/cross-chain evidence, siUSD/sUSN wrapper book versus underlying recovery/cash settlement, normal served browser/hash/index coexistence checked. This is consumer publication QA, no new RA rating or private evidence grant."
+    },
+    {
+      "id": "staging_complete",
+      "kind": "json_equals",
+      "required": true,
+      "artifact": "completion_receipt_v1",
+      "pointer": "/staging_complete",
+      "expected": true
+    },
+    {
+      "id": "browser_pass",
+      "kind": "json_equals",
+      "required": true,
+      "artifact": "staging_served_browser_qa",
+      "pointer": "/all_passed",
+      "expected": true
+    }
+  ],
+  "gaps": [
+    {
+      "id": "retained_evidence_limits",
+      "description": "sfrxUSD independent global coverage unestablished; LP reconstruction difference and mixed liability marks retained.; Shared Fraxtal inventory and tested route legs do not establish reserved Ethereum capacity, final cash or completed cross-chain settlement.; siUSD/sUSN exact wrapper getters and held balances reconcile book claims only; farm/strategy recovery, buffer allocation, aggregate unstaking obligations and cash access remain unresolved.",
+      "blocking": false,
+      "reopen_when": "Separately released independent reserve/strategy and liability reconciliation, end-to-end cross-chain settlement and exact wrapper holder cash execution."
+    }
+  ],
+  "evidence_version": "sha256:b985fa2309c32bfca173303cfd4ae1b73e34f934ab2cfd9fedf00cab33030755",
+  "assessment_version": "sfrxusd-siusd-susn-staging-2026-11-26-v1"
+}

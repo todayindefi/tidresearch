@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://tidresearch.com/dashboards/data/sfrxusd_backing.json",
+    "status": 200,
+    "sha256": "8b602eaef3778ae03d8bb7194e98fa49e91826c5519c77b615ee5903d674ddfd"
+  },
+  {
+    "url": "https://etherscan.io/block/26497465",
+    "status": 200,
+    "sha256": "3e0b0b5ba03175a8eb528ca8c1223e5485d76890647f69377f01d6c8e5afee65"
+  },
+  {
+    "url": "https://docs.frax.com/frxusd/stake-and-unstake-quickstart-ethereum",
+    "status": 200,
+    "sha256": "638f18d548720b9c27bccdafe5263d930bd60f8780e77d2f1c551645389ccbea"
+  }
+]
