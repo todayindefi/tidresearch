@@ -1,0 +1,31 @@
+{
+  "included": [
+    "reviews/strategy-hastra-alignment-2026-11-26/README.md",
+    "reviews/strategy-hastra-alignment-2026-11-26/RiskSidebar-scoped.patch",
+    "reviews/strategy-hastra-alignment-2026-11-26/candidates/hastra-prime.md",
+    "reviews/strategy-hastra-alignment-2026-11-26/candidates/mstr.md",
+    "reviews/strategy-hastra-alignment-2026-11-26/candidates/strc.md",
+    "reviews/strategy-hastra-alignment-2026-11-26/checker-production-v1.json",
+    "reviews/strategy-hastra-alignment-2026-11-26/checker-request-linked-v1.json",
+    "reviews/strategy-hastra-alignment-2026-11-26/checker-staged-v1.json",
+    "reviews/strategy-hastra-alignment-2026-11-26/dashboard-public-parity-v1.json",
+    "reviews/strategy-hastra-alignment-2026-11-26/handoff-production-v1.json",
+    "reviews/strategy-hastra-alignment-2026-11-26/handoff-request-linked-v1.json",
+    "reviews/strategy-hastra-alignment-2026-11-26/handoff-staged-v1.json",
+    "reviews/strategy-hastra-alignment-2026-11-26/production-completion-receipt-v1.json",
+    "reviews/strategy-hastra-alignment-2026-11-26/production-preservation.json",
+    "reviews/strategy-hastra-alignment-2026-11-26/production-release-file-map.json",
+    "reviews/strategy-hastra-alignment-2026-11-26/production-served-browser-qa.json",
+    "reviews/strategy-hastra-alignment-2026-11-26/request-linked-recheck-v1.json",
+    "reviews/strategy-hastra-alignment-2026-11-26/selection.json",
+    "reviews/strategy-hastra-alignment-2026-11-26/source-ledger-v1.json",
+    "reviews/strategy-hastra-alignment-2026-11-26/source-style-scope-qa-v1.json",
+    "reviews/strategy-hastra-alignment-2026-11-26/staging-completion-receipt-v1.json",
+    "reviews/strategy-hastra-alignment-2026-11-26/staging-preservation.json",
+    "reviews/strategy-hastra-alignment-2026-11-26/staging-release-file-map.json",
+    "reviews/strategy-hastra-alignment-2026-11-26/staging-served-browser-qa.json"
+  ],
+  "scope": "Only accepted MSTR/STRC/Hastra PRIME candidates, scoped sidebar overlay and required checked release receipts. Canonical pre-existing edits and all unrelated work preserved.",
+  "production_deploy": "6b07edba4b2c7eeb5a7a2c63",
+  "no_new_deployment": true
+}

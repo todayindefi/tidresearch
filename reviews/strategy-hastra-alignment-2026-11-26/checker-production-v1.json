@@ -1,0 +1,141 @@
+{
+  "manifest": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/handoff-production-v1.json",
+  "exit_code": 0,
+  "checks": [
+    {
+      "status": "PASS",
+      "check": "contract",
+      "detail": "Shared handoff v1 structure"
+    },
+    {
+      "status": "PASS",
+      "check": "authority",
+      "detail": "Scope consistent; authorization reference is not independently verified"
+    },
+    {
+      "status": "PASS",
+      "check": "a0_production_completion_receipt_v1",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "a0_production_served_browser_qa",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "a0_selection",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "a0_source_style_scope_qa_v1",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "a0_dashboard_public_parity_v1",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "a0_production_release_file_map",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "candidate_0",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "a1_production_completion_receipt_v1",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "a1_production_served_browser_qa",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "a1_selection",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "a1_source_style_scope_qa_v1",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "a1_dashboard_public_parity_v1",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "a1_production_release_file_map",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "candidate_1",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "a2_production_completion_receipt_v1",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "a2_production_served_browser_qa",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "a2_selection",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "a2_source_style_scope_qa_v1",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "a2_dashboard_public_parity_v1",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "a2_production_release_file_map",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "candidate_2",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "ATTESTED",
+      "check": "evidence_acceptance",
+      "detail": "Recorded review by tidresearch; judgment not machine-verified"
+    },
+    {
+      "status": "PASS",
+      "check": "release_qa",
+      "detail": "JSON values match"
+    },
+    {
+      "status": "PASS",
+      "check": "browser_qa",
+      "detail": "JSON values match"
+    },
+    {
+      "status": "GAP",
+      "check": "retained_limits",
+      "detail": "Strategy current complete liability/outstanding register, executable exchange depth, cash ringfencing, complete controls and durable funding remain unverified.; STRC is listed preferred equity; no universal par redemption, corporate BTC withdrawal, future payment guarantee or wrapper pass-through.; Hastra book reconstruction is wYLDS-only, not PRIME coverage, FCC assurance, independent loan quality/recovery or executable cash.; Hastra current recursive authority/audit parity, loan performance and sized primary/secondary settlement remain unresolved; older financial and control clocks preserved.; reopen: Separate cleared current liability, controls, holder, deployed-code, loan or executable settlement evidence."
+    }
+  ]
+}

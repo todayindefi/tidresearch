@@ -1,0 +1,50 @@
+{
+  "all_passed": true,
+  "bm_release": "61d0b21191fc289f9519ecaf7e7ac64ccc608207",
+  "checked_bm_qa_sha256": "26051f7fa3aa6c3a38759b3fd1047a400d56c5691996a46c2771b91ef88a536e",
+  "rows": [
+    {
+      "url": "https://tidresearch.com/dashboards/?asset=mstr",
+      "status": 200,
+      "sha256": "9f62718e46fc34f8d3164a4cf1d2121014873fe537b030b8987678609c3a6b0d",
+      "bytes": 15937
+    },
+    {
+      "url": "https://tidresearch.com/dashboards/?asset=strc",
+      "status": 200,
+      "sha256": "9f62718e46fc34f8d3164a4cf1d2121014873fe537b030b8987678609c3a6b0d",
+      "bytes": 15937
+    },
+    {
+      "url": "https://tidresearch.com/dashboards/?asset=hastra-prime",
+      "status": 200,
+      "sha256": "9f62718e46fc34f8d3164a4cf1d2121014873fe537b030b8987678609c3a6b0d",
+      "bytes": 15937
+    },
+    {
+      "url": "https://todayindefi.github.io/backing-monitor/data/hastra_prime_backing.json",
+      "status": 200,
+      "sha256": "c0226c0cf4700d8ee452263747c01ef2b8c096f4ab0228d88759608f337d1054",
+      "bytes": 61695
+    },
+    {
+      "url": "https://todayindefi.github.io/backing-monitor/data/hastra_prime_backing_last_attempt.json",
+      "status": 200,
+      "sha256": "81ffd4327206833f2089f07641442ce7c627afa5cb43b6de20ef03d7193b9b74",
+      "bytes": 61793
+    },
+    {
+      "url": "https://todayindefi.github.io/backing-monitor/data/strc_backing.json",
+      "status": 200,
+      "sha256": "fa2f21256d32646920155bebf51a5294d78dc67cd8bac07b5ca36949f4ba48fe",
+      "bytes": 60652
+    }
+  ],
+  "direct_proxy_measurement_hash_parity": true,
+  "selected": "2026-11-26T00:49:43.680081Z",
+  "latest_attempt": "2026-11-26T01:49:05.954812Z",
+  "latest_attempt_stale": true,
+  "financial_balance_date": "2026-11-22",
+  "filing_date": "2026-11-23",
+  "report_hastra_latest_attempt_not_substituted_for_selected": true
+}

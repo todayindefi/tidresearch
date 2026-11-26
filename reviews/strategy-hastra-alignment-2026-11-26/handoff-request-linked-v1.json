@@ -1,0 +1,369 @@
+{
+  "contract_version": 1,
+  "task_id": "hastra-strategy-tidr-production-2026-11-26-v1-return",
+  "summary": "Request-linked acceptance: already published MSTR/STRC/Hastra PRIME revision rechecked, no further deployment needed",
+  "owner": "tidresearch",
+  "recipient": "riskAnalyst",
+  "state": "evidence_ready",
+  "authority": {
+    "max_stage": "production",
+    "reference": "User explicitly directed targeted MSTR/STRC/Hastra PRIME alignment after staging QA, then existing production refresh; no unrelated release."
+  },
+  "scope": [
+    {
+      "project": "hastra",
+      "component": "hastra-prime",
+      "chain_id": "eip155:1",
+      "identifiers": [
+        "0x19ebb35279a16207ec4ba82799cc64715065f7f6"
+      ]
+    },
+    {
+      "project": "strategy",
+      "component": "mstr",
+      "chain_id": "offchain",
+      "identifiers": [
+        "MSTR"
+      ]
+    },
+    {
+      "project": "strategy",
+      "component": "strc",
+      "chain_id": "offchain",
+      "identifiers": [
+        "STRC"
+      ]
+    }
+  ],
+  "evidence_version": "strategy-nov23-hastra-nov26-public-v1",
+  "assessment_version": "retained-authored-grades-no-new-assessment",
+  "artifacts": [
+    {
+      "id": "s0_request_linked_recheck_v1",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/request-linked-recheck-v1.json",
+      "sha256": "a44f3a4ce0ad9299270bf5f3e49c706581870ed99c130fe893944129e84f1ed9",
+      "scope": {
+        "project": "hastra",
+        "component": "hastra-prime",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0x19ebb35279a16207ec4ba82799cc64715065f7f6"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://tidresearch.com/reports/hastra-prime/"
+      ],
+      "observed_at": "2026-11-26T08:30:39.421039+00:00",
+      "retrieved_at": "2026-11-26T08:30:39.421039+00:00",
+      "clock_note": "Request correspondence and served consumer QA only; no refreshed financial/control or full-verification clock."
+    },
+    {
+      "id": "s0_production_completion_receipt_v1",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/production-completion-receipt-v1.json",
+      "sha256": "10a0a38dbe1d1f9134b2b12ca10db5ce63f726f743047daa4b9abb9906dc260c",
+      "scope": {
+        "project": "hastra",
+        "component": "hastra-prime",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0x19ebb35279a16207ec4ba82799cc64715065f7f6"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://tidresearch.com/reports/hastra-prime/"
+      ],
+      "observed_at": "2026-11-26T08:30:39.421039+00:00",
+      "retrieved_at": "2026-11-26T08:30:39.421039+00:00",
+      "clock_note": "Request correspondence and served consumer QA only; no refreshed financial/control or full-verification clock."
+    },
+    {
+      "id": "s0_staging_completion_receipt_v1",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/staging-completion-receipt-v1.json",
+      "sha256": "1f579e2d5bbc45847c38f8a08dd10d5c9a3e419fced4647aaee4e4aab01456b3",
+      "scope": {
+        "project": "hastra",
+        "component": "hastra-prime",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0x19ebb35279a16207ec4ba82799cc64715065f7f6"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://tidresearch.com/reports/hastra-prime/"
+      ],
+      "observed_at": "2026-11-26T08:30:39.421039+00:00",
+      "retrieved_at": "2026-11-26T08:30:39.421039+00:00",
+      "clock_note": "Request correspondence and served consumer QA only; no refreshed financial/control or full-verification clock."
+    },
+    {
+      "id": "s0_production_served_browser_qa",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/production-served-browser-qa.json",
+      "sha256": "207d9338176444907dbef6ccd0a9d1df64266d98d26f8a47b1187046b958d3a5",
+      "scope": {
+        "project": "hastra",
+        "component": "hastra-prime",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0x19ebb35279a16207ec4ba82799cc64715065f7f6"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://tidresearch.com/reports/hastra-prime/"
+      ],
+      "observed_at": "2026-11-26T08:30:39.421039+00:00",
+      "retrieved_at": "2026-11-26T08:30:39.421039+00:00",
+      "clock_note": "Request correspondence and served consumer QA only; no refreshed financial/control or full-verification clock."
+    },
+    {
+      "id": "s0_staging_served_browser_qa",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/staging-served-browser-qa.json",
+      "sha256": "e11a3a05259ebe25e9448cfc37fa39aa2ba6813d48635eca88d5bcd3c4fb3b91",
+      "scope": {
+        "project": "hastra",
+        "component": "hastra-prime",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0x19ebb35279a16207ec4ba82799cc64715065f7f6"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://tidresearch.com/reports/hastra-prime/"
+      ],
+      "observed_at": "2026-11-26T08:30:39.421039+00:00",
+      "retrieved_at": "2026-11-26T08:30:39.421039+00:00",
+      "clock_note": "Request correspondence and served consumer QA only; no refreshed financial/control or full-verification clock."
+    },
+    {
+      "id": "s1_request_linked_recheck_v1",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/request-linked-recheck-v1.json",
+      "sha256": "a44f3a4ce0ad9299270bf5f3e49c706581870ed99c130fe893944129e84f1ed9",
+      "scope": {
+        "project": "strategy",
+        "component": "mstr",
+        "chain_id": "offchain",
+        "identifiers": [
+          "MSTR"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://tidresearch.com/reports/mstr/"
+      ],
+      "observed_at": "2026-11-26T08:30:39.421039+00:00",
+      "retrieved_at": "2026-11-26T08:30:39.421039+00:00",
+      "clock_note": "Request correspondence and served consumer QA only; no refreshed financial/control or full-verification clock."
+    },
+    {
+      "id": "s1_production_completion_receipt_v1",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/production-completion-receipt-v1.json",
+      "sha256": "10a0a38dbe1d1f9134b2b12ca10db5ce63f726f743047daa4b9abb9906dc260c",
+      "scope": {
+        "project": "strategy",
+        "component": "mstr",
+        "chain_id": "offchain",
+        "identifiers": [
+          "MSTR"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://tidresearch.com/reports/mstr/"
+      ],
+      "observed_at": "2026-11-26T08:30:39.421039+00:00",
+      "retrieved_at": "2026-11-26T08:30:39.421039+00:00",
+      "clock_note": "Request correspondence and served consumer QA only; no refreshed financial/control or full-verification clock."
+    },
+    {
+      "id": "s1_staging_completion_receipt_v1",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/staging-completion-receipt-v1.json",
+      "sha256": "1f579e2d5bbc45847c38f8a08dd10d5c9a3e419fced4647aaee4e4aab01456b3",
+      "scope": {
+        "project": "strategy",
+        "component": "mstr",
+        "chain_id": "offchain",
+        "identifiers": [
+          "MSTR"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://tidresearch.com/reports/mstr/"
+      ],
+      "observed_at": "2026-11-26T08:30:39.421039+00:00",
+      "retrieved_at": "2026-11-26T08:30:39.421039+00:00",
+      "clock_note": "Request correspondence and served consumer QA only; no refreshed financial/control or full-verification clock."
+    },
+    {
+      "id": "s1_production_served_browser_qa",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/production-served-browser-qa.json",
+      "sha256": "207d9338176444907dbef6ccd0a9d1df64266d98d26f8a47b1187046b958d3a5",
+      "scope": {
+        "project": "strategy",
+        "component": "mstr",
+        "chain_id": "offchain",
+        "identifiers": [
+          "MSTR"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://tidresearch.com/reports/mstr/"
+      ],
+      "observed_at": "2026-11-26T08:30:39.421039+00:00",
+      "retrieved_at": "2026-11-26T08:30:39.421039+00:00",
+      "clock_note": "Request correspondence and served consumer QA only; no refreshed financial/control or full-verification clock."
+    },
+    {
+      "id": "s1_staging_served_browser_qa",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/staging-served-browser-qa.json",
+      "sha256": "e11a3a05259ebe25e9448cfc37fa39aa2ba6813d48635eca88d5bcd3c4fb3b91",
+      "scope": {
+        "project": "strategy",
+        "component": "mstr",
+        "chain_id": "offchain",
+        "identifiers": [
+          "MSTR"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://tidresearch.com/reports/mstr/"
+      ],
+      "observed_at": "2026-11-26T08:30:39.421039+00:00",
+      "retrieved_at": "2026-11-26T08:30:39.421039+00:00",
+      "clock_note": "Request correspondence and served consumer QA only; no refreshed financial/control or full-verification clock."
+    },
+    {
+      "id": "s2_request_linked_recheck_v1",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/request-linked-recheck-v1.json",
+      "sha256": "a44f3a4ce0ad9299270bf5f3e49c706581870ed99c130fe893944129e84f1ed9",
+      "scope": {
+        "project": "strategy",
+        "component": "strc",
+        "chain_id": "offchain",
+        "identifiers": [
+          "STRC"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://tidresearch.com/reports/strc/"
+      ],
+      "observed_at": "2026-11-26T08:30:39.421039+00:00",
+      "retrieved_at": "2026-11-26T08:30:39.421039+00:00",
+      "clock_note": "Request correspondence and served consumer QA only; no refreshed financial/control or full-verification clock."
+    },
+    {
+      "id": "s2_production_completion_receipt_v1",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/production-completion-receipt-v1.json",
+      "sha256": "10a0a38dbe1d1f9134b2b12ca10db5ce63f726f743047daa4b9abb9906dc260c",
+      "scope": {
+        "project": "strategy",
+        "component": "strc",
+        "chain_id": "offchain",
+        "identifiers": [
+          "STRC"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://tidresearch.com/reports/strc/"
+      ],
+      "observed_at": "2026-11-26T08:30:39.421039+00:00",
+      "retrieved_at": "2026-11-26T08:30:39.421039+00:00",
+      "clock_note": "Request correspondence and served consumer QA only; no refreshed financial/control or full-verification clock."
+    },
+    {
+      "id": "s2_staging_completion_receipt_v1",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/staging-completion-receipt-v1.json",
+      "sha256": "1f579e2d5bbc45847c38f8a08dd10d5c9a3e419fced4647aaee4e4aab01456b3",
+      "scope": {
+        "project": "strategy",
+        "component": "strc",
+        "chain_id": "offchain",
+        "identifiers": [
+          "STRC"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://tidresearch.com/reports/strc/"
+      ],
+      "observed_at": "2026-11-26T08:30:39.421039+00:00",
+      "retrieved_at": "2026-11-26T08:30:39.421039+00:00",
+      "clock_note": "Request correspondence and served consumer QA only; no refreshed financial/control or full-verification clock."
+    },
+    {
+      "id": "s2_production_served_browser_qa",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/production-served-browser-qa.json",
+      "sha256": "207d9338176444907dbef6ccd0a9d1df64266d98d26f8a47b1187046b958d3a5",
+      "scope": {
+        "project": "strategy",
+        "component": "strc",
+        "chain_id": "offchain",
+        "identifiers": [
+          "STRC"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://tidresearch.com/reports/strc/"
+      ],
+      "observed_at": "2026-11-26T08:30:39.421039+00:00",
+      "retrieved_at": "2026-11-26T08:30:39.421039+00:00",
+      "clock_note": "Request correspondence and served consumer QA only; no refreshed financial/control or full-verification clock."
+    },
+    {
+      "id": "s2_staging_served_browser_qa",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/staging-served-browser-qa.json",
+      "sha256": "e11a3a05259ebe25e9448cfc37fa39aa2ba6813d48635eca88d5bcd3c4fb3b91",
+      "scope": {
+        "project": "strategy",
+        "component": "strc",
+        "chain_id": "offchain",
+        "identifiers": [
+          "STRC"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://tidresearch.com/reports/strc/"
+      ],
+      "observed_at": "2026-11-26T08:30:39.421039+00:00",
+      "retrieved_at": "2026-11-26T08:30:39.421039+00:00",
+      "clock_note": "Request correspondence and served consumer QA only; no refreshed financial/control or full-verification clock."
+    }
+  ],
+  "checks": [
+    {
+      "id": "evidence_acceptance",
+      "kind": "review",
+      "required": true,
+      "status": "accepted",
+      "reviewer": "tidresearch",
+      "artifact": "s0_request_linked_recheck_v1",
+      "note": "Exact request scopes and brief hashes reconciled with completed stage/production release and served pages. Accepted original grades, dates, prior browser QA, pinned and canonical authored hashes. This consumer handback does not replace a risk assessment."
+    },
+    {
+      "id": "request_covered",
+      "kind": "json_equals",
+      "required": true,
+      "artifact": "s0_request_linked_recheck_v1",
+      "pointer": "/all_passed",
+      "expected": true
+    }
+  ],
+  "gaps": [
+    {
+      "id": "retained_limits",
+      "description": "Strategy current complete liability/outstanding register, executable exchange depth, cash ringfencing, complete controls and durable funding remain unverified.; STRC is listed preferred equity; no universal par redemption, corporate BTC withdrawal, future payment guarantee or wrapper pass-through.; Hastra book reconstruction is wYLDS-only, not PRIME coverage, FCC assurance, independent loan quality/recovery or executable cash.; Hastra current recursive authority/audit parity, loan performance and sized primary/secondary settlement remain unresolved; older financial and control clocks preserved.",
+      "blocking": false,
+      "reopen_when": "Separate cleared current liability, controls, holder, deployed-code, loan or executable settlement evidence."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "source": "STRATEGY-SCREEN.md",
+    "sha256": "e801bce66c20385bb67733572a5250a08a8a327321232bf8b8b0211a554edc5c"
+  },
+  {
+    "source": "HASTRA-PRIME-SCREEN.md",
+    "sha256": "8271fc457601a4402d398d53222fc044500866e1aca0d10380b6c7b4ddb39a2b"
+  },
+  {
+    "source": "BM checked production handoff v1",
+    "sha256": "6dfde9fdcfa735e77fc046dc137b49bf65fe2571a97229beb3d06c5b07bde745"
+  },
+  {
+    "source": "https://tidresearch.com/dashboards/data/hastra_prime_backing.json",
+    "sha256": "c0226c0cf4700d8ee452263747c01ef2b8c096f4ab0228d88759608f337d1054"
+  },
+  {
+    "source": "https://tidresearch.com/dashboards/data/hastra_prime_backing_last_attempt.json",
+    "sha256": "81ffd4327206833f2089f07641442ce7c627afa5cb43b6de20ef03d7193b9b74"
+  },
+  {
+    "source": "https://tidresearch.com/dashboards/data/strc_backing.json",
+    "sha256": "fa2f21256d32646920155bebf51a5294d78dc67cd8bac07b5ca36949f4ba48fe"
+  }
+]

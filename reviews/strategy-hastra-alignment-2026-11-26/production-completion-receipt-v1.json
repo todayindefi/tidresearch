@@ -1,0 +1,159 @@
+{
+  "all_passed": true,
+  "phase": "production",
+  "checked_at": "2026-11-26T08:29:32.686774+00:00",
+  "deploy_id": "6b07edba4b2c7eeb5a7a2c63",
+  "reports": [
+    {
+      "slug": "mstr",
+      "candidate": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/candidates/mstr.md",
+      "candidate_sha256": "5eba782664b79bbce854211e4bba7165cd374f6841f1dd47f98bbc62552f2f59",
+      "scores": {
+        "overall_score": 3.5,
+        "balance_sheet_score": 5.0,
+        "funding_model_score": 3.0,
+        "refinancing_capacity_score": 4.5,
+        "governance_score": 4.5
+      },
+      "full_verified": "2026-08-26",
+      "original_date": "2026-05-30",
+      "targeted_revision": "2026-11-26",
+      "scope": [
+        "listed issuer security, no token wrapper grade"
+      ],
+      "grade_basis_assessment_version": "strategy-8k-2026-11-16-v1",
+      "source_revision_version": "strategy-hastra-alignment-2026-11-26-v1",
+      "wrapper": "[data-strategy-scoped-report]",
+      "url": "https://tidresearch.com/reports/mstr/",
+      "pinned_url": "https://6b07edba4b2c7eeb5a7a2c63--tidresearch.netlify.app/reports/mstr/",
+      "pinned_sha256": "4d58c9a64d6065532324b1ec1309929c3a77839269878423de8fd825d839f0f5",
+      "canonical_sha256": "479b3026030667fc663494b6c0900bbff1a3af46a0c8371f25dd8d5842ee7ffe",
+      "deployment_sha1": "45895873c72bd684adc0e6e77dd23076ff99c819",
+      "canonical_authored_DOM_exact": true
+    },
+    {
+      "slug": "strc",
+      "candidate": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/candidates/strc.md",
+      "candidate_sha256": "6e43b7c7daf2366bd38f58e59c7759a605bc493ae15fb1afae4a67bfffb6b2d6",
+      "scores": {
+        "overall_score": 3.0,
+        "volatility_score": 5.0,
+        "liquidity_score": 7.0,
+        "counterparty_score": 3.0,
+        "redemption_score": 5.0
+      },
+      "full_verified": "2026-08-24",
+      "original_date": "2026-05-29",
+      "targeted_revision": "2026-11-26",
+      "scope": [
+        "listed issuer security, no token wrapper grade"
+      ],
+      "grade_basis_assessment_version": "strategy-8k-2026-11-16-v1",
+      "source_revision_version": "strategy-hastra-alignment-2026-11-26-v1",
+      "wrapper": "[data-strategy-scoped-report]",
+      "url": "https://tidresearch.com/reports/strc/",
+      "pinned_url": "https://6b07edba4b2c7eeb5a7a2c63--tidresearch.netlify.app/reports/strc/",
+      "pinned_sha256": "a3f4451a052cc6db84488c87ef77caff9a855868abccf9abc51bd118c0ae5c4b",
+      "canonical_sha256": "d7975a11a930e6ab9f9a15962c028b7cdf0a3d0ddb015c87225dc00e2125f2f0",
+      "deployment_sha1": "cba899181e1c9817a851676806220c9048c6ef09",
+      "canonical_authored_DOM_exact": true
+    },
+    {
+      "slug": "hastra-prime",
+      "candidate": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/candidates/hastra-prime.md",
+      "candidate_sha256": "f75ea9dbdec0eda5cc8a29e2bcbfe15dacb27f1c917eb06eb47061e628e95a1a",
+      "scores": {
+        "volatility_score": 6.0,
+        "backing_score": 4.5,
+        "structural_score": 5.0,
+        "redemption_score": 6.0,
+        "underlying_score": 5.5,
+        "liquidity_score": 7.0,
+        "issuer_score": 6.5,
+        "overall_score": 4.5
+      },
+      "full_verified": "2026-09-11",
+      "original_date": "2026-07-25",
+      "targeted_revision": "2026-11-26",
+      "scope": [
+        "solana",
+        "ethereum"
+      ],
+      "grade_basis_assessment_version": "retained Hastra six-axis assessment",
+      "source_revision_version": "strategy-hastra-alignment-2026-11-26-v1",
+      "wrapper": "[data-hastra-figure-review]",
+      "url": "https://tidresearch.com/reports/hastra-prime/",
+      "pinned_url": "https://6b07edba4b2c7eeb5a7a2c63--tidresearch.netlify.app/reports/hastra-prime/",
+      "pinned_sha256": "034ce9f8e1ffe3920900a296747e2dce1137c2a502e1628734bce1bf5430f055",
+      "canonical_sha256": "231820f1e387587c046cdc390de83ef36e555de47f99bd88d647f127b04b0785",
+      "deployment_sha1": "44761584191d277d307b36c4b00ed1945ce78220",
+      "canonical_authored_DOM_exact": true
+    }
+  ],
+  "manifest_count": 204,
+  "preservation": {
+    "changed_existing": [
+      "/reports/hastra-prime/index.html",
+      "/reports/index.html",
+      "/reports/mstr/index.html",
+      "/reports/strc/index.html"
+    ],
+    "new_assets": [],
+    "unrelated_existing_files_unchanged": 200,
+    "unrelated_serialized_index_rows_unchanged": 47,
+    "USDai_sUSDai_pages_and_index_rows_unchanged": true,
+    "staging_site_unchanged": "6b07ed24051bc234404ff542"
+  },
+  "source_hashes": [
+    {
+      "source": "STRATEGY-SCREEN.md",
+      "sha256": "e801bce66c20385bb67733572a5250a08a8a327321232bf8b8b0211a554edc5c"
+    },
+    {
+      "source": "HASTRA-PRIME-SCREEN.md",
+      "sha256": "8271fc457601a4402d398d53222fc044500866e1aca0d10380b6c7b4ddb39a2b"
+    },
+    {
+      "source": "BM checked production handoff v1",
+      "sha256": "6dfde9fdcfa735e77fc046dc137b49bf65fe2571a97229beb3d06c5b07bde745"
+    },
+    {
+      "source": "https://tidresearch.com/dashboards/data/hastra_prime_backing.json",
+      "sha256": "c0226c0cf4700d8ee452263747c01ef2b8c096f4ab0228d88759608f337d1054"
+    },
+    {
+      "source": "https://tidresearch.com/dashboards/data/hastra_prime_backing_last_attempt.json",
+      "sha256": "81ffd4327206833f2089f07641442ce7c627afa5cb43b6de20ef03d7193b9b74"
+    },
+    {
+      "source": "https://tidresearch.com/dashboards/data/strc_backing.json",
+      "sha256": "fa2f21256d32646920155bebf51a5294d78dc67cd8bac07b5ca36949f4ba48fe"
+    }
+  ],
+  "BM_release": "61d0b21191fc289f9519ecaf7e7ac64ccc608207",
+  "source_clocks": {
+    "Strategy_filing": "2026-11-23",
+    "Strategy_balance": "2026-11-22",
+    "Strategy_activity": "2026-11-16/2026-11-22",
+    "Hastra_selected": "2026-11-26T00:49:43.680081Z",
+    "Hastra_latest_attempt": "2026-11-26T01:49:05.954812Z",
+    "latest_attempt_stale": true,
+    "retained_Hastra_issuer_review": "2026-11-04"
+  },
+  "browser_report_contexts": 12,
+  "browser_index_contexts": 2,
+  "actual_theme": "fixed dark reports, light/dark browser preferences checked",
+  "visual_review": "Mobile MSTR opening and desktop Hastra summary/sidebar inspected; readable summary and axes first, dated limits in relevant sections, revision history last.",
+  "grades_and_full_dates_unchanged": true,
+  "direct_proxy_public_payload_hash_parity": true,
+  "no_first_publications": true,
+  "no_unrelated_reports_or_dashboard_changes": true,
+  "no_jobs_transactions_commit_push_or_private_publication": true,
+  "canonical_CDN_note": "Pinned file hash matches deploy map; canonical raw hash recorded separately and authored DOM parity checked because CDN can insert analytics or obfuscate footer email.",
+  "retained_gaps": [
+    "Strategy current complete liability/outstanding register, executable exchange depth, cash ringfencing, complete controls and durable funding remain unverified.",
+    "STRC is listed preferred equity; no universal par redemption, corporate BTC withdrawal, future payment guarantee or wrapper pass-through.",
+    "Hastra book reconstruction is wYLDS-only, not PRIME coverage, FCC assurance, independent loan quality/recovery or executable cash.",
+    "Hastra current recursive authority/audit parity, loan performance and sized primary/secondary settlement remain unresolved; older financial and control clocks preserved."
+  ]
+}

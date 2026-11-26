@@ -1,0 +1,36 @@
+{
+  "all_passed": true,
+  "checked_at": "2026-11-26T08:30:39.421039+00:00",
+  "request_sha256": "f0bedf7319ca7062d735a3551d6fad6882854d7f0f1c7931cc185af81c1e727b",
+  "request_task_id": "hastra-strategy-tidr-production-2026-11-26-v1",
+  "deploy_id": "6b07edba4b2c7eeb5a7a2c63",
+  "existing_release_covers_request": true,
+  "no_additional_deployment_or_content_change": true,
+  "requested_brief_hashes_match_adopted_sources": true,
+  "scope_note": "Exact released Hastra Ethereum anchor retained; existing multichain public reconstruction is context, with no new remote assurance or grade. MSTR/STRC remain listed securities, no wrapper grades.",
+  "served": [
+    {
+      "slug": "mstr",
+      "url": "https://tidresearch.com/reports/mstr/",
+      "canonical_sha256": "facb13e9f5f45a893f8d55c9054f533283c7385d69973d59ff3e4885dcac85f2",
+      "pinned_sha256": "4d58c9a64d6065532324b1ec1309929c3a77839269878423de8fd825d839f0f5",
+      "authored_DOM_exact": true
+    },
+    {
+      "slug": "strc",
+      "url": "https://tidresearch.com/reports/strc/",
+      "canonical_sha256": "7bc7a738acec7eeb201398b745dde30e225d2b4848891499708e92fbe10c7b1d",
+      "pinned_sha256": "a3f4451a052cc6db84488c87ef77caff9a855868abccf9abc51bd118c0ae5c4b",
+      "authored_DOM_exact": true
+    },
+    {
+      "slug": "hastra-prime",
+      "url": "https://tidresearch.com/reports/hastra-prime/",
+      "canonical_sha256": "3a504f21211fa61293635c6006fd591769ac6cd3b14f7679dc0e0d8f1dd79e79",
+      "pinned_sha256": "034ce9f8e1ffe3920900a296747e2dce1137c2a502e1628734bce1bf5430f055",
+      "authored_DOM_exact": true
+    }
+  ],
+  "prior_stage_and_production_QA_and_checkers_pass": true,
+  "grades_and_original_full_dates_held": true
+}

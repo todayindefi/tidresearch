@@ -1,0 +1,61 @@
+{
+  "all_passed": true,
+  "score_full_date_and_scope_parity": true,
+  "current_financial_update_not_score_reassessment": true,
+  "immutable_prior_Strategy_assessment_retained_as_grade_basis": true,
+  "descriptive_axes_no_warning_clutter": true,
+  "revision_history_last": true,
+  "historical_measurements_explicitly_dated": true,
+  "internal_source_links": [
+    {
+      "slug": "hastra-prime",
+      "href": "/reports/wylds/",
+      "manifest_path": "/reports/wylds/index.html",
+      "exists": true
+    },
+    {
+      "slug": "hastra-prime",
+      "href": "/evidence/hastra-prime/refresh-2026-10-15.json",
+      "manifest_path": "/evidence/hastra-prime/refresh-2026-10-15.json",
+      "exists": true
+    },
+    {
+      "slug": "hastra-prime",
+      "href": "/evidence/hastra-prime/refresh-2026-10-15.json",
+      "manifest_path": "/evidence/hastra-prime/refresh-2026-10-15.json",
+      "exists": true
+    },
+    {
+      "slug": "hastra-prime",
+      "href": "/evidence/hastra-prime/figure-pools-2026-10-15.json",
+      "manifest_path": "/evidence/hastra-prime/figure-pools-2026-10-15.json",
+      "exists": true
+    },
+    {
+      "slug": "hastra-prime",
+      "href": "/evidence/hastra-prime/refresh-2026-10-15.json",
+      "manifest_path": "/evidence/hastra-prime/refresh-2026-10-15.json",
+      "exists": true
+    },
+    {
+      "slug": "hastra-prime",
+      "href": "/evidence/hastra-prime/refresh-2026-10-15.json",
+      "manifest_path": "/evidence/hastra-prime/refresh-2026-10-15.json",
+      "exists": true
+    },
+    {
+      "slug": "hastra-prime",
+      "href": "/reports/wylds/",
+      "manifest_path": "/reports/wylds/index.html",
+      "exists": true
+    },
+    {
+      "slug": "hastra-prime",
+      "href": "/reports/figure/",
+      "manifest_path": "/reports/figure/index.html",
+      "exists": true
+    }
+  ],
+  "no_unrelated_wrapper_grades_updated": true,
+  "public_source_boundary": "Only released public-source screens, prior approved Nov4 Hastra candidate and public BM payloads; no internal reports/owner packets."
+}

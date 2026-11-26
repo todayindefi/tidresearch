@@ -1,0 +1,69 @@
+[
+  {
+    "slug": "mstr",
+    "candidate": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/candidates/mstr.md",
+    "candidate_sha256": "5eba782664b79bbce854211e4bba7165cd374f6841f1dd47f98bbc62552f2f59",
+    "scores": {
+      "overall_score": 3.5,
+      "balance_sheet_score": 5.0,
+      "funding_model_score": 3.0,
+      "refinancing_capacity_score": 4.5,
+      "governance_score": 4.5
+    },
+    "full_verified": "2026-08-26",
+    "original_date": "2026-05-30",
+    "targeted_revision": "2026-11-26",
+    "scope": [
+      "listed issuer security, no token wrapper grade"
+    ],
+    "grade_basis_assessment_version": "strategy-8k-2026-11-16-v1",
+    "source_revision_version": "strategy-hastra-alignment-2026-11-26-v1",
+    "wrapper": "[data-strategy-scoped-report]"
+  },
+  {
+    "slug": "strc",
+    "candidate": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/candidates/strc.md",
+    "candidate_sha256": "6e43b7c7daf2366bd38f58e59c7759a605bc493ae15fb1afae4a67bfffb6b2d6",
+    "scores": {
+      "overall_score": 3.0,
+      "volatility_score": 5.0,
+      "liquidity_score": 7.0,
+      "counterparty_score": 3.0,
+      "redemption_score": 5.0
+    },
+    "full_verified": "2026-08-24",
+    "original_date": "2026-05-29",
+    "targeted_revision": "2026-11-26",
+    "scope": [
+      "listed issuer security, no token wrapper grade"
+    ],
+    "grade_basis_assessment_version": "strategy-8k-2026-11-16-v1",
+    "source_revision_version": "strategy-hastra-alignment-2026-11-26-v1",
+    "wrapper": "[data-strategy-scoped-report]"
+  },
+  {
+    "slug": "hastra-prime",
+    "candidate": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/candidates/hastra-prime.md",
+    "candidate_sha256": "f75ea9dbdec0eda5cc8a29e2bcbfe15dacb27f1c917eb06eb47061e628e95a1a",
+    "scores": {
+      "volatility_score": 6.0,
+      "backing_score": 4.5,
+      "structural_score": 5.0,
+      "redemption_score": 6.0,
+      "underlying_score": 5.5,
+      "liquidity_score": 7.0,
+      "issuer_score": 6.5,
+      "overall_score": 4.5
+    },
+    "full_verified": "2026-09-11",
+    "original_date": "2026-07-25",
+    "targeted_revision": "2026-11-26",
+    "scope": [
+      "solana",
+      "ethereum"
+    ],
+    "grade_basis_assessment_version": "retained Hastra six-axis assessment",
+    "source_revision_version": "strategy-hastra-alignment-2026-11-26-v1",
+    "wrapper": "[data-hastra-figure-review]"
+  }
+]

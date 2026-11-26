@@ -1,0 +1,106 @@
+{
+  "manifest": "reviews/strategy-hastra-alignment-2026-11-26/handoff-request-linked-v1.json",
+  "exit_code": 0,
+  "checks": [
+    {
+      "status": "PASS",
+      "check": "contract",
+      "detail": "Shared handoff v1 structure"
+    },
+    {
+      "status": "PASS",
+      "check": "authority",
+      "detail": "Scope consistent; authorization reference is not independently verified"
+    },
+    {
+      "status": "PASS",
+      "check": "s0_request_linked_recheck_v1",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "s0_production_completion_receipt_v1",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "s0_staging_completion_receipt_v1",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "s0_production_served_browser_qa",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "s0_staging_served_browser_qa",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "s1_request_linked_recheck_v1",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "s1_production_completion_receipt_v1",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "s1_staging_completion_receipt_v1",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "s1_production_served_browser_qa",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "s1_staging_served_browser_qa",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "s2_request_linked_recheck_v1",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "s2_production_completion_receipt_v1",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "s2_staging_completion_receipt_v1",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "s2_production_served_browser_qa",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "s2_staging_served_browser_qa",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "ATTESTED",
+      "check": "evidence_acceptance",
+      "detail": "Recorded review by tidresearch; judgment not machine-verified"
+    },
+    {
+      "status": "PASS",
+      "check": "request_covered",
+      "detail": "JSON values match"
+    },
+    {
+      "status": "GAP",
+      "check": "retained_limits",
+      "detail": "Strategy current complete liability/outstanding register, executable exchange depth, cash ringfencing, complete controls and durable funding remain unverified.; STRC is listed preferred equity; no universal par redemption, corporate BTC withdrawal, future payment guarantee or wrapper pass-through.; Hastra book reconstruction is wYLDS-only, not PRIME coverage, FCC assurance, independent loan quality/recovery or executable cash.; Hastra current recursive authority/audit parity, loan performance and sized primary/secondary settlement remain unresolved; older financial and control clocks preserved.; reopen: Separate cleared current liability, controls, holder, deployed-code, loan or executable settlement evidence."
+    }
+  ]
+}

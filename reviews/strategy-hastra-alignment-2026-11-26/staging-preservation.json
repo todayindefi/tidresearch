@@ -1,0 +1,11 @@
+{
+  "changed_existing": [
+    "/reports/hastra-prime/index.html",
+    "/reports/index.html",
+    "/reports/mstr/index.html",
+    "/reports/strc/index.html"
+  ],
+  "unrelated_existing_files_unchanged": 218,
+  "new_assets": [],
+  "other_report_vault_protocol_promotions": false
+}

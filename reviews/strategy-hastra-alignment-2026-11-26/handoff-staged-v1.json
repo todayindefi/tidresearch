@@ -1,0 +1,505 @@
+{
+  "contract_version": 1,
+  "task_id": "strategy-hastra-staging-2026-11-26-v1",
+  "summary": "Existing MSTR/STRC/Hastra PRIME public-source alignment served and checked",
+  "owner": "tidresearch",
+  "recipient": "riskAnalyst",
+  "state": "evidence_ready",
+  "authority": {
+    "max_stage": "staging",
+    "reference": "User explicitly directed targeted MSTR/STRC/Hastra PRIME alignment after staging QA, then existing production refresh; no unrelated release."
+  },
+  "scope": [
+    {
+      "project": "strategy",
+      "component": "mstr",
+      "chain_id": "offchain:us-equities",
+      "identifiers": [
+        "NASDAQ:MSTR"
+      ]
+    },
+    {
+      "project": "strategy",
+      "component": "strc",
+      "chain_id": "offchain:us-equities",
+      "identifiers": [
+        "NASDAQ:STRC"
+      ]
+    },
+    {
+      "project": "hastra",
+      "component": "prime",
+      "chain_id": "ethereum-solana-provenance",
+      "identifiers": [
+        "hastra-prime",
+        "hastra_prime public reconstruction"
+      ]
+    }
+  ],
+  "evidence_version": "strategy-nov23-hastra-nov26-public-v1",
+  "assessment_version": "retained-authored-grades-no-new-assessment",
+  "artifacts": [
+    {
+      "id": "a0_staging_completion_receipt_v1",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/staging-completion-receipt-v1.json",
+      "sha256": "1f579e2d5bbc45847c38f8a08dd10d5c9a3e419fced4647aaee4e4aab01456b3",
+      "scope": {
+        "project": "strategy",
+        "component": "mstr",
+        "chain_id": "offchain:us-equities",
+        "identifiers": [
+          "NASDAQ:MSTR"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/mstr/"
+      ],
+      "observed_at": "2026-11-26T08:28:03.940568+00:00",
+      "retrieved_at": "2026-11-26T08:28:03.940568+00:00",
+      "clock_note": "Consumer QA observation only; original dated financial/attempt/full verification clocks remain in receipt."
+    },
+    {
+      "id": "a0_staging_served_browser_qa",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/staging-served-browser-qa.json",
+      "sha256": "e11a3a05259ebe25e9448cfc37fa39aa2ba6813d48635eca88d5bcd3c4fb3b91",
+      "scope": {
+        "project": "strategy",
+        "component": "mstr",
+        "chain_id": "offchain:us-equities",
+        "identifiers": [
+          "NASDAQ:MSTR"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/mstr/"
+      ],
+      "observed_at": "2026-11-26T08:28:03.940568+00:00",
+      "retrieved_at": "2026-11-26T08:28:03.940568+00:00",
+      "clock_note": "Consumer QA observation only; original dated financial/attempt/full verification clocks remain in receipt."
+    },
+    {
+      "id": "a0_selection",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/selection.json",
+      "sha256": "7d8b593ff6b53246dccc5d95e1cdc8491ee3af919ec6217a66e53ca4fbd4e059",
+      "scope": {
+        "project": "strategy",
+        "component": "mstr",
+        "chain_id": "offchain:us-equities",
+        "identifiers": [
+          "NASDAQ:MSTR"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/mstr/"
+      ],
+      "observed_at": "2026-11-26T08:28:03.940568+00:00",
+      "retrieved_at": "2026-11-26T08:28:03.940568+00:00",
+      "clock_note": "Consumer QA observation only; original dated financial/attempt/full verification clocks remain in receipt."
+    },
+    {
+      "id": "a0_source_style_scope_qa_v1",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/source-style-scope-qa-v1.json",
+      "sha256": "b09d5dbe08cb38841d2dfa2bdd7bd48c812c1593a4d6e3d9a3d708f87b95d287",
+      "scope": {
+        "project": "strategy",
+        "component": "mstr",
+        "chain_id": "offchain:us-equities",
+        "identifiers": [
+          "NASDAQ:MSTR"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/mstr/"
+      ],
+      "observed_at": "2026-11-26T08:28:03.940568+00:00",
+      "retrieved_at": "2026-11-26T08:28:03.940568+00:00",
+      "clock_note": "Consumer QA observation only; original dated financial/attempt/full verification clocks remain in receipt."
+    },
+    {
+      "id": "a0_dashboard_public_parity_v1",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/dashboard-public-parity-v1.json",
+      "sha256": "f250320f7c7e8338d79ca04d792118c78fab0e6d9358a89add92c5a6b4ca71be",
+      "scope": {
+        "project": "strategy",
+        "component": "mstr",
+        "chain_id": "offchain:us-equities",
+        "identifiers": [
+          "NASDAQ:MSTR"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/mstr/"
+      ],
+      "observed_at": "2026-11-26T08:28:03.940568+00:00",
+      "retrieved_at": "2026-11-26T08:28:03.940568+00:00",
+      "clock_note": "Consumer QA observation only; original dated financial/attempt/full verification clocks remain in receipt."
+    },
+    {
+      "id": "a0_staging_release_file_map",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/staging-release-file-map.json",
+      "sha256": "546fa5644fcfd75b28eae8e57fe6d5dd66abb1a55a6552a17dd9790487d523fb",
+      "scope": {
+        "project": "strategy",
+        "component": "mstr",
+        "chain_id": "offchain:us-equities",
+        "identifiers": [
+          "NASDAQ:MSTR"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/mstr/"
+      ],
+      "observed_at": "2026-11-26T08:28:03.940568+00:00",
+      "retrieved_at": "2026-11-26T08:28:03.940568+00:00",
+      "clock_note": "Consumer QA observation only; original dated financial/attempt/full verification clocks remain in receipt."
+    },
+    {
+      "id": "candidate_0",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/candidates/mstr.md",
+      "sha256": "5eba782664b79bbce854211e4bba7165cd374f6841f1dd47f98bbc62552f2f59",
+      "scope": {
+        "project": "strategy",
+        "component": "mstr",
+        "chain_id": "offchain:us-equities",
+        "identifiers": [
+          "NASDAQ:MSTR"
+        ]
+      },
+      "version": "strategy-hastra-alignment-2026-11-26-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/mstr/"
+      ],
+      "observed_at": "2026-11-26T08:28:03.940568+00:00",
+      "retrieved_at": "2026-11-26T08:28:03.940568+00:00",
+      "clock_note": "Authored candidate hash check, not a new financial/control observation."
+    },
+    {
+      "id": "a1_staging_completion_receipt_v1",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/staging-completion-receipt-v1.json",
+      "sha256": "1f579e2d5bbc45847c38f8a08dd10d5c9a3e419fced4647aaee4e4aab01456b3",
+      "scope": {
+        "project": "strategy",
+        "component": "strc",
+        "chain_id": "offchain:us-equities",
+        "identifiers": [
+          "NASDAQ:STRC"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/strc/"
+      ],
+      "observed_at": "2026-11-26T08:28:03.940568+00:00",
+      "retrieved_at": "2026-11-26T08:28:03.940568+00:00",
+      "clock_note": "Consumer QA observation only; original dated financial/attempt/full verification clocks remain in receipt."
+    },
+    {
+      "id": "a1_staging_served_browser_qa",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/staging-served-browser-qa.json",
+      "sha256": "e11a3a05259ebe25e9448cfc37fa39aa2ba6813d48635eca88d5bcd3c4fb3b91",
+      "scope": {
+        "project": "strategy",
+        "component": "strc",
+        "chain_id": "offchain:us-equities",
+        "identifiers": [
+          "NASDAQ:STRC"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/strc/"
+      ],
+      "observed_at": "2026-11-26T08:28:03.940568+00:00",
+      "retrieved_at": "2026-11-26T08:28:03.940568+00:00",
+      "clock_note": "Consumer QA observation only; original dated financial/attempt/full verification clocks remain in receipt."
+    },
+    {
+      "id": "a1_selection",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/selection.json",
+      "sha256": "7d8b593ff6b53246dccc5d95e1cdc8491ee3af919ec6217a66e53ca4fbd4e059",
+      "scope": {
+        "project": "strategy",
+        "component": "strc",
+        "chain_id": "offchain:us-equities",
+        "identifiers": [
+          "NASDAQ:STRC"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/strc/"
+      ],
+      "observed_at": "2026-11-26T08:28:03.940568+00:00",
+      "retrieved_at": "2026-11-26T08:28:03.940568+00:00",
+      "clock_note": "Consumer QA observation only; original dated financial/attempt/full verification clocks remain in receipt."
+    },
+    {
+      "id": "a1_source_style_scope_qa_v1",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/source-style-scope-qa-v1.json",
+      "sha256": "b09d5dbe08cb38841d2dfa2bdd7bd48c812c1593a4d6e3d9a3d708f87b95d287",
+      "scope": {
+        "project": "strategy",
+        "component": "strc",
+        "chain_id": "offchain:us-equities",
+        "identifiers": [
+          "NASDAQ:STRC"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/strc/"
+      ],
+      "observed_at": "2026-11-26T08:28:03.940568+00:00",
+      "retrieved_at": "2026-11-26T08:28:03.940568+00:00",
+      "clock_note": "Consumer QA observation only; original dated financial/attempt/full verification clocks remain in receipt."
+    },
+    {
+      "id": "a1_dashboard_public_parity_v1",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/dashboard-public-parity-v1.json",
+      "sha256": "f250320f7c7e8338d79ca04d792118c78fab0e6d9358a89add92c5a6b4ca71be",
+      "scope": {
+        "project": "strategy",
+        "component": "strc",
+        "chain_id": "offchain:us-equities",
+        "identifiers": [
+          "NASDAQ:STRC"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/strc/"
+      ],
+      "observed_at": "2026-11-26T08:28:03.940568+00:00",
+      "retrieved_at": "2026-11-26T08:28:03.940568+00:00",
+      "clock_note": "Consumer QA observation only; original dated financial/attempt/full verification clocks remain in receipt."
+    },
+    {
+      "id": "a1_staging_release_file_map",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/staging-release-file-map.json",
+      "sha256": "546fa5644fcfd75b28eae8e57fe6d5dd66abb1a55a6552a17dd9790487d523fb",
+      "scope": {
+        "project": "strategy",
+        "component": "strc",
+        "chain_id": "offchain:us-equities",
+        "identifiers": [
+          "NASDAQ:STRC"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/strc/"
+      ],
+      "observed_at": "2026-11-26T08:28:03.940568+00:00",
+      "retrieved_at": "2026-11-26T08:28:03.940568+00:00",
+      "clock_note": "Consumer QA observation only; original dated financial/attempt/full verification clocks remain in receipt."
+    },
+    {
+      "id": "candidate_1",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/candidates/strc.md",
+      "sha256": "6e43b7c7daf2366bd38f58e59c7759a605bc493ae15fb1afae4a67bfffb6b2d6",
+      "scope": {
+        "project": "strategy",
+        "component": "strc",
+        "chain_id": "offchain:us-equities",
+        "identifiers": [
+          "NASDAQ:STRC"
+        ]
+      },
+      "version": "strategy-hastra-alignment-2026-11-26-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/strc/"
+      ],
+      "observed_at": "2026-11-26T08:28:03.940568+00:00",
+      "retrieved_at": "2026-11-26T08:28:03.940568+00:00",
+      "clock_note": "Authored candidate hash check, not a new financial/control observation."
+    },
+    {
+      "id": "a2_staging_completion_receipt_v1",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/staging-completion-receipt-v1.json",
+      "sha256": "1f579e2d5bbc45847c38f8a08dd10d5c9a3e419fced4647aaee4e4aab01456b3",
+      "scope": {
+        "project": "hastra",
+        "component": "prime",
+        "chain_id": "ethereum-solana-provenance",
+        "identifiers": [
+          "hastra-prime",
+          "hastra_prime public reconstruction"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/hastra-prime/"
+      ],
+      "observed_at": "2026-11-26T08:28:03.940568+00:00",
+      "retrieved_at": "2026-11-26T08:28:03.940568+00:00",
+      "clock_note": "Consumer QA observation only; original dated financial/attempt/full verification clocks remain in receipt."
+    },
+    {
+      "id": "a2_staging_served_browser_qa",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/staging-served-browser-qa.json",
+      "sha256": "e11a3a05259ebe25e9448cfc37fa39aa2ba6813d48635eca88d5bcd3c4fb3b91",
+      "scope": {
+        "project": "hastra",
+        "component": "prime",
+        "chain_id": "ethereum-solana-provenance",
+        "identifiers": [
+          "hastra-prime",
+          "hastra_prime public reconstruction"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/hastra-prime/"
+      ],
+      "observed_at": "2026-11-26T08:28:03.940568+00:00",
+      "retrieved_at": "2026-11-26T08:28:03.940568+00:00",
+      "clock_note": "Consumer QA observation only; original dated financial/attempt/full verification clocks remain in receipt."
+    },
+    {
+      "id": "a2_selection",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/selection.json",
+      "sha256": "7d8b593ff6b53246dccc5d95e1cdc8491ee3af919ec6217a66e53ca4fbd4e059",
+      "scope": {
+        "project": "hastra",
+        "component": "prime",
+        "chain_id": "ethereum-solana-provenance",
+        "identifiers": [
+          "hastra-prime",
+          "hastra_prime public reconstruction"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/hastra-prime/"
+      ],
+      "observed_at": "2026-11-26T08:28:03.940568+00:00",
+      "retrieved_at": "2026-11-26T08:28:03.940568+00:00",
+      "clock_note": "Consumer QA observation only; original dated financial/attempt/full verification clocks remain in receipt."
+    },
+    {
+      "id": "a2_source_style_scope_qa_v1",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/source-style-scope-qa-v1.json",
+      "sha256": "b09d5dbe08cb38841d2dfa2bdd7bd48c812c1593a4d6e3d9a3d708f87b95d287",
+      "scope": {
+        "project": "hastra",
+        "component": "prime",
+        "chain_id": "ethereum-solana-provenance",
+        "identifiers": [
+          "hastra-prime",
+          "hastra_prime public reconstruction"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/hastra-prime/"
+      ],
+      "observed_at": "2026-11-26T08:28:03.940568+00:00",
+      "retrieved_at": "2026-11-26T08:28:03.940568+00:00",
+      "clock_note": "Consumer QA observation only; original dated financial/attempt/full verification clocks remain in receipt."
+    },
+    {
+      "id": "a2_dashboard_public_parity_v1",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/dashboard-public-parity-v1.json",
+      "sha256": "f250320f7c7e8338d79ca04d792118c78fab0e6d9358a89add92c5a6b4ca71be",
+      "scope": {
+        "project": "hastra",
+        "component": "prime",
+        "chain_id": "ethereum-solana-provenance",
+        "identifiers": [
+          "hastra-prime",
+          "hastra_prime public reconstruction"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/hastra-prime/"
+      ],
+      "observed_at": "2026-11-26T08:28:03.940568+00:00",
+      "retrieved_at": "2026-11-26T08:28:03.940568+00:00",
+      "clock_note": "Consumer QA observation only; original dated financial/attempt/full verification clocks remain in receipt."
+    },
+    {
+      "id": "a2_staging_release_file_map",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/staging-release-file-map.json",
+      "sha256": "546fa5644fcfd75b28eae8e57fe6d5dd66abb1a55a6552a17dd9790487d523fb",
+      "scope": {
+        "project": "hastra",
+        "component": "prime",
+        "chain_id": "ethereum-solana-provenance",
+        "identifiers": [
+          "hastra-prime",
+          "hastra_prime public reconstruction"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/hastra-prime/"
+      ],
+      "observed_at": "2026-11-26T08:28:03.940568+00:00",
+      "retrieved_at": "2026-11-26T08:28:03.940568+00:00",
+      "clock_note": "Consumer QA observation only; original dated financial/attempt/full verification clocks remain in receipt."
+    },
+    {
+      "id": "candidate_2",
+      "path": "/home/danger/tidresearch/reviews/strategy-hastra-alignment-2026-11-26/candidates/hastra-prime.md",
+      "sha256": "f75ea9dbdec0eda5cc8a29e2bcbfe15dacb27f1c917eb06eb47061e628e95a1a",
+      "scope": {
+        "project": "hastra",
+        "component": "prime",
+        "chain_id": "ethereum-solana-provenance",
+        "identifiers": [
+          "hastra-prime",
+          "hastra_prime public reconstruction"
+        ]
+      },
+      "version": "strategy-hastra-alignment-2026-11-26-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/hastra-prime/"
+      ],
+      "observed_at": "2026-11-26T08:28:03.940568+00:00",
+      "retrieved_at": "2026-11-26T08:28:03.940568+00:00",
+      "clock_note": "Authored candidate hash check, not a new financial/control observation."
+    }
+  ],
+  "checks": [
+    {
+      "id": "evidence_acceptance",
+      "kind": "review",
+      "required": true,
+      "status": "accepted",
+      "reviewer": "tidresearch",
+      "artifact": "a0_staging_completion_receipt_v1",
+      "note": "Exact released public-screen and BM source hashes, retained grades/full dates/scopes, selected-versus-stale clocks, authored style, independent mobile/desktop render/index/source links, manifest isolation and canonical/pinned served hashes checked. Consumer publication acceptance only, no new RA assessment."
+    },
+    {
+      "id": "release_qa",
+      "kind": "json_equals",
+      "required": true,
+      "artifact": "a0_staging_completion_receipt_v1",
+      "pointer": "/all_passed",
+      "expected": true
+    },
+    {
+      "id": "browser_qa",
+      "kind": "json_equals",
+      "required": true,
+      "artifact": "a0_staging_served_browser_qa",
+      "pointer": "/all_passed",
+      "expected": true
+    }
+  ],
+  "gaps": [
+    {
+      "id": "retained_limits",
+      "description": "Strategy current complete liability/outstanding register, executable exchange depth, cash ringfencing, complete controls and durable funding remain unverified.; STRC is listed preferred equity; no universal par redemption, corporate BTC withdrawal, future payment guarantee or wrapper pass-through.; Hastra book reconstruction is wYLDS-only, not PRIME coverage, FCC assurance, independent loan quality/recovery or executable cash.; Hastra current recursive authority/audit parity, loan performance and sized primary/secondary settlement remain unresolved; older financial and control clocks preserved.",
+      "blocking": false,
+      "reopen_when": "Separate cleared current liability, controls, holder, deployed-code, loan or executable settlement evidence."
+    }
+  ]
+}
