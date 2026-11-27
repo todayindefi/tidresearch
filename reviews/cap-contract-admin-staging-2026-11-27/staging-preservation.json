@@ -1,0 +1,14 @@
+{
+  "changed_existing": [
+    "/reports/index.html",
+    "/reports/cusd/index.html",
+    "/reports/stcusd/index.html",
+    "/vaults/stcusd/index.html",
+    "/dashboards/js/renderers/cap.js"
+  ],
+  "unrelated_existing_files_unchanged": 221,
+  "new_assets": [],
+  "production_unchanged": true,
+  "reports_remain_staging_only": true,
+  "all_other_dashboards_data_registry_collectors_and_jobs_unchanged": true
+}

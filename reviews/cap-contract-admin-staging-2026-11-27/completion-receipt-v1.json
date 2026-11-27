@@ -1,0 +1,384 @@
+{
+  "all_passed": true,
+  "checked_at": "2026-11-27T01:13:29.051574+00:00",
+  "deploy_id": "6b08d8b4d8e9fdd3fe48ed7b",
+  "staging_urls": [
+    "https://staging.tidresearch.com/reports/cusd/",
+    "https://staging.tidresearch.com/reports/stcusd/",
+    "https://staging.tidresearch.com/dashboards/?asset=cusd",
+    "https://staging.tidresearch.com/vaults/stcusd/"
+  ],
+  "pinned_base": "https://6b08d8b4d8e9fdd3fe48ed7b--tidresearch-staging.netlify.app",
+  "source": {
+    "source_path": "/home/danger/riskAnalyst/data/reviews/cap-pair-refresh-2026-11-26/CAP-CONTRACT-ADMIN-STAGING.md",
+    "sha256": "0c133ec631226569aea545889430716c518e5e4b336f1050784410e132804476",
+    "version": "v1",
+    "public_derived_wording_only": true,
+    "max_stage": "staging",
+    "scope": "Exact Ethereum cUSD/stcUSD reports and existing staging dashboards; authored Contract&Admin4.5/5.5 only, overall/issuer/full dates unchanged.",
+    "control_clock": "2026-11-26T15:13:47Z",
+    "control_block": 26500197,
+    "clock_limit": "Original response preceded native timestamp; same block rechecked15:19:15UTC.",
+    "native_funding_clock": "2026-11-27T00:52:59Z/block26503082",
+    "native_funding_sha256": "214d7c9e728c65500541cadde7620f355f85b3cb84ed409754942bc930bbaca0",
+    "docs_outcome": "Published critical-admin1day path corroborated for bound upgrades; separate operational/emergency permissions preserved, no universal-delay claim. Complete membership and signer independence remain unverified.",
+    "read_boundary": "Only released public authored RA brief, existing accepted candidates and provided public context links. No private SecurityAnalyst packet or raw owner data."
+  },
+  "grades_and_assessment_versions": [
+    {
+      "slug": "cusd",
+      "candidate": "/home/danger/tidresearch/reviews/cap-contract-admin-staging-2026-11-27/candidates/cusd.md",
+      "candidate_sha256": "265f2cbe5be2f69fe79f841d80dd2543036121bfa744d81cf2467ffe97383e02",
+      "scores": {
+        "peg_mechanism_score": 6.0,
+        "backing_score": 5.5,
+        "liquidity_score": 4.5,
+        "issuer_score": 5.0,
+        "overall_score": 5.0,
+        "structural_score": 4.5
+      },
+      "last_verified": "2026-08-24",
+      "last_revised": "2026-11-27",
+      "assessment_version": "cusd-contract-admin-targeted-2026-11-27-v1",
+      "evidence_version": "cap-public-2026-11-26T014735Z-block26496179-v1",
+      "token_address": "0xcccc62962d17b8914c62d74ffb843d73b2a3cccc",
+      "chains": [
+        "ethereum"
+      ],
+      "production": false,
+      "wrapper": "[data-cap-pair-report=\"cusd\"]",
+      "native_funding_sha256": "214d7c9e728c65500541cadde7620f355f85b3cb84ed409754942bc930bbaca0",
+      "contract_admin_score": 4.5,
+      "contract_admin_source_sha256": "0c133ec631226569aea545889430716c518e5e4b336f1050784410e132804476"
+    },
+    {
+      "slug": "stcusd",
+      "candidate": "/home/danger/tidresearch/reviews/cap-contract-admin-staging-2026-11-27/candidates/stcusd.md",
+      "candidate_sha256": "99eb7b0b6cdc40177a23ee084e45c68fd8354b24ae424b8b303abb4a7533eb86",
+      "scores": {
+        "volatility_score": 5.5,
+        "liquidity_score": 4.0,
+        "structural_score": 5.5,
+        "redemption_score": 5.0,
+        "overall_score": 4.5,
+        "issuer_score": 4.0
+      },
+      "last_verified": "2026-08-24",
+      "last_revised": "2026-11-27",
+      "assessment_version": "stcusd-contract-admin-targeted-2026-11-27-v1",
+      "evidence_version": "cap-public-2026-11-26T014735Z-block26496179-v1",
+      "token_address": "0x88887bE419578051FF9F4eb6C858A951921D8888",
+      "chains": [
+        "ethereum"
+      ],
+      "production": false,
+      "wrapper": "[data-cap-pair-report=\"stcusd\"]",
+      "native_funding_sha256": "214d7c9e728c65500541cadde7620f355f85b3cb84ed409754942bc930bbaca0",
+      "contract_admin_score": 5.5,
+      "contract_admin_source_sha256": "0c133ec631226569aea545889430716c518e5e4b336f1050784410e132804476"
+    }
+  ],
+  "original_book": "2026-11-26T01:47:35Z/block26496179",
+  "original_stcusd_native_NAV": "2026-11-26T13:21:47Z/block26499639",
+  "original_quotes": "November26provider15:14:39\u201344; independentsecondary15:21:22/15:22:14 with original local receipts",
+  "new_native_funding": "2026-11-27T00:52:59Z/block26503082",
+  "no_full_frame_migration_or_source_clock_replacement": true,
+  "authored_contract_admin_scores": {
+    "cusd": 4.5,
+    "stcusd": 5.5
+  },
+  "historical_stcusd_Structural4_5_history_only": true,
+  "other_grades_and_overall_issuer_full_dates_held": true,
+  "control_pin": "26500197/2026-11-26T15:13:47Z; responseclockprecedednative; sameblockrechecked15:19:15Z",
+  "audit_test_bounty_and_scope_limits_accepted": true,
+  "fee_zero_read_caller_only": true,
+  "no_state_changing_calls_or_holder_simulations": true,
+  "no_Yearn_unwind_or_final_settlement_claim": true,
+  "Yearn_book_overlap_not_double_counted": true,
+  "exact_stcusd_second_leg_not_composed_execution": true,
+  "original_caps_holder_limits_authority_gaps_and_unmeasured_ladders_preserved": true,
+  "production_deploy_unchanged": "6b0872071a0cc682a4699340",
+  "production_file_map_unchanged": true,
+  "staging_preservation": {
+    "changed_existing": [
+      "/reports/index.html",
+      "/reports/cusd/index.html",
+      "/reports/stcusd/index.html",
+      "/vaults/stcusd/index.html",
+      "/dashboards/js/renderers/cap.js"
+    ],
+    "unrelated_existing_files_unchanged": 221,
+    "new_assets": [],
+    "production_unchanged": true,
+    "reports_remain_staging_only": true,
+    "all_other_dashboards_data_registry_collectors_and_jobs_unchanged": true
+  },
+  "served_hashes": [
+    {
+      "url": "https://staging.tidresearch.com/reports/cusd/",
+      "path": "/reports/cusd/index.html",
+      "deployment_sha1": "6951fc77d66fdbdee0a668447cb3e74f14147023",
+      "pinned_sha256": "b7b2c888e16003f07de9d97868ead59f120f3622f3e42ba9a66501f5fd7c75fc",
+      "canonical_raw_sha256": "b7b2c888e16003f07de9d97868ead59f120f3622f3e42ba9a66501f5fd7c75fc",
+      "authored_report_DOM_exact": true
+    },
+    {
+      "url": "https://staging.tidresearch.com/reports/stcusd/",
+      "path": "/reports/stcusd/index.html",
+      "deployment_sha1": "d2ac55364b5b818965b977a4395a9cb17ee0a9f0",
+      "pinned_sha256": "8fb972270ab379ceb6226d179a17efe9cfcb856948985c2a08d44ed693f4e66f",
+      "canonical_raw_sha256": "8fb972270ab379ceb6226d179a17efe9cfcb856948985c2a08d44ed693f4e66f",
+      "authored_report_DOM_exact": true
+    },
+    {
+      "url": "https://staging.tidresearch.com/vaults/stcusd/",
+      "path": "/vaults/stcusd/index.html",
+      "deployment_sha1": "75b4fdfc2ebccb8dc5fc60f4c9c4741a18eb483d",
+      "pinned_sha256": "5d12cba57ef4f9774ac15753827d9e2abcd94a66e7db028cc82554be5937bf15",
+      "canonical_raw_sha256": "5d12cba57ef4f9774ac15753827d9e2abcd94a66e7db028cc82554be5937bf15",
+      "authored_body_text_and_links_exact": true
+    },
+    {
+      "url": "https://staging.tidresearch.com/dashboards/js/renderers/cap.js",
+      "path": "/dashboards/js/renderers/cap.js",
+      "deployment_sha1": "e68435ed066cdc99fc68eb0fff24f0140129ceca",
+      "pinned_sha256": "5de1b72c255537b5b984c3c2053f4417fc39186c4aef5b27292f74c81771ad46",
+      "canonical_raw_sha256": "5de1b72c255537b5b984c3c2053f4417fc39186c4aef5b27292f74c81771ad46"
+    }
+  ],
+  "browser_checks": {
+    "all_passed": true,
+    "reports": [
+      {
+        "slug": "cusd",
+        "width": 390,
+        "preference": "light",
+        "actual_theme": "fixed dark",
+        "scores": [
+          5.0,
+          6.0,
+          5.5,
+          4.5,
+          4.5,
+          5.0
+        ],
+        "all_passed": true,
+        "book_quote_and_new_native_clocks_distinct": true,
+        "full_date_held": "2026-08-24",
+        "funding_overlap_and_caller_only_fee_and_settlement_limits": true
+      },
+      {
+        "slug": "cusd",
+        "width": 390,
+        "preference": "dark",
+        "actual_theme": "fixed dark",
+        "scores": [
+          5.0,
+          6.0,
+          5.5,
+          4.5,
+          4.5,
+          5.0
+        ],
+        "all_passed": true,
+        "book_quote_and_new_native_clocks_distinct": true,
+        "full_date_held": "2026-08-24",
+        "funding_overlap_and_caller_only_fee_and_settlement_limits": true
+      },
+      {
+        "slug": "cusd",
+        "width": 1440,
+        "preference": "light",
+        "actual_theme": "fixed dark",
+        "scores": [
+          5.0,
+          6.0,
+          5.5,
+          4.5,
+          4.5,
+          5.0
+        ],
+        "all_passed": true,
+        "book_quote_and_new_native_clocks_distinct": true,
+        "full_date_held": "2026-08-24",
+        "funding_overlap_and_caller_only_fee_and_settlement_limits": true
+      },
+      {
+        "slug": "cusd",
+        "width": 1440,
+        "preference": "dark",
+        "actual_theme": "fixed dark",
+        "scores": [
+          5.0,
+          6.0,
+          5.5,
+          4.5,
+          4.5,
+          5.0
+        ],
+        "all_passed": true,
+        "book_quote_and_new_native_clocks_distinct": true,
+        "full_date_held": "2026-08-24",
+        "funding_overlap_and_caller_only_fee_and_settlement_limits": true
+      },
+      {
+        "slug": "stcusd",
+        "width": 390,
+        "preference": "light",
+        "actual_theme": "fixed dark",
+        "scores": [
+          4.5,
+          5.5,
+          4.0,
+          5.5,
+          5.0,
+          4.0
+        ],
+        "all_passed": true,
+        "book_quote_and_new_native_clocks_distinct": true,
+        "full_date_held": "2026-08-24",
+        "funding_overlap_and_caller_only_fee_and_settlement_limits": true
+      },
+      {
+        "slug": "stcusd",
+        "width": 390,
+        "preference": "dark",
+        "actual_theme": "fixed dark",
+        "scores": [
+          4.5,
+          5.5,
+          4.0,
+          5.5,
+          5.0,
+          4.0
+        ],
+        "all_passed": true,
+        "book_quote_and_new_native_clocks_distinct": true,
+        "full_date_held": "2026-08-24",
+        "funding_overlap_and_caller_only_fee_and_settlement_limits": true
+      },
+      {
+        "slug": "stcusd",
+        "width": 1440,
+        "preference": "light",
+        "actual_theme": "fixed dark",
+        "scores": [
+          4.5,
+          5.5,
+          4.0,
+          5.5,
+          5.0,
+          4.0
+        ],
+        "all_passed": true,
+        "book_quote_and_new_native_clocks_distinct": true,
+        "full_date_held": "2026-08-24",
+        "funding_overlap_and_caller_only_fee_and_settlement_limits": true
+      },
+      {
+        "slug": "stcusd",
+        "width": 1440,
+        "preference": "dark",
+        "actual_theme": "fixed dark",
+        "scores": [
+          4.5,
+          5.5,
+          4.0,
+          5.5,
+          5.0,
+          4.0
+        ],
+        "all_passed": true,
+        "book_quote_and_new_native_clocks_distinct": true,
+        "full_date_held": "2026-08-24",
+        "funding_overlap_and_caller_only_fee_and_settlement_limits": true
+      }
+    ],
+    "dashboards": [
+      {
+        "surface": "cusd",
+        "width": 390,
+        "actual_theme": "light",
+        "inherited_document_width": 505,
+        "after_document_width": 505,
+        "new_panel_fits": true,
+        "actual_runtime_JS_sha256": "5de1b72c255537b5b984c3c2053f4417fc39186c4aef5b27292f74c81771ad46",
+        "all_passed": true
+      },
+      {
+        "surface": "cusd",
+        "width": 390,
+        "actual_theme": "dark",
+        "inherited_document_width": 505,
+        "after_document_width": 505,
+        "new_panel_fits": true,
+        "actual_runtime_JS_sha256": "5de1b72c255537b5b984c3c2053f4417fc39186c4aef5b27292f74c81771ad46",
+        "all_passed": true
+      },
+      {
+        "surface": "cusd",
+        "width": 1440,
+        "actual_theme": "light",
+        "inherited_document_width": 1440,
+        "after_document_width": 1440,
+        "new_panel_fits": true,
+        "actual_runtime_JS_sha256": "5de1b72c255537b5b984c3c2053f4417fc39186c4aef5b27292f74c81771ad46",
+        "all_passed": true
+      },
+      {
+        "surface": "cusd",
+        "width": 1440,
+        "actual_theme": "dark",
+        "inherited_document_width": 1440,
+        "after_document_width": 1440,
+        "new_panel_fits": true,
+        "actual_runtime_JS_sha256": "5de1b72c255537b5b984c3c2053f4417fc39186c4aef5b27292f74c81771ad46",
+        "all_passed": true
+      },
+      {
+        "surface": "stcusd",
+        "width": 390,
+        "actual_theme": "light",
+        "old_NAV_quote_scores_authority_and_freshness_caps_preserved": true,
+        "new_native_clock_separate": true,
+        "no_document_overflow_or_pageerrors": true,
+        "all_passed": true
+      },
+      {
+        "surface": "stcusd",
+        "width": 390,
+        "actual_theme": "dark",
+        "old_NAV_quote_scores_authority_and_freshness_caps_preserved": true,
+        "new_native_clock_separate": true,
+        "no_document_overflow_or_pageerrors": true,
+        "all_passed": true
+      },
+      {
+        "surface": "stcusd",
+        "width": 1440,
+        "actual_theme": "light",
+        "old_NAV_quote_scores_authority_and_freshness_caps_preserved": true,
+        "new_native_clock_separate": true,
+        "no_document_overflow_or_pageerrors": true,
+        "all_passed": true
+      },
+      {
+        "surface": "stcusd",
+        "width": 1440,
+        "actual_theme": "dark",
+        "old_NAV_quote_scores_authority_and_freshness_caps_preserved": true,
+        "new_native_clock_separate": true,
+        "no_document_overflow_or_pageerrors": true,
+        "all_passed": true
+      }
+    ],
+    "index_contexts": 2,
+    "cUSD_renderer_other_asset_guards_pass": true,
+    "actual_theme_mobile_desktop_verified": true,
+    "no_new_document_overflow": true,
+    "inherited_cusd_mobile_overflow_compared_exact_baseline": true
+  },
+  "visual_review": "Current Contract&Admin rows/panels checked in desktop/mobile actual themes; old Structural4.5 only in history, async control refresh preserves cUSD4.5, funding panels and tables remain intact. Dynamic cUSD inherited overflow compared against prior deploy, not newly introduced.",
+  "no_new_routes_jobs_collectors_transactions_production_commit_or_push": true,
+  "no_private_packets_owner_identity_or_profiles_read_or_published": true
+}

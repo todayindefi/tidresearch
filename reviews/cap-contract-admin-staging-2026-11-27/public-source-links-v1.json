@@ -1,0 +1,29 @@
+{
+  "rows": [
+    {
+      "url": "https://docs.cap.app/concepts/access-controls.md",
+      "status": 200,
+      "sha256": "b74c5d40fe88a075a568ee04ac14dbbe2f5cbbfd2da85534166dd86ed1a73ca2",
+      "source_availability_only": true
+    },
+    {
+      "url": "https://docs.cap.app/resources/audits.md",
+      "status": 200,
+      "sha256": "033aa8e80cf41abe580649897654240c94014abee5438ce601b1a056938c88b6",
+      "source_availability_only": true
+    },
+    {
+      "url": "https://github.com/cap-labs-dev/cap-audits/blob/main/2025-05-15-TrailOfBits.pdf",
+      "status": 200,
+      "sha256": "cb723842602acaf5a36d1f5a242f5536fef48b4a89f3102ac55b62e90d95a941",
+      "source_availability_only": true
+    },
+    {
+      "url": "https://audits.sherlock.xyz/bug-bounties/114",
+      "status": 200,
+      "sha256": "4bbc17872af47ea3109b3bdf22fb15b8d416d7ee3d59cd9b835f9e5fc4325475",
+      "source_availability_only": true
+    }
+  ],
+  "audit_role_runtime_test_and_bounty_judgments": "Released RA scoped public assessment; not a fresh TIDR deployed-build test, proof, audit-count census or bounty clearance."
+}

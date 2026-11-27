@@ -1,0 +1,131 @@
+{
+  "manifest": "reviews/cap-contract-admin-staging-2026-11-27/handoff-staged-v1.json",
+  "exit_code": 0,
+  "checks": [
+    {
+      "status": "PASS",
+      "check": "contract",
+      "detail": "Shared handoff v1 structure"
+    },
+    {
+      "status": "PASS",
+      "check": "authority",
+      "detail": "Scope consistent; authorization reference is not independently verified"
+    },
+    {
+      "status": "PASS",
+      "check": "completion_receipt_v1_json",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "source_clearance_v1_json",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "CAP_CONTRACT_ADMIN_STAGING_md",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "request_acceptance_v1_json",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "native_funding_v2_md",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "source_style_score_qa_v1_json",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "public_source_links_v1_json",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "RiskSidebar_astro_patch",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "ScoreHero_astro_patch",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "served_hashes_v1_json",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "staging_served_browser_qa_json",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "staging_release_file_map_json",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "staging_preservation_json",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "selection_json",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "candidates_cusd_md",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "candidates_stcusd_md",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "candidates_cap_js",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "candidates_stcusd_dashboard_html",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "ATTESTED",
+      "check": "evidence_acceptance",
+      "detail": "Recorded review by tidresearch; judgment not machine-verified"
+    },
+    {
+      "status": "PASS",
+      "check": "served_complete",
+      "detail": "JSON values match"
+    },
+    {
+      "status": "PASS",
+      "check": "browser_pass",
+      "detail": "JSON values match"
+    },
+    {
+      "status": "GAP",
+      "check": "holder_funding_settlement",
+      "detail": "Getter and fee bounds only; holder eligibility/limits, Yearn realization, composed native redemption and final USDC settlement remain unverified. Same funding cannot be added across routes.; reopen: Separately authorized scoped funded holder settlement and complete authority evidence."
+    },
+    {
+      "status": "GAP",
+      "check": "control_assurance_limits",
+      "detail": "Signer independence/full membership, cUSD linked MinterLogic, complete fix/deployed-build test/formal-proof coverage and exact proxy/share/external strategy bounty eligibility remain qualified risk limits, not assured absent or cleared.; reopen: Separately released current evidence resolves exact remaining scope."
+    }
+  ]
+}

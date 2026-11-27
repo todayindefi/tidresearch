@@ -1,0 +1,16 @@
+--- src/components/report/ScoreHero.astro
++++ src/components/report/ScoreHero.astro
+@@ -77,10 +77,10 @@
+ // bridge EOA belong to the same issuer. One score cannot span a checkable axis
+ // and a subjective one.
+ 
+-const capLegacyAxes: Axis[] | null = !["cusd-historical-light-targeted-2026-11-26-v1", "cusd-bounded-evidence-2026-11-26-v2", "stcusd-historical-light-targeted-2026-11-26-v1", "stcusd-issuer-targeted-2026-11-26-v1"].includes(data.assessment_version ?? "") ? null : data.slug === "cusd" ? [
+-  { key: "peg_mechanism_score", label: "Peg Mechanism" }, { key: "backing_score", label: "Backing" }, { key: "liquidity_score", label: "Liquidity" }, { key: "issuer_score", label: "Issuer" },
++const capLegacyAxes: Axis[] | null = !["cusd-contract-admin-targeted-2026-11-27-v1", "stcusd-contract-admin-targeted-2026-11-27-v1", "cusd-historical-light-targeted-2026-11-26-v1", "cusd-bounded-evidence-2026-11-26-v2", "stcusd-historical-light-targeted-2026-11-26-v1", "stcusd-issuer-targeted-2026-11-26-v1"].includes(data.assessment_version ?? "") ? null : data.slug === "cusd" ? [
++  { key: "peg_mechanism_score", label: "Peg Mechanism" }, { key: "backing_score", label: "Backing" }, { key: "liquidity_score", label: "Liquidity" }, ...(data.assessment_version === "cusd-contract-admin-targeted-2026-11-27-v1" ? [{ key: "structural_score", label: "Contract & Admin" }] : []), { key: "issuer_score", label: "Issuer" },
+ ] : [
+-  { key: "volatility_score", label: "Volatility" }, { key: "liquidity_score", label: "Liquidity" }, { key: "structural_score", label: "Structural" }, { key: "redemption_score", label: "Redemption" }, { key: "issuer_score", label: "Issuer" },
++  { key: "volatility_score", label: "Volatility" }, { key: "liquidity_score", label: "Liquidity" }, { key: "structural_score", label: data.assessment_version === "stcusd-contract-admin-targeted-2026-11-27-v1" ? "Contract & Admin" : "Structural" }, { key: "redemption_score", label: "Redemption" }, { key: "issuer_score", label: "Issuer" },
+ ];
+ 
+ const instrumentAxes: Axis[] | null = data.category !== "tradfi-equity" ? null

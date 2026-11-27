@@ -1,0 +1,543 @@
+{
+  "contract_version": 1,
+  "task_id": "cap-contract-admin-tidr-staging-2026-11-27-v1",
+  "summary": "Existing exact Ethereum Cap reports and staging dashboards: authored Contract & Admin score and accepted funding/issuer parity checked",
+  "owner": "tidresearch",
+  "recipient": "riskAnalyst",
+  "state": "evidence_ready",
+  "authority": {
+    "max_stage": "staging",
+    "reference": "Standing user staging-only Cap authority; RA exact public-cleared Contract & Admin handoff; prior BM native-funding-v2 evidence preserved. Production unchanged."
+  },
+  "scope": [
+    {
+      "project": "cap",
+      "component": "cusd",
+      "chain_id": "eip155:1",
+      "identifiers": [
+        "0xcccc62962d17b8914c62d74ffb843d73b2a3cccc"
+      ]
+    },
+    {
+      "project": "cap",
+      "component": "stcusd",
+      "chain_id": "eip155:1",
+      "identifiers": [
+        "0x88887bE419578051FF9F4eb6C858A951921D8888"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "completion_receipt_v1_json",
+      "path": "/home/danger/tidresearch/reviews/cap-contract-admin-staging-2026-11-27/completion-receipt-v1.json",
+      "sha256": "43e21f078bd79be1501a6ca985096f637edb3881a48caa976c534c9912c435b0",
+      "scope": {
+        "project": "cap",
+        "component": "cusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcccc62962d17b8914c62d74ffb843d73b2a3cccc"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://etherscan.io/block/26500197",
+        "https://docs.cap.app/concepts/access-controls.md",
+        "https://etherscan.io/block/26503082",
+        "https://staging.tidresearch.com/reports/cusd/",
+        "https://staging.tidresearch.com/reports/stcusd/",
+        "https://staging.tidresearch.com/dashboards/?asset=cusd",
+        "https://staging.tidresearch.com/vaults/stcusd/"
+      ],
+      "observed_at": "2026-11-27T01:13:29.051574+00:00",
+      "retrieved_at": "2026-11-27T01:13:29.051574+00:00",
+      "clock_note": "Consumer staging QA only; original book/native-share/market, Nov26controlpin26500197 with same-block15:19:15recheck and Nov27funding26503082 clocks remain separate; fullAug24held."
+    },
+    {
+      "id": "source_clearance_v1_json",
+      "path": "/home/danger/tidresearch/reviews/cap-contract-admin-staging-2026-11-27/source-clearance-v1.json",
+      "sha256": "c49693d201d0d3c4bf047a2a7ee529d531220eef466d6348517b8b8fa0bf28bf",
+      "scope": {
+        "project": "cap",
+        "component": "cusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcccc62962d17b8914c62d74ffb843d73b2a3cccc"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://etherscan.io/block/26500197",
+        "https://docs.cap.app/concepts/access-controls.md",
+        "https://etherscan.io/block/26503082",
+        "https://staging.tidresearch.com/reports/cusd/",
+        "https://staging.tidresearch.com/reports/stcusd/",
+        "https://staging.tidresearch.com/dashboards/?asset=cusd",
+        "https://staging.tidresearch.com/vaults/stcusd/"
+      ],
+      "observed_at": "2026-11-27T01:13:29.051574+00:00",
+      "retrieved_at": "2026-11-27T01:13:29.051574+00:00",
+      "clock_note": "Consumer staging QA only; original book/native-share/market, Nov26controlpin26500197 with same-block15:19:15recheck and Nov27funding26503082 clocks remain separate; fullAug24held."
+    },
+    {
+      "id": "CAP_CONTRACT_ADMIN_STAGING_md",
+      "path": "/home/danger/tidresearch/reviews/cap-contract-admin-staging-2026-11-27/CAP-CONTRACT-ADMIN-STAGING.md",
+      "sha256": "0c133ec631226569aea545889430716c518e5e4b336f1050784410e132804476",
+      "scope": {
+        "project": "cap",
+        "component": "cusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcccc62962d17b8914c62d74ffb843d73b2a3cccc"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://etherscan.io/block/26500197",
+        "https://docs.cap.app/concepts/access-controls.md",
+        "https://etherscan.io/block/26503082",
+        "https://staging.tidresearch.com/reports/cusd/",
+        "https://staging.tidresearch.com/reports/stcusd/",
+        "https://staging.tidresearch.com/dashboards/?asset=cusd",
+        "https://staging.tidresearch.com/vaults/stcusd/"
+      ],
+      "observed_at": "2026-11-27T01:13:29.051574+00:00",
+      "retrieved_at": "2026-11-27T01:13:29.051574+00:00",
+      "clock_note": "Consumer staging QA only; original book/native-share/market, Nov26controlpin26500197 with same-block15:19:15recheck and Nov27funding26503082 clocks remain separate; fullAug24held."
+    },
+    {
+      "id": "request_acceptance_v1_json",
+      "path": "/home/danger/tidresearch/reviews/cap-contract-admin-staging-2026-11-27/request-acceptance-v1.json",
+      "sha256": "dbbd9d857b222883dc24342c9ac6329b5bfb65bbe5cf6cc7d4d20dd4cc5a81f2",
+      "scope": {
+        "project": "cap",
+        "component": "cusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcccc62962d17b8914c62d74ffb843d73b2a3cccc"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://etherscan.io/block/26500197",
+        "https://docs.cap.app/concepts/access-controls.md",
+        "https://etherscan.io/block/26503082",
+        "https://staging.tidresearch.com/reports/cusd/",
+        "https://staging.tidresearch.com/reports/stcusd/",
+        "https://staging.tidresearch.com/dashboards/?asset=cusd",
+        "https://staging.tidresearch.com/vaults/stcusd/"
+      ],
+      "observed_at": "2026-11-27T01:13:29.051574+00:00",
+      "retrieved_at": "2026-11-27T01:13:29.051574+00:00",
+      "clock_note": "Consumer staging QA only; original book/native-share/market, Nov26controlpin26500197 with same-block15:19:15recheck and Nov27funding26503082 clocks remain separate; fullAug24held."
+    },
+    {
+      "id": "native_funding_v2_md",
+      "path": "/home/danger/tidresearch/reviews/cap-contract-admin-staging-2026-11-27/native-funding-v2.md",
+      "sha256": "214d7c9e728c65500541cadde7620f355f85b3cb84ed409754942bc930bbaca0",
+      "scope": {
+        "project": "cap",
+        "component": "cusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcccc62962d17b8914c62d74ffb843d73b2a3cccc"
+        ]
+      },
+      "version": "v2",
+      "source_refs": [
+        "https://etherscan.io/block/26500197",
+        "https://docs.cap.app/concepts/access-controls.md",
+        "https://etherscan.io/block/26503082",
+        "https://staging.tidresearch.com/reports/cusd/",
+        "https://staging.tidresearch.com/reports/stcusd/",
+        "https://staging.tidresearch.com/dashboards/?asset=cusd",
+        "https://staging.tidresearch.com/vaults/stcusd/"
+      ],
+      "observed_at": "2026-11-27T01:13:29.051574+00:00",
+      "retrieved_at": "2026-11-27T01:13:29.051574+00:00",
+      "clock_note": "Consumer staging QA only; original book/native-share/market, Nov26controlpin26500197 with same-block15:19:15recheck and Nov27funding26503082 clocks remain separate; fullAug24held."
+    },
+    {
+      "id": "source_style_score_qa_v1_json",
+      "path": "/home/danger/tidresearch/reviews/cap-contract-admin-staging-2026-11-27/source-style-score-qa-v1.json",
+      "sha256": "194e2498ebc170d893bc06ecff81ef5172881b8fd62144a6a32b356b60021fee",
+      "scope": {
+        "project": "cap",
+        "component": "cusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcccc62962d17b8914c62d74ffb843d73b2a3cccc"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://etherscan.io/block/26500197",
+        "https://docs.cap.app/concepts/access-controls.md",
+        "https://etherscan.io/block/26503082",
+        "https://staging.tidresearch.com/reports/cusd/",
+        "https://staging.tidresearch.com/reports/stcusd/",
+        "https://staging.tidresearch.com/dashboards/?asset=cusd",
+        "https://staging.tidresearch.com/vaults/stcusd/"
+      ],
+      "observed_at": "2026-11-27T01:13:29.051574+00:00",
+      "retrieved_at": "2026-11-27T01:13:29.051574+00:00",
+      "clock_note": "Consumer staging QA only; original book/native-share/market, Nov26controlpin26500197 with same-block15:19:15recheck and Nov27funding26503082 clocks remain separate; fullAug24held."
+    },
+    {
+      "id": "public_source_links_v1_json",
+      "path": "/home/danger/tidresearch/reviews/cap-contract-admin-staging-2026-11-27/public-source-links-v1.json",
+      "sha256": "0ab300dd9f320080d09dc57b57b19321c68067dc3e5d6433acabd358d067a1b1",
+      "scope": {
+        "project": "cap",
+        "component": "cusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcccc62962d17b8914c62d74ffb843d73b2a3cccc"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://etherscan.io/block/26500197",
+        "https://docs.cap.app/concepts/access-controls.md",
+        "https://etherscan.io/block/26503082",
+        "https://staging.tidresearch.com/reports/cusd/",
+        "https://staging.tidresearch.com/reports/stcusd/",
+        "https://staging.tidresearch.com/dashboards/?asset=cusd",
+        "https://staging.tidresearch.com/vaults/stcusd/"
+      ],
+      "observed_at": "2026-11-27T01:13:29.051574+00:00",
+      "retrieved_at": "2026-11-27T01:13:29.051574+00:00",
+      "clock_note": "Consumer staging QA only; original book/native-share/market, Nov26controlpin26500197 with same-block15:19:15recheck and Nov27funding26503082 clocks remain separate; fullAug24held."
+    },
+    {
+      "id": "RiskSidebar_astro_patch",
+      "path": "/home/danger/tidresearch/reviews/cap-contract-admin-staging-2026-11-27/RiskSidebar.astro.patch",
+      "sha256": "300da890819df4269e9f6bd644a920f437c5e8e5d15938ed6d4f4916158f3ecf",
+      "scope": {
+        "project": "cap",
+        "component": "cusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcccc62962d17b8914c62d74ffb843d73b2a3cccc"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://etherscan.io/block/26500197",
+        "https://docs.cap.app/concepts/access-controls.md",
+        "https://etherscan.io/block/26503082",
+        "https://staging.tidresearch.com/reports/cusd/",
+        "https://staging.tidresearch.com/reports/stcusd/",
+        "https://staging.tidresearch.com/dashboards/?asset=cusd",
+        "https://staging.tidresearch.com/vaults/stcusd/"
+      ],
+      "observed_at": "2026-11-27T01:13:29.051574+00:00",
+      "retrieved_at": "2026-11-27T01:13:29.051574+00:00",
+      "clock_note": "Consumer staging QA only; original book/native-share/market, Nov26controlpin26500197 with same-block15:19:15recheck and Nov27funding26503082 clocks remain separate; fullAug24held."
+    },
+    {
+      "id": "ScoreHero_astro_patch",
+      "path": "/home/danger/tidresearch/reviews/cap-contract-admin-staging-2026-11-27/ScoreHero.astro.patch",
+      "sha256": "e317dbbeec320667ba8fa5a1e1138a7bff0b0e174c08da9e8f86848a48e11362",
+      "scope": {
+        "project": "cap",
+        "component": "cusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcccc62962d17b8914c62d74ffb843d73b2a3cccc"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://etherscan.io/block/26500197",
+        "https://docs.cap.app/concepts/access-controls.md",
+        "https://etherscan.io/block/26503082",
+        "https://staging.tidresearch.com/reports/cusd/",
+        "https://staging.tidresearch.com/reports/stcusd/",
+        "https://staging.tidresearch.com/dashboards/?asset=cusd",
+        "https://staging.tidresearch.com/vaults/stcusd/"
+      ],
+      "observed_at": "2026-11-27T01:13:29.051574+00:00",
+      "retrieved_at": "2026-11-27T01:13:29.051574+00:00",
+      "clock_note": "Consumer staging QA only; original book/native-share/market, Nov26controlpin26500197 with same-block15:19:15recheck and Nov27funding26503082 clocks remain separate; fullAug24held."
+    },
+    {
+      "id": "served_hashes_v1_json",
+      "path": "/home/danger/tidresearch/reviews/cap-contract-admin-staging-2026-11-27/served-hashes-v1.json",
+      "sha256": "86549c5ad7c864a6439d88f2cb9b1aeb2e727d0fa1b8bd2ea77f43db78401a5f",
+      "scope": {
+        "project": "cap",
+        "component": "cusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcccc62962d17b8914c62d74ffb843d73b2a3cccc"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://etherscan.io/block/26500197",
+        "https://docs.cap.app/concepts/access-controls.md",
+        "https://etherscan.io/block/26503082",
+        "https://staging.tidresearch.com/reports/cusd/",
+        "https://staging.tidresearch.com/reports/stcusd/",
+        "https://staging.tidresearch.com/dashboards/?asset=cusd",
+        "https://staging.tidresearch.com/vaults/stcusd/"
+      ],
+      "observed_at": "2026-11-27T01:13:29.051574+00:00",
+      "retrieved_at": "2026-11-27T01:13:29.051574+00:00",
+      "clock_note": "Consumer staging QA only; original book/native-share/market, Nov26controlpin26500197 with same-block15:19:15recheck and Nov27funding26503082 clocks remain separate; fullAug24held."
+    },
+    {
+      "id": "staging_served_browser_qa_json",
+      "path": "/home/danger/tidresearch/reviews/cap-contract-admin-staging-2026-11-27/staging-served-browser-qa.json",
+      "sha256": "882902a6fb85b3c90de7fb6c512fb91053e9a6bcfc9f89e120b1aefb7899001a",
+      "scope": {
+        "project": "cap",
+        "component": "cusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcccc62962d17b8914c62d74ffb843d73b2a3cccc"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://etherscan.io/block/26500197",
+        "https://docs.cap.app/concepts/access-controls.md",
+        "https://etherscan.io/block/26503082",
+        "https://staging.tidresearch.com/reports/cusd/",
+        "https://staging.tidresearch.com/reports/stcusd/",
+        "https://staging.tidresearch.com/dashboards/?asset=cusd",
+        "https://staging.tidresearch.com/vaults/stcusd/"
+      ],
+      "observed_at": "2026-11-27T01:13:29.051574+00:00",
+      "retrieved_at": "2026-11-27T01:13:29.051574+00:00",
+      "clock_note": "Consumer staging QA only; original book/native-share/market, Nov26controlpin26500197 with same-block15:19:15recheck and Nov27funding26503082 clocks remain separate; fullAug24held."
+    },
+    {
+      "id": "staging_release_file_map_json",
+      "path": "/home/danger/tidresearch/reviews/cap-contract-admin-staging-2026-11-27/staging-release-file-map.json",
+      "sha256": "40fdf7ac1dd80b01a22eac82b88fc7292553e3401b31fad4400347cb9e82579f",
+      "scope": {
+        "project": "cap",
+        "component": "cusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcccc62962d17b8914c62d74ffb843d73b2a3cccc"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://etherscan.io/block/26500197",
+        "https://docs.cap.app/concepts/access-controls.md",
+        "https://etherscan.io/block/26503082",
+        "https://staging.tidresearch.com/reports/cusd/",
+        "https://staging.tidresearch.com/reports/stcusd/",
+        "https://staging.tidresearch.com/dashboards/?asset=cusd",
+        "https://staging.tidresearch.com/vaults/stcusd/"
+      ],
+      "observed_at": "2026-11-27T01:13:29.051574+00:00",
+      "retrieved_at": "2026-11-27T01:13:29.051574+00:00",
+      "clock_note": "Consumer staging QA only; original book/native-share/market, Nov26controlpin26500197 with same-block15:19:15recheck and Nov27funding26503082 clocks remain separate; fullAug24held."
+    },
+    {
+      "id": "staging_preservation_json",
+      "path": "/home/danger/tidresearch/reviews/cap-contract-admin-staging-2026-11-27/staging-preservation.json",
+      "sha256": "7eb4ac5a3f610686e3b1378b1949fe657f319b2924ef12588703d1df46fbdf6a",
+      "scope": {
+        "project": "cap",
+        "component": "cusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcccc62962d17b8914c62d74ffb843d73b2a3cccc"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://etherscan.io/block/26500197",
+        "https://docs.cap.app/concepts/access-controls.md",
+        "https://etherscan.io/block/26503082",
+        "https://staging.tidresearch.com/reports/cusd/",
+        "https://staging.tidresearch.com/reports/stcusd/",
+        "https://staging.tidresearch.com/dashboards/?asset=cusd",
+        "https://staging.tidresearch.com/vaults/stcusd/"
+      ],
+      "observed_at": "2026-11-27T01:13:29.051574+00:00",
+      "retrieved_at": "2026-11-27T01:13:29.051574+00:00",
+      "clock_note": "Consumer staging QA only; original book/native-share/market, Nov26controlpin26500197 with same-block15:19:15recheck and Nov27funding26503082 clocks remain separate; fullAug24held."
+    },
+    {
+      "id": "selection_json",
+      "path": "/home/danger/tidresearch/reviews/cap-contract-admin-staging-2026-11-27/selection.json",
+      "sha256": "f8101b7a26433bde6f3135a120585280299cb53ab60138828fe679b26eee3bc1",
+      "scope": {
+        "project": "cap",
+        "component": "cusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcccc62962d17b8914c62d74ffb843d73b2a3cccc"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://etherscan.io/block/26500197",
+        "https://docs.cap.app/concepts/access-controls.md",
+        "https://etherscan.io/block/26503082",
+        "https://staging.tidresearch.com/reports/cusd/",
+        "https://staging.tidresearch.com/reports/stcusd/",
+        "https://staging.tidresearch.com/dashboards/?asset=cusd",
+        "https://staging.tidresearch.com/vaults/stcusd/"
+      ],
+      "observed_at": "2026-11-27T01:13:29.051574+00:00",
+      "retrieved_at": "2026-11-27T01:13:29.051574+00:00",
+      "clock_note": "Consumer staging QA only; original book/native-share/market, Nov26controlpin26500197 with same-block15:19:15recheck and Nov27funding26503082 clocks remain separate; fullAug24held."
+    },
+    {
+      "id": "candidates_cusd_md",
+      "path": "/home/danger/tidresearch/reviews/cap-contract-admin-staging-2026-11-27/candidates/cusd.md",
+      "sha256": "265f2cbe5be2f69fe79f841d80dd2543036121bfa744d81cf2467ffe97383e02",
+      "scope": {
+        "project": "cap",
+        "component": "cusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcccc62962d17b8914c62d74ffb843d73b2a3cccc"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://etherscan.io/block/26500197",
+        "https://docs.cap.app/concepts/access-controls.md",
+        "https://etherscan.io/block/26503082",
+        "https://staging.tidresearch.com/reports/cusd/",
+        "https://staging.tidresearch.com/reports/stcusd/",
+        "https://staging.tidresearch.com/dashboards/?asset=cusd",
+        "https://staging.tidresearch.com/vaults/stcusd/"
+      ],
+      "observed_at": "2026-11-27T01:13:29.051574+00:00",
+      "retrieved_at": "2026-11-27T01:13:29.051574+00:00",
+      "clock_note": "Consumer staging QA only; original book/native-share/market, Nov26controlpin26500197 with same-block15:19:15recheck and Nov27funding26503082 clocks remain separate; fullAug24held."
+    },
+    {
+      "id": "candidates_stcusd_md",
+      "path": "/home/danger/tidresearch/reviews/cap-contract-admin-staging-2026-11-27/candidates/stcusd.md",
+      "sha256": "99eb7b0b6cdc40177a23ee084e45c68fd8354b24ae424b8b303abb4a7533eb86",
+      "scope": {
+        "project": "cap",
+        "component": "stcusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0x88887bE419578051FF9F4eb6C858A951921D8888"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://etherscan.io/block/26500197",
+        "https://docs.cap.app/concepts/access-controls.md",
+        "https://etherscan.io/block/26503082",
+        "https://staging.tidresearch.com/reports/cusd/",
+        "https://staging.tidresearch.com/reports/stcusd/",
+        "https://staging.tidresearch.com/dashboards/?asset=cusd",
+        "https://staging.tidresearch.com/vaults/stcusd/"
+      ],
+      "observed_at": "2026-11-27T01:13:29.051574+00:00",
+      "retrieved_at": "2026-11-27T01:13:29.051574+00:00",
+      "clock_note": "Consumer staging QA only; original book/native-share/market, Nov26controlpin26500197 with same-block15:19:15recheck and Nov27funding26503082 clocks remain separate; fullAug24held."
+    },
+    {
+      "id": "candidates_cap_js",
+      "path": "/home/danger/tidresearch/reviews/cap-contract-admin-staging-2026-11-27/candidates/cap.js",
+      "sha256": "5de1b72c255537b5b984c3c2053f4417fc39186c4aef5b27292f74c81771ad46",
+      "scope": {
+        "project": "cap",
+        "component": "cusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcccc62962d17b8914c62d74ffb843d73b2a3cccc"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://etherscan.io/block/26500197",
+        "https://docs.cap.app/concepts/access-controls.md",
+        "https://etherscan.io/block/26503082",
+        "https://staging.tidresearch.com/reports/cusd/",
+        "https://staging.tidresearch.com/reports/stcusd/",
+        "https://staging.tidresearch.com/dashboards/?asset=cusd",
+        "https://staging.tidresearch.com/vaults/stcusd/"
+      ],
+      "observed_at": "2026-11-27T01:13:29.051574+00:00",
+      "retrieved_at": "2026-11-27T01:13:29.051574+00:00",
+      "clock_note": "Consumer staging QA only; original book/native-share/market, Nov26controlpin26500197 with same-block15:19:15recheck and Nov27funding26503082 clocks remain separate; fullAug24held."
+    },
+    {
+      "id": "candidates_stcusd_dashboard_html",
+      "path": "/home/danger/tidresearch/reviews/cap-contract-admin-staging-2026-11-27/candidates/stcusd-dashboard.html",
+      "sha256": "5d12cba57ef4f9774ac15753827d9e2abcd94a66e7db028cc82554be5937bf15",
+      "scope": {
+        "project": "cap",
+        "component": "stcusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0x88887bE419578051FF9F4eb6C858A951921D8888"
+        ]
+      },
+      "version": "v1",
+      "source_refs": [
+        "https://etherscan.io/block/26500197",
+        "https://docs.cap.app/concepts/access-controls.md",
+        "https://etherscan.io/block/26503082",
+        "https://staging.tidresearch.com/reports/cusd/",
+        "https://staging.tidresearch.com/reports/stcusd/",
+        "https://staging.tidresearch.com/dashboards/?asset=cusd",
+        "https://staging.tidresearch.com/vaults/stcusd/"
+      ],
+      "observed_at": "2026-11-27T01:13:29.051574+00:00",
+      "retrieved_at": "2026-11-27T01:13:29.051574+00:00",
+      "clock_note": "Consumer staging QA only; original book/native-share/market, Nov26controlpin26500197 with same-block15:19:15recheck and Nov27funding26503082 clocks remain separate; fullAug24held."
+    }
+  ],
+  "checks": [
+    {
+      "id": "evidence_acceptance",
+      "kind": "review",
+      "required": true,
+      "status": "accepted",
+      "reviewer": "tidresearch",
+      "artifact": "completion_receipt_v1_json",
+      "note": "RA-authored Contract&Admin4.5/5.5 displayed consistently with scopes, runtime/audit/test/bounty and role limits; historical Structural4.5 history-only. Other grades/full dates and funding/issuer evidence, source clocks, caps/ladders, actual themes and served hashes accepted. No private input or production change."
+    },
+    {
+      "id": "served_complete",
+      "kind": "json_equals",
+      "required": true,
+      "artifact": "completion_receipt_v1_json",
+      "pointer": "/all_passed",
+      "expected": true
+    },
+    {
+      "id": "browser_pass",
+      "kind": "json_equals",
+      "required": true,
+      "artifact": "staging_served_browser_qa_json",
+      "pointer": "/all_passed",
+      "expected": true
+    }
+  ],
+  "gaps": [
+    {
+      "id": "holder_funding_settlement",
+      "description": "Getter and fee bounds only; holder eligibility/limits, Yearn realization, composed native redemption and final USDC settlement remain unverified. Same funding cannot be added across routes.",
+      "blocking": false,
+      "reopen_when": "Separately authorized scoped funded holder settlement and complete authority evidence."
+    },
+    {
+      "id": "control_assurance_limits",
+      "description": "Signer independence/full membership, cUSD linked MinterLogic, complete fix/deployed-build test/formal-proof coverage and exact proxy/share/external strategy bounty eligibility remain qualified risk limits, not assured absent or cleared.",
+      "blocking": false,
+      "reopen_when": "Separately released current evidence resolves exact remaining scope."
+    }
+  ],
+  "evidence_version": "cap-contract-admin-public-v1;funding-native-v2;financial-book-block26496179-v1",
+  "assessment_version": "cap-contract-admin-staging-2026-11-27-v1"
+}

@@ -1,0 +1,33 @@
+[
+  {
+    "url": "https://staging.tidresearch.com/reports/cusd/",
+    "path": "/reports/cusd/index.html",
+    "deployment_sha1": "6951fc77d66fdbdee0a668447cb3e74f14147023",
+    "pinned_sha256": "b7b2c888e16003f07de9d97868ead59f120f3622f3e42ba9a66501f5fd7c75fc",
+    "canonical_raw_sha256": "b7b2c888e16003f07de9d97868ead59f120f3622f3e42ba9a66501f5fd7c75fc",
+    "authored_report_DOM_exact": true
+  },
+  {
+    "url": "https://staging.tidresearch.com/reports/stcusd/",
+    "path": "/reports/stcusd/index.html",
+    "deployment_sha1": "d2ac55364b5b818965b977a4395a9cb17ee0a9f0",
+    "pinned_sha256": "8fb972270ab379ceb6226d179a17efe9cfcb856948985c2a08d44ed693f4e66f",
+    "canonical_raw_sha256": "8fb972270ab379ceb6226d179a17efe9cfcb856948985c2a08d44ed693f4e66f",
+    "authored_report_DOM_exact": true
+  },
+  {
+    "url": "https://staging.tidresearch.com/vaults/stcusd/",
+    "path": "/vaults/stcusd/index.html",
+    "deployment_sha1": "75b4fdfc2ebccb8dc5fc60f4c9c4741a18eb483d",
+    "pinned_sha256": "5d12cba57ef4f9774ac15753827d9e2abcd94a66e7db028cc82554be5937bf15",
+    "canonical_raw_sha256": "5d12cba57ef4f9774ac15753827d9e2abcd94a66e7db028cc82554be5937bf15",
+    "authored_body_text_and_links_exact": true
+  },
+  {
+    "url": "https://staging.tidresearch.com/dashboards/js/renderers/cap.js",
+    "path": "/dashboards/js/renderers/cap.js",
+    "deployment_sha1": "e68435ed066cdc99fc68eb0fff24f0140129ceca",
+    "pinned_sha256": "5de1b72c255537b5b984c3c2053f4417fc39186c4aef5b27292f74c81771ad46",
+    "canonical_raw_sha256": "5de1b72c255537b5b984c3c2053f4417fc39186c4aef5b27292f74c81771ad46"
+  }
+]

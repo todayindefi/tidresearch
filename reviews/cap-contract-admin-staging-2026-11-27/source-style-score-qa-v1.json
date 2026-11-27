@@ -1,0 +1,14 @@
+{
+  "all_passed": true,
+  "only_authored_Contract_Admin_scores_added_or_replaced": {
+    "cusd": 4.5,
+    "stcusd": 5.5
+  },
+  "overall_issuer_other_scores_full_dates_financial_clocks_unchanged": true,
+  "historical_stcusd_Structural4_5_only_history": true,
+  "funding_and_issuer_evidence_preserved": true,
+  "public_docs_delay_and_operational_roles_reconciled": true,
+  "runtime_audit_tests_bounty_and_admin_coverage_limits_explicit": true,
+  "no_global_axis_methodology_migration": true,
+  "no_private_security_packet_or_profile_access": true
+}

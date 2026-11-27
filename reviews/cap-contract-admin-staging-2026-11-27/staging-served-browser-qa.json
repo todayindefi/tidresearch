@@ -1,0 +1,232 @@
+{
+  "all_passed": true,
+  "reports": [
+    {
+      "slug": "cusd",
+      "width": 390,
+      "preference": "light",
+      "actual_theme": "fixed dark",
+      "scores": [
+        5.0,
+        6.0,
+        5.5,
+        4.5,
+        4.5,
+        5.0
+      ],
+      "all_passed": true,
+      "book_quote_and_new_native_clocks_distinct": true,
+      "full_date_held": "2026-08-24",
+      "funding_overlap_and_caller_only_fee_and_settlement_limits": true
+    },
+    {
+      "slug": "cusd",
+      "width": 390,
+      "preference": "dark",
+      "actual_theme": "fixed dark",
+      "scores": [
+        5.0,
+        6.0,
+        5.5,
+        4.5,
+        4.5,
+        5.0
+      ],
+      "all_passed": true,
+      "book_quote_and_new_native_clocks_distinct": true,
+      "full_date_held": "2026-08-24",
+      "funding_overlap_and_caller_only_fee_and_settlement_limits": true
+    },
+    {
+      "slug": "cusd",
+      "width": 1440,
+      "preference": "light",
+      "actual_theme": "fixed dark",
+      "scores": [
+        5.0,
+        6.0,
+        5.5,
+        4.5,
+        4.5,
+        5.0
+      ],
+      "all_passed": true,
+      "book_quote_and_new_native_clocks_distinct": true,
+      "full_date_held": "2026-08-24",
+      "funding_overlap_and_caller_only_fee_and_settlement_limits": true
+    },
+    {
+      "slug": "cusd",
+      "width": 1440,
+      "preference": "dark",
+      "actual_theme": "fixed dark",
+      "scores": [
+        5.0,
+        6.0,
+        5.5,
+        4.5,
+        4.5,
+        5.0
+      ],
+      "all_passed": true,
+      "book_quote_and_new_native_clocks_distinct": true,
+      "full_date_held": "2026-08-24",
+      "funding_overlap_and_caller_only_fee_and_settlement_limits": true
+    },
+    {
+      "slug": "stcusd",
+      "width": 390,
+      "preference": "light",
+      "actual_theme": "fixed dark",
+      "scores": [
+        4.5,
+        5.5,
+        4.0,
+        5.5,
+        5.0,
+        4.0
+      ],
+      "all_passed": true,
+      "book_quote_and_new_native_clocks_distinct": true,
+      "full_date_held": "2026-08-24",
+      "funding_overlap_and_caller_only_fee_and_settlement_limits": true
+    },
+    {
+      "slug": "stcusd",
+      "width": 390,
+      "preference": "dark",
+      "actual_theme": "fixed dark",
+      "scores": [
+        4.5,
+        5.5,
+        4.0,
+        5.5,
+        5.0,
+        4.0
+      ],
+      "all_passed": true,
+      "book_quote_and_new_native_clocks_distinct": true,
+      "full_date_held": "2026-08-24",
+      "funding_overlap_and_caller_only_fee_and_settlement_limits": true
+    },
+    {
+      "slug": "stcusd",
+      "width": 1440,
+      "preference": "light",
+      "actual_theme": "fixed dark",
+      "scores": [
+        4.5,
+        5.5,
+        4.0,
+        5.5,
+        5.0,
+        4.0
+      ],
+      "all_passed": true,
+      "book_quote_and_new_native_clocks_distinct": true,
+      "full_date_held": "2026-08-24",
+      "funding_overlap_and_caller_only_fee_and_settlement_limits": true
+    },
+    {
+      "slug": "stcusd",
+      "width": 1440,
+      "preference": "dark",
+      "actual_theme": "fixed dark",
+      "scores": [
+        4.5,
+        5.5,
+        4.0,
+        5.5,
+        5.0,
+        4.0
+      ],
+      "all_passed": true,
+      "book_quote_and_new_native_clocks_distinct": true,
+      "full_date_held": "2026-08-24",
+      "funding_overlap_and_caller_only_fee_and_settlement_limits": true
+    }
+  ],
+  "dashboards": [
+    {
+      "surface": "cusd",
+      "width": 390,
+      "actual_theme": "light",
+      "inherited_document_width": 505,
+      "after_document_width": 505,
+      "new_panel_fits": true,
+      "actual_runtime_JS_sha256": "5de1b72c255537b5b984c3c2053f4417fc39186c4aef5b27292f74c81771ad46",
+      "all_passed": true
+    },
+    {
+      "surface": "cusd",
+      "width": 390,
+      "actual_theme": "dark",
+      "inherited_document_width": 505,
+      "after_document_width": 505,
+      "new_panel_fits": true,
+      "actual_runtime_JS_sha256": "5de1b72c255537b5b984c3c2053f4417fc39186c4aef5b27292f74c81771ad46",
+      "all_passed": true
+    },
+    {
+      "surface": "cusd",
+      "width": 1440,
+      "actual_theme": "light",
+      "inherited_document_width": 1440,
+      "after_document_width": 1440,
+      "new_panel_fits": true,
+      "actual_runtime_JS_sha256": "5de1b72c255537b5b984c3c2053f4417fc39186c4aef5b27292f74c81771ad46",
+      "all_passed": true
+    },
+    {
+      "surface": "cusd",
+      "width": 1440,
+      "actual_theme": "dark",
+      "inherited_document_width": 1440,
+      "after_document_width": 1440,
+      "new_panel_fits": true,
+      "actual_runtime_JS_sha256": "5de1b72c255537b5b984c3c2053f4417fc39186c4aef5b27292f74c81771ad46",
+      "all_passed": true
+    },
+    {
+      "surface": "stcusd",
+      "width": 390,
+      "actual_theme": "light",
+      "old_NAV_quote_scores_authority_and_freshness_caps_preserved": true,
+      "new_native_clock_separate": true,
+      "no_document_overflow_or_pageerrors": true,
+      "all_passed": true
+    },
+    {
+      "surface": "stcusd",
+      "width": 390,
+      "actual_theme": "dark",
+      "old_NAV_quote_scores_authority_and_freshness_caps_preserved": true,
+      "new_native_clock_separate": true,
+      "no_document_overflow_or_pageerrors": true,
+      "all_passed": true
+    },
+    {
+      "surface": "stcusd",
+      "width": 1440,
+      "actual_theme": "light",
+      "old_NAV_quote_scores_authority_and_freshness_caps_preserved": true,
+      "new_native_clock_separate": true,
+      "no_document_overflow_or_pageerrors": true,
+      "all_passed": true
+    },
+    {
+      "surface": "stcusd",
+      "width": 1440,
+      "actual_theme": "dark",
+      "old_NAV_quote_scores_authority_and_freshness_caps_preserved": true,
+      "new_native_clock_separate": true,
+      "no_document_overflow_or_pageerrors": true,
+      "all_passed": true
+    }
+  ],
+  "index_contexts": 2,
+  "cUSD_renderer_other_asset_guards_pass": true,
+  "actual_theme_mobile_desktop_verified": true,
+  "no_new_document_overflow": true,
+  "inherited_cusd_mobile_overflow_compared_exact_baseline": true
+}

@@ -1,0 +1,28 @@
+{
+  "request_sha256": "9b31a75bb80ea11ccd91140da9a23548b1b639544a379942d5e21c4acdea9c5a",
+  "authored_brief_sha256": "0c133ec631226569aea545889430716c518e5e4b336f1050784410e132804476",
+  "scope": [
+    {
+      "project": "cap",
+      "component": "cusd",
+      "chain_id": "eip155:1",
+      "identifiers": [
+        "0xcccc62962d17b8914c62d74ffb843d73b2a3cccc"
+      ]
+    },
+    {
+      "project": "cap",
+      "component": "stcusd",
+      "chain_id": "eip155:1",
+      "identifiers": [
+        "0x88887bE419578051FF9F4eb6C858A951921D8888"
+      ]
+    }
+  ],
+  "authority": {
+    "max_stage": "staging",
+    "reference": "User requested TIDR staging for cUSD and stcUSD"
+  },
+  "only_released_public_assessment_and_prior_accepted_candidates": true,
+  "no_private_SA_packet_or_raw_owner_read": true
+}

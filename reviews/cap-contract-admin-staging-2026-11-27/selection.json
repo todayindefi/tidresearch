@@ -1,0 +1,54 @@
+[
+  {
+    "slug": "cusd",
+    "candidate": "/home/danger/tidresearch/reviews/cap-contract-admin-staging-2026-11-27/candidates/cusd.md",
+    "candidate_sha256": "265f2cbe5be2f69fe79f841d80dd2543036121bfa744d81cf2467ffe97383e02",
+    "scores": {
+      "peg_mechanism_score": 6.0,
+      "backing_score": 5.5,
+      "liquidity_score": 4.5,
+      "issuer_score": 5.0,
+      "overall_score": 5.0,
+      "structural_score": 4.5
+    },
+    "last_verified": "2026-08-24",
+    "last_revised": "2026-11-27",
+    "assessment_version": "cusd-contract-admin-targeted-2026-11-27-v1",
+    "evidence_version": "cap-public-2026-11-26T014735Z-block26496179-v1",
+    "token_address": "0xcccc62962d17b8914c62d74ffb843d73b2a3cccc",
+    "chains": [
+      "ethereum"
+    ],
+    "production": false,
+    "wrapper": "[data-cap-pair-report=\"cusd\"]",
+    "native_funding_sha256": "214d7c9e728c65500541cadde7620f355f85b3cb84ed409754942bc930bbaca0",
+    "contract_admin_score": 4.5,
+    "contract_admin_source_sha256": "0c133ec631226569aea545889430716c518e5e4b336f1050784410e132804476"
+  },
+  {
+    "slug": "stcusd",
+    "candidate": "/home/danger/tidresearch/reviews/cap-contract-admin-staging-2026-11-27/candidates/stcusd.md",
+    "candidate_sha256": "99eb7b0b6cdc40177a23ee084e45c68fd8354b24ae424b8b303abb4a7533eb86",
+    "scores": {
+      "volatility_score": 5.5,
+      "liquidity_score": 4.0,
+      "structural_score": 5.5,
+      "redemption_score": 5.0,
+      "overall_score": 4.5,
+      "issuer_score": 4.0
+    },
+    "last_verified": "2026-08-24",
+    "last_revised": "2026-11-27",
+    "assessment_version": "stcusd-contract-admin-targeted-2026-11-27-v1",
+    "evidence_version": "cap-public-2026-11-26T014735Z-block26496179-v1",
+    "token_address": "0x88887bE419578051FF9F4eb6C858A951921D8888",
+    "chains": [
+      "ethereum"
+    ],
+    "production": false,
+    "wrapper": "[data-cap-pair-report=\"stcusd\"]",
+    "native_funding_sha256": "214d7c9e728c65500541cadde7620f355f85b3cb84ed409754942bc930bbaca0",
+    "contract_admin_score": 5.5,
+    "contract_admin_source_sha256": "0c133ec631226569aea545889430716c518e5e4b336f1050784410e132804476"
+  }
+]

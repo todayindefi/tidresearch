@@ -1,0 +1,33 @@
+{
+  "scope": "Latest verified Cap Contract & Admin staging release; candidates include accepted funding/issuer evidence",
+  "deploy_id": "6b08d8b4d8e9fdd3fe48ed7b",
+  "source_mode": "Record isolated accepted candidates and scoped component patches; no broad dirty-checkout merge or production flag changes.",
+  "shared_checker_exit": 0,
+  "unrelated_dirty_files_byte_hash_snapshot_count": 7519,
+  "unrelated_dirty_files_snapshot_sha256": "125a31fae8b57120547f007d9ef8b67792178fc768ad80395170928309496670",
+  "excluded": "Unrelated tracked/untracked changes, API deploy metadata, temporary baselines and redundant screenshots; ignored raw build log (validation outcome retained in checked receipts)",
+  "files": [
+    "reviews/cap-contract-admin-staging-2026-11-27/CAP-CONTRACT-ADMIN-STAGING.md",
+    "reviews/cap-contract-admin-staging-2026-11-27/README.md",
+    "reviews/cap-contract-admin-staging-2026-11-27/RiskSidebar.astro.patch",
+    "reviews/cap-contract-admin-staging-2026-11-27/ScoreHero.astro.patch",
+    "reviews/cap-contract-admin-staging-2026-11-27/candidates/cap.js",
+    "reviews/cap-contract-admin-staging-2026-11-27/candidates/cusd.md",
+    "reviews/cap-contract-admin-staging-2026-11-27/candidates/stcusd-dashboard.html",
+    "reviews/cap-contract-admin-staging-2026-11-27/candidates/stcusd.md",
+    "reviews/cap-contract-admin-staging-2026-11-27/checker-staged-v1.json",
+    "reviews/cap-contract-admin-staging-2026-11-27/completion-receipt-v1.json",
+    "reviews/cap-contract-admin-staging-2026-11-27/handoff-staged-v1.json",
+    "reviews/cap-contract-admin-staging-2026-11-27/native-funding-v2.md",
+    "reviews/cap-contract-admin-staging-2026-11-27/public-source-links-v1.json",
+    "reviews/cap-contract-admin-staging-2026-11-27/request-acceptance-v1.json",
+    "reviews/cap-contract-admin-staging-2026-11-27/selection.json",
+    "reviews/cap-contract-admin-staging-2026-11-27/served-hashes-v1.json",
+    "reviews/cap-contract-admin-staging-2026-11-27/source-clearance-v1.json",
+    "reviews/cap-contract-admin-staging-2026-11-27/source-style-score-qa-v1.json",
+    "reviews/cap-contract-admin-staging-2026-11-27/staging-draft-browser-qa.json",
+    "reviews/cap-contract-admin-staging-2026-11-27/staging-preservation.json",
+    "reviews/cap-contract-admin-staging-2026-11-27/staging-release-file-map.json",
+    "reviews/cap-contract-admin-staging-2026-11-27/staging-served-browser-qa.json"
+  ]
+}
