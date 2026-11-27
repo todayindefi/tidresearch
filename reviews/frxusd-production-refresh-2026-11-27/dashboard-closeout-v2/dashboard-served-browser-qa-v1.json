@@ -1,0 +1,35 @@
+{
+  "all_passed": true,
+  "checked_at": "2026-11-27T05:02:54.660453+00:00",
+  "cases": [
+    {
+      "width": 390,
+      "actual_theme": "light",
+      "no_pageerrors_or_overflow": true,
+      "issuer_and_crossclock_comparison_current_v3_controls_visible": true,
+      "normal_route_no_fixtures_or_interception": true
+    },
+    {
+      "width": 390,
+      "actual_theme": "dark",
+      "no_pageerrors_or_overflow": true,
+      "issuer_and_crossclock_comparison_current_v3_controls_visible": true,
+      "normal_route_no_fixtures_or_interception": true
+    },
+    {
+      "width": 1440,
+      "actual_theme": "light",
+      "no_pageerrors_or_overflow": true,
+      "issuer_and_crossclock_comparison_current_v3_controls_visible": true,
+      "normal_route_no_fixtures_or_interception": true
+    },
+    {
+      "width": 1440,
+      "actual_theme": "dark",
+      "no_pageerrors_or_overflow": true,
+      "issuer_and_crossclock_comparison_current_v3_controls_visible": true,
+      "normal_route_no_fixtures_or_interception": true
+    }
+  ],
+  "complete_visible_rationale_alignment": true
+}

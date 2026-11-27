@@ -1,0 +1,437 @@
+{
+  "all_passed": true,
+  "checked_at": "2026-11-27T04:59:15.460759+00:00",
+  "phase": "staging",
+  "deploy_id": "6b090e06fecfecbcffa47503",
+  "report": {
+    "url": "https://staging.tidresearch.com/reports/frxusd/",
+    "pinned_url": "https://6b090e06fecfecbcffa47503--tidresearch-staging.netlify.app/reports/frxusd/",
+    "pinned_sha256": "1a5856a6eb0f1921c397a4542e6f0f1755428926397b6b5c78e8fe9aff06c938",
+    "canonical_sha256": "1a5856a6eb0f1921c397a4542e6f0f1755428926397b6b5c78e8fe9aff06c938",
+    "deployment_sha1": "17fd5ba66f76367db54259586b0e8c48731b4fcd",
+    "authored_DOM_exact": true
+  },
+  "scope": {
+    "project": "frax",
+    "component": "frxusd",
+    "chain_id": "eip155:1",
+    "identifiers": [
+      "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+    ]
+  },
+  "selection": {
+    "slug": "frxusd",
+    "candidate": "/home/danger/tidresearch/reviews/frxusd-production-refresh-2026-11-27/candidates/frxusd.md",
+    "candidate_sha256": "62450daa11a310b5ebc90907a622da8c4a9971501852d2f7678c12243ecab2d7",
+    "wrapper": "[data-frxusd-nov27-refresh]",
+    "full_date": "2026-10-12",
+    "assessment_version": "frxusd-targeted-2026-11-24-v1",
+    "evidence_version": "frxusd-targeted-2026-11-24-v1",
+    "targeted_release_version": "frxusd-production-refresh-2026-11-27-v1",
+    "scores": {
+      "peg_mechanism_score": 6.5,
+      "backing_score": 6.5,
+      "liquidity_score": 5.5,
+      "underlying_score": 4.5,
+      "structural_score": 3.5,
+      "issuer_score": 5.0,
+      "overall_score": 5.5
+    },
+    "overall": 5.5,
+    "production": true
+  },
+  "targeted_release_version": "frxusd-production-refresh-2026-11-27-v1",
+  "source_versions": {
+    "TIDR-PRODUCTION.md": "1cf57a5f1a4cb39d3278c25248d23e779baa440496b927f25cbb18d0a9d0d36c",
+    "public-financial-excerpt-v1.md": "e41c176bf6b3ac09d192caec1e82be6e48cd2693a1178c71fa9152fed47c6d2d",
+    "ISSUER-RELEASE.md": "48e26a11574f80f4a38095d9a85a2a849baa2cccf9b119f2a6e04cbfc2c90ddc",
+    "CONTRACT-ADMIN-RELEASE.md": "b019bbb5a1ed61c10c46072d6e056b11054c22ad9bd96d16cd4636e5002460be",
+    "production-dashboard-receipt-v1.json": "ce36f076cc70dfbad5069780b88181e51ca9509e8973a6f8706887c3a278da35"
+  },
+  "all_grades_held": {
+    "peg_mechanism_score": 6.5,
+    "backing_score": 6.5,
+    "liquidity_score": 5.5,
+    "underlying_score": 4.5,
+    "structural_score": 3.5,
+    "issuer_score": 5.0,
+    "overall_score": 5.5
+  },
+  "full_date_held": "2026-10-12",
+  "source_clocks": {
+    "issuer_effective_at": "2026-11-27T03:43:47Z",
+    "issuer_retrieved_at": "2026-11-27T03:53:21Z",
+    "issuer_ethereum_pin": 26503932,
+    "independent_verifier": {
+      "block_number": 26504053,
+      "block_timestamp": "2026-11-27T04:08:23Z"
+    },
+    "independent_generation_marker": "2026-11-27T04:08:02.405248Z",
+    "fraxtal_pin": {
+      "block_number": 44470900,
+      "block_timestamp": "2026-11-27T04:08:31Z"
+    },
+    "dex_custodian_probe": {
+      "as_of": "2026-11-27T01:07:32Z",
+      "block": 26503155
+    },
+    "peg_market_mark_update": "2026-11-26T21:41:35Z",
+    "quote_window_reported": {
+      "first_quote_at": "2026-11-27T03:53:35Z",
+      "last_quote_at": "2026-11-27T03:53:49Z"
+    },
+    "per_rung_quote_timestamp_range": [
+      "2026-11-27T03:54:01Z",
+      "2026-11-27T03:54:21Z"
+    ]
+  },
+  "authority_clock": "2026-11-27T04:02:59Z / block26504027",
+  "limits": [
+    "Issuer103.2130percent and modeled100.9228percent comparison use separate clocks; independent global coverage withheld",
+    "Remote token lineage, lockbox offsets, burn/mint and in-flight accounting incomplete; issuerremote rows not inferred missing liabilities",
+    "BitGoWTGXX ownership/access and Erebor bank evidence independently unverified; model/par values not recovery",
+    "USDCandWTGXXinventory/preview/eligibility distinct from funded settled proceeds; no route aggregation",
+    "Quote batch and individual-rung clocks differ; indicative50bp7.711m\u20138.052m/200bpnotreached10m not executable capacity",
+    "V3.0.1 new-minterandupgrade delay distinct from immediate4of7ownerbalance powers and existingmint routes",
+    "6tokenfilematch and checkedownerburnbehavior not complete dependency/compiler/fix/module/bridge/test/proof assurance",
+    "Published bounty category/deployer scope not exactaddress/unconditionalpayout guarantee",
+    "FraxIncterms/license and priorityintent not verified holder-title/recoveryopinion/fundedsettlement",
+    "ExactEthereumonly; sfrxUSD/legacyFRAX and remote controls not cleared"
+  ],
+  "browser": {
+    "all_passed": true,
+    "cases": [
+      {
+        "slug": "frxusd",
+        "width": 390,
+        "preference": "light",
+        "actual_theme": "fixed dark",
+        "scores": [
+          5.5,
+          6.5,
+          6.5,
+          5.5,
+          4.5,
+          3.5,
+          5.0
+        ],
+        "full_date": "2026-10-12",
+        "no_pageerrors_or_document_overflow": true,
+        "issuer_partial_verifier_and_crossclock_denominators_separate": true,
+        "queue_and_offchain_recovery_limits_explicit": true,
+        "native_oracle_quote_venue_authority_assessment_clocks_separate": true,
+        "independent_global_coverage_withheld": true,
+        "custodian_inventory_quotes_and_settlement_separate": true,
+        "Ethereum_scope_v3_0_1_current_authority_delayed_admission_immediate_owner_separate": true,
+        "source_body_exact_no_private_context": true
+      },
+      {
+        "slug": "frxusd",
+        "width": 390,
+        "preference": "dark",
+        "actual_theme": "fixed dark",
+        "scores": [
+          5.5,
+          6.5,
+          6.5,
+          5.5,
+          4.5,
+          3.5,
+          5.0
+        ],
+        "full_date": "2026-10-12",
+        "no_pageerrors_or_document_overflow": true,
+        "issuer_partial_verifier_and_crossclock_denominators_separate": true,
+        "queue_and_offchain_recovery_limits_explicit": true,
+        "native_oracle_quote_venue_authority_assessment_clocks_separate": true,
+        "independent_global_coverage_withheld": true,
+        "custodian_inventory_quotes_and_settlement_separate": true,
+        "Ethereum_scope_v3_0_1_current_authority_delayed_admission_immediate_owner_separate": true,
+        "source_body_exact_no_private_context": true
+      },
+      {
+        "slug": "frxusd",
+        "width": 1440,
+        "preference": "light",
+        "actual_theme": "fixed dark",
+        "scores": [
+          5.5,
+          6.5,
+          6.5,
+          5.5,
+          4.5,
+          3.5,
+          5.0
+        ],
+        "full_date": "2026-10-12",
+        "no_pageerrors_or_document_overflow": true,
+        "issuer_partial_verifier_and_crossclock_denominators_separate": true,
+        "queue_and_offchain_recovery_limits_explicit": true,
+        "native_oracle_quote_venue_authority_assessment_clocks_separate": true,
+        "independent_global_coverage_withheld": true,
+        "custodian_inventory_quotes_and_settlement_separate": true,
+        "Ethereum_scope_v3_0_1_current_authority_delayed_admission_immediate_owner_separate": true,
+        "source_body_exact_no_private_context": true
+      },
+      {
+        "slug": "frxusd",
+        "width": 1440,
+        "preference": "dark",
+        "actual_theme": "fixed dark",
+        "scores": [
+          5.5,
+          6.5,
+          6.5,
+          5.5,
+          4.5,
+          3.5,
+          5.0
+        ],
+        "full_date": "2026-10-12",
+        "no_pageerrors_or_document_overflow": true,
+        "issuer_partial_verifier_and_crossclock_denominators_separate": true,
+        "queue_and_offchain_recovery_limits_explicit": true,
+        "native_oracle_quote_venue_authority_assessment_clocks_separate": true,
+        "independent_global_coverage_withheld": true,
+        "custodian_inventory_quotes_and_settlement_separate": true,
+        "Ethereum_scope_v3_0_1_current_authority_delayed_admission_immediate_owner_separate": true,
+        "source_body_exact_no_private_context": true
+      }
+    ],
+    "index_contexts": 2,
+    "no_new_production_listings_or_remote_scope_changes": true,
+    "all_other_hydrated_cards_unchanged": 83,
+    "normal_TLS_no_interception": true
+  },
+  "dashboard_data_parity": {
+    "all_passed": true,
+    "checked_at": "2026-11-27T04:55:02.543396+00:00",
+    "BM_commit": "79da69029d0aa9158794602edcad5c174195a6d5",
+    "rows": [
+      {
+        "url": "https://tidresearch.com/dashboards/data/frxusd_backing.json",
+        "sha256": "d0f84b337e8a08aab1dd0f4ff0e6716efb0e299e73ead086749bea557b08e8d5",
+        "match": true
+      },
+      {
+        "url": "https://todayindefi.github.io/backing-monitor/data/frxusd_backing.json",
+        "sha256": "d0f84b337e8a08aab1dd0f4ff0e6716efb0e299e73ead086749bea557b08e8d5",
+        "match": true
+      },
+      {
+        "url": "https://tidresearch.com/dashboards/data/frxusd_backing_verification.json",
+        "sha256": "a4a55bc1624f1b4c8bb6a0fafa545f68494149f946ade55b236032733825925e",
+        "match": true
+      },
+      {
+        "url": "https://todayindefi.github.io/backing-monitor/data/frxusd_backing_verification.json",
+        "sha256": "a4a55bc1624f1b4c8bb6a0fafa545f68494149f946ade55b236032733825925e",
+        "match": true
+      },
+      {
+        "url": "https://tidresearch.com/dashboards/data/frxusd_exit_ladder.json",
+        "sha256": "4a0fdbd56e94460b6cc0e630c6ab5fdf9864e4a31df76452b9c9f926c5b18965",
+        "match": true
+      },
+      {
+        "url": "https://todayindefi.github.io/backing-monitor/data/frxusd_exit_ladder.json",
+        "sha256": "4a0fdbd56e94460b6cc0e630c6ab5fdf9864e4a31df76452b9c9f926c5b18965",
+        "match": true
+      },
+      {
+        "url": "https://tidresearch.com/dashboards/data/frxusd_liquidity.json",
+        "sha256": "ea469361aa981354c89393e6ac13bed951c7d49a96d19ff5a5ff2242297dc216",
+        "match": true
+      },
+      {
+        "url": "https://todayindefi.github.io/backing-monitor/data/frxusd_liquidity.json",
+        "sha256": "ea469361aa981354c89393e6ac13bed951c7d49a96d19ff5a5ff2242297dc216",
+        "match": true
+      }
+    ],
+    "no_new_scrapers_or_coverage_formulas": true
+  },
+  "dashboard_browser": {
+    "all_passed": true,
+    "checked_at": "2026-11-27T04:58:15.295716+00:00",
+    "cases": [
+      {
+        "width": 390,
+        "actual_theme": "light",
+        "no_pageerrors_or_overflow": true,
+        "issuer_and_crossclock_comparison_current_v3_controls_visible": true,
+        "normal_route_no_fixtures_or_interception": true
+      },
+      {
+        "width": 390,
+        "actual_theme": "dark",
+        "no_pageerrors_or_overflow": true,
+        "issuer_and_crossclock_comparison_current_v3_controls_visible": true,
+        "normal_route_no_fixtures_or_interception": true
+      },
+      {
+        "width": 1440,
+        "actual_theme": "light",
+        "no_pageerrors_or_overflow": true,
+        "issuer_and_crossclock_comparison_current_v3_controls_visible": true,
+        "normal_route_no_fixtures_or_interception": true
+      },
+      {
+        "width": 1440,
+        "actual_theme": "dark",
+        "no_pageerrors_or_overflow": true,
+        "issuer_and_crossclock_comparison_current_v3_controls_visible": true,
+        "normal_route_no_fixtures_or_interception": true
+      }
+    ],
+    "complete_visible_rationale_alignment": false,
+    "BM_followup": "Historical ContractAdmin rationale still describes undelayed mint admission and no mapped code. Current v3 panel correct; Fraxtal04:08:31 clock not visible although raw payload verified. BM notified for bounded rationale/clock labeling."
+  },
+  "citation_access": {
+    "checked_at": "2026-11-27T04:57:14.013157+00:00",
+    "all_http200": false,
+    "access_limited": [
+      {
+        "url": "https://reports.zellic.io/publications/frax-usd-stablecoin/",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "rows": [
+      {
+        "url": "https://api.frax.finance/v2/frxusd/balance-sheet/latest",
+        "status": 200,
+        "resolved_url": "https://api.frax.finance/v2/frxusd/balance-sheet/latest",
+        "check": "Citation accessibility only, not new source research/native proof"
+      },
+      {
+        "url": "https://defillama.com/verified/frxusd",
+        "status": 200,
+        "resolved_url": "https://defillama.com/verified/frxusd",
+        "check": "Citation accessibility only, not new source research/native proof"
+      },
+      {
+        "url": "https://docs.frax.com/protocol/assets/frxusd/addresses",
+        "status": 200,
+        "resolved_url": "https://docs.frax.com/protocol/assets/frxusd/addresses",
+        "check": "Citation accessibility only, not new source research/native proof"
+      },
+      {
+        "url": "https://docs.frax.com/protocol/assets/frxusd/frxusd",
+        "status": 200,
+        "resolved_url": "https://docs.frax.com/protocol/assets/frxusd/frxusd",
+        "check": "Citation accessibility only, not new source research/native proof"
+      },
+      {
+        "url": "https://docs.frax.finance/smart-contracts/bug-bounty",
+        "status": 200,
+        "resolved_url": "https://docs.frax.finance/smart-contracts/bug-bounty",
+        "check": "Citation accessibility only, not new source research/native proof"
+      },
+      {
+        "url": "https://docs.kyberswap.com/kyberswap-solutions/kyberswap-aggregator/developer-guides/execute-a-swap-with-the-aggregator-api",
+        "status": 200,
+        "resolved_url": "https://docs.kyberswap.com/developer-guide/aggregator-api/how-to-guides/execute-a-swap-with-the-aggregator-api",
+        "check": "Citation accessibility only, not new source research/native proof"
+      },
+      {
+        "url": "https://etherscan.io/block/26497776",
+        "status": 200,
+        "resolved_url": "https://etherscan.io/block/26497776",
+        "check": "Citation accessibility only, not new source research/native proof"
+      },
+      {
+        "url": "https://etherscan.io/block/26503155",
+        "status": 200,
+        "resolved_url": "https://etherscan.io/block/26503155",
+        "check": "Citation accessibility only, not new source research/native proof"
+      },
+      {
+        "url": "https://etherscan.io/block/26503932",
+        "status": 200,
+        "resolved_url": "https://etherscan.io/block/26503932",
+        "check": "Citation accessibility only, not new source research/native proof"
+      },
+      {
+        "url": "https://etherscan.io/block/26504053",
+        "status": 200,
+        "resolved_url": "https://etherscan.io/block/26504053",
+        "check": "Citation accessibility only, not new source research/native proof"
+      },
+      {
+        "url": "https://frax.com/frxusd-terms",
+        "status": 200,
+        "resolved_url": "https://frax.com/frxusd-terms",
+        "check": "Citation accessibility only, not new source research/native proof"
+      },
+      {
+        "url": "https://fraxscan.com/block/44470900",
+        "status": 200,
+        "resolved_url": "https://fraxscan.com/block/44470900",
+        "check": "Citation accessibility only, not new source research/native proof"
+      },
+      {
+        "url": "https://github.com/FraxFinance/docs/blob/master/pages/fraxnet/addresses/fraxnet-custodians.mdx",
+        "status": 200,
+        "resolved_url": "https://github.com/FraxFinance/docs/blob/master/pages/fraxnet/addresses/fraxnet-custodians.mdx",
+        "check": "Citation accessibility only, not new source research/native proof"
+      },
+      {
+        "url": "https://github.com/FraxFinance/frax-solidity/blob/master/src/audits/Frax%20-%20Zellic%20Audit%20Report.pdf",
+        "status": 200,
+        "resolved_url": "https://github.com/FraxFinance/frax-solidity/blob/master/src/audits/Frax%20-%20Zellic%20Audit%20Report.pdf",
+        "check": "Citation accessibility only, not new source research/native proof"
+      },
+      {
+        "url": "https://github.com/FraxFinance/frax-solidity/blob/master/src/audits/frxUSD%20Ecosystem%20-%20Zellic%20Audit%20Report.pdf",
+        "status": 200,
+        "resolved_url": "https://github.com/FraxFinance/frax-solidity/blob/master/src/audits/frxUSD%20Ecosystem%20-%20Zellic%20Audit%20Report.pdf",
+        "check": "Citation accessibility only, not new source research/native proof"
+      },
+      {
+        "url": "https://github.com/FraxFinance/frax-tokens/tree/f0f24fb59fb2ea234afc38e5bb45aeee54c76768",
+        "status": 200,
+        "resolved_url": "https://github.com/FraxFinance/frax-tokens/tree/f0f24fb59fb2ea234afc38e5bb45aeee54c76768",
+        "check": "Citation accessibility only, not new source research/native proof"
+      },
+      {
+        "url": "https://gov.frax.finance/",
+        "status": 200,
+        "resolved_url": "https://gov.frax.finance/",
+        "check": "Citation accessibility only, not new source research/native proof"
+      },
+      {
+        "url": "https://reports.zellic.io/publications/frax-usd-stablecoin/",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://sourcify.dev/server/v2/contract/1/0x5c19d7c2838769ed3c5a1e506600940e62ff901f?fields=all",
+        "status": 200,
+        "resolved_url": "https://sourcify.dev/server/v2/contract/1/0x5c19d7c2838769ed3c5a1e506600940e62ff901f?fields=all",
+        "check": "Citation accessibility only, not new source research/native proof"
+      },
+      {
+        "url": "https://tidresearch.com/dashboards/?asset=frxusd",
+        "status": 200,
+        "resolved_url": "https://tidresearch.com/dashboards/?asset=frxusd",
+        "check": "Citation accessibility only, not new source research/native proof"
+      },
+      {
+        "url": "https://todayindefi.github.io/backing-monitor/data/frxusd_evidence_snapshots/0f4730bbd9f0fd98eee873eb88741f5b98a35193a687a3b41f7a34b3171757cd.json",
+        "status": 200,
+        "resolved_url": "https://todayindefi.github.io/backing-monitor/data/frxusd_evidence_snapshots/0f4730bbd9f0fd98eee873eb88741f5b98a35193a687a3b41f7a34b3171757cd.json",
+        "check": "Citation accessibility only, not new source research/native proof"
+      }
+    ]
+  },
+  "BM_dashboard_commit": "79da69029d0aa9158794602edcad5c174195a6d5",
+  "preservation": {
+    "changed_existing": [
+      "/reports/frxusd/index.html",
+      "/reports/index.html"
+    ],
+    "unrelated_existing_files_unchanged": 227,
+    "new_assets": [],
+    "other_report_vault_protocol_promotions": false
+  },
+  "no_new_private_reads_research_formulas_jobs_transactions_commit_push": true
+}

@@ -1,0 +1,9 @@
+{
+  "removed_paths": [
+    "/dashboards/data/assets.json",
+    "/dashboards/js/renderers/syrupusdc.js"
+  ],
+  "all_other_files_unchanged": 200,
+  "frxusd_report_and_index_preserved": true,
+  "two_backing_paths_remain_absent": true
+}

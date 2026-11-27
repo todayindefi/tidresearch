@@ -1,0 +1,18 @@
+[
+  {
+    "path": "/dashboards/data/assets.json",
+    "browser_url": "https://tidresearch.com/dashboards/data/assets.json?v=498820&r=20261018a",
+    "proxy_sha256": "4c242e3858669a177ea414146277f7da639e85d113cbdc9b70c63a6fa09292b6",
+    "direct_sha256": "2375bfff0829c65ff2e4066dba9c044f178e5aebfe16fd2d280f3a98f2ec1772",
+    "old_deployed_sha1": "202623fd4596ffbd2337cc543ba5712b38ae0e4f",
+    "confirmed_static_shadow": true
+  },
+  {
+    "path": "/dashboards/js/renderers/syrupusdc.js",
+    "browser_url": "https://tidresearch.com/dashboards/js/renderers/syrupusdc.js?v=20261127-cache-repair",
+    "proxy_sha256": "82de498eadd3485233e82cc59ce9f1040b5cd24798059811d7b3239c0147eaa4",
+    "direct_sha256": "7bb49363eba785527d172168ae94de300a29eb9bb709f46b4034a0ff803411e5",
+    "old_deployed_sha1": "6cee3064185c45dc9ac2e4291c8600cf91785a78",
+    "confirmed_static_shadow": true
+  }
+]

@@ -1,0 +1,160 @@
+{
+  "contract_version": 1,
+  "task_id": "frxusd-tidr-production-2026-11-27",
+  "summary": "Refresh the existing Ethereum frxUSD production risk report.",
+  "owner": "riskAnalyst",
+  "recipient": "tidresearch",
+  "scope": [
+    {
+      "project": "frax",
+      "component": "frxusd",
+      "chain_id": "eip155:1",
+      "identifiers": [
+        "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+      ]
+    }
+  ],
+  "authority": {
+    "max_stage": "production",
+    "reference": "User approved this frxUSD refresh and directed existing production assets to remain in production."
+  },
+  "state": "assessed",
+  "evidence_version": "frxusd-production-refresh-2026-11-27-v1",
+  "assessment_version": "frxusd-production-refresh-2026-11-27-v1",
+  "artifacts": [
+    {
+      "id": "request",
+      "path": "/home/danger/riskAnalyst/data/reviews/frxusd-production-refresh-2026-11-27/TIDR-PRODUCTION.md",
+      "sha256": "1cf57a5f1a4cb39d3278c25248d23e779baa440496b927f25cbb18d0a9d0d36c",
+      "scope": {
+        "project": "frax",
+        "component": "frxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+        ]
+      },
+      "version": "frxusd-production-refresh-2026-11-27-v1",
+      "source_refs": [
+        "Sources and scope recorded in the pinned artifact"
+      ],
+      "observed_at": null,
+      "retrieved_at": null,
+      "clock_note": "Field-level observation dates are kept in the release excerpts and dashboard receipt."
+    },
+    {
+      "id": "financial",
+      "path": "/home/danger/riskAnalyst/data/reviews/frxusd-production-refresh-2026-11-27/public-financial-excerpt-v1.md",
+      "sha256": "e41c176bf6b3ac09d192caec1e82be6e48cd2693a1178c71fa9152fed47c6d2d",
+      "scope": {
+        "project": "frax",
+        "component": "frxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+        ]
+      },
+      "version": "frxusd-production-refresh-2026-11-27-v1",
+      "source_refs": [
+        "Sources and scope recorded in the pinned artifact"
+      ],
+      "observed_at": null,
+      "retrieved_at": null,
+      "clock_note": "Field-level observation dates are kept in the release excerpts and dashboard receipt."
+    },
+    {
+      "id": "issuer",
+      "path": "/home/danger/riskAnalyst/data/reviews/frxusd-production-refresh-2026-11-27/ISSUER-RELEASE.md",
+      "sha256": "48e26a11574f80f4a38095d9a85a2a849baa2cccf9b119f2a6e04cbfc2c90ddc",
+      "scope": {
+        "project": "frax",
+        "component": "frxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+        ]
+      },
+      "version": "frxusd-production-refresh-2026-11-27-v1",
+      "source_refs": [
+        "Sources and scope recorded in the pinned artifact"
+      ],
+      "observed_at": null,
+      "retrieved_at": null,
+      "clock_note": "Field-level observation dates are kept in the release excerpts and dashboard receipt."
+    },
+    {
+      "id": "contract_admin",
+      "path": "/home/danger/riskAnalyst/data/reviews/frxusd-production-refresh-2026-11-27/CONTRACT-ADMIN-RELEASE.md",
+      "sha256": "b019bbb5a1ed61c10c46072d6e056b11054c22ad9bd96d16cd4636e5002460be",
+      "scope": {
+        "project": "frax",
+        "component": "frxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+        ]
+      },
+      "version": "frxusd-production-refresh-2026-11-27-v1",
+      "source_refs": [
+        "Sources and scope recorded in the pinned artifact"
+      ],
+      "observed_at": null,
+      "retrieved_at": null,
+      "clock_note": "Field-level observation dates are kept in the release excerpts and dashboard receipt."
+    },
+    {
+      "id": "dashboard",
+      "path": "/home/danger/backing-monitor/specs/reviews/frxusd-production-refresh-2026-11-27/production-dashboard-receipt-v1.json",
+      "sha256": "ce36f076cc70dfbad5069780b88181e51ca9509e8973a6f8706887c3a278da35",
+      "scope": {
+        "project": "frax",
+        "component": "frxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+        ]
+      },
+      "version": "frxusd-production-refresh-2026-11-27-v1",
+      "source_refs": [
+        "https://tidresearch.com/dashboards/?asset=frxusd"
+      ],
+      "observed_at": null,
+      "retrieved_at": null,
+      "clock_note": "Field-level observation dates are kept in the release excerpts and dashboard receipt."
+    }
+  ],
+  "checks": [
+    {
+      "id": "evidence_acceptance",
+      "kind": "review",
+      "required": true,
+      "status": "accepted",
+      "reviewer": "riskAnalyst",
+      "note": "Checked BM financial handback and dashboard receipt alongside the dated issuer and authority evidence.",
+      "artifact": "dashboard"
+    },
+    {
+      "id": "assessment_acceptance",
+      "kind": "review",
+      "required": true,
+      "status": "accepted",
+      "reviewer": "riskAnalyst",
+      "note": "Retained frxUSD grades after review of the targeted evidence.",
+      "artifact": "request"
+    }
+  ],
+  "gaps": [
+    {
+      "id": "execution",
+      "description": "Executable secondary depth and primary redemption proceeds remain unverified.",
+      "blocking": false,
+      "reopen_when": "Validated executable routes or settled fills with realized proceeds."
+    },
+    {
+      "id": "remote_liabilities",
+      "description": "Independent global liability reconstruction remains incomplete.",
+      "blocking": false,
+      "reopen_when": "Verified remote supply and lockbox lineage."
+    }
+  ]
+}

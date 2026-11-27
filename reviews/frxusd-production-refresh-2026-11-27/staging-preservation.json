@@ -1,0 +1,9 @@
+{
+  "changed_existing": [
+    "/reports/frxusd/index.html",
+    "/reports/index.html"
+  ],
+  "unrelated_existing_files_unchanged": 227,
+  "new_assets": [],
+  "other_report_vault_protocol_promotions": false
+}

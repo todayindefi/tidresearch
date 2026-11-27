@@ -1,0 +1,24 @@
+{
+  "all_passed": true,
+  "files_retained_byte_identical_no_data_deleted": true,
+  "only_authorized_two_backings_plus_confirmed_registry": [
+    {
+      "old_public_path": "public/dashboards/data/syrupusdc_backing.json",
+      "retained_path": "/tmp/syrup-shadow-retained-2026-11-27/syrupusdc_backing.json.3ed555cc30ee",
+      "sha256": "3ed555cc30ee8f95cc3ffe6a61d8da75091414d51fd1f92e168828f74d7b8d53",
+      "removed_from_future_public_build": true
+    },
+    {
+      "old_public_path": "public/dashboards/data/syrupusdt_backing.json",
+      "retained_path": "/tmp/syrup-shadow-retained-2026-11-27/syrupusdt_backing.json.fc9464a08f68",
+      "sha256": "fc9464a08f68e75d8b2e8c7a16a06842e1fd31751e5ae1440ad0979dc95f15c9",
+      "removed_from_future_public_build": true
+    },
+    {
+      "old_public_path": "public/dashboards/data/assets.json",
+      "retained_path": "/tmp/syrup-shadow-retained-2026-11-27/assets.json.4c242e385866",
+      "sha256": "4c242e3858669a177ea414146277f7da639e85d113cbdc9b70c63a6fa09292b6",
+      "removed_from_future_public_build": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "all_passed": true,
+  "checked_at": "2026-11-27T04:55:02.543396+00:00",
+  "BM_commit": "79da69029d0aa9158794602edcad5c174195a6d5",
+  "rows": [
+    {
+      "url": "https://tidresearch.com/dashboards/data/frxusd_backing.json",
+      "sha256": "d0f84b337e8a08aab1dd0f4ff0e6716efb0e299e73ead086749bea557b08e8d5",
+      "match": true
+    },
+    {
+      "url": "https://todayindefi.github.io/backing-monitor/data/frxusd_backing.json",
+      "sha256": "d0f84b337e8a08aab1dd0f4ff0e6716efb0e299e73ead086749bea557b08e8d5",
+      "match": true
+    },
+    {
+      "url": "https://tidresearch.com/dashboards/data/frxusd_backing_verification.json",
+      "sha256": "a4a55bc1624f1b4c8bb6a0fafa545f68494149f946ade55b236032733825925e",
+      "match": true
+    },
+    {
+      "url": "https://todayindefi.github.io/backing-monitor/data/frxusd_backing_verification.json",
+      "sha256": "a4a55bc1624f1b4c8bb6a0fafa545f68494149f946ade55b236032733825925e",
+      "match": true
+    },
+    {
+      "url": "https://tidresearch.com/dashboards/data/frxusd_exit_ladder.json",
+      "sha256": "4a0fdbd56e94460b6cc0e630c6ab5fdf9864e4a31df76452b9c9f926c5b18965",
+      "match": true
+    },
+    {
+      "url": "https://todayindefi.github.io/backing-monitor/data/frxusd_exit_ladder.json",
+      "sha256": "4a0fdbd56e94460b6cc0e630c6ab5fdf9864e4a31df76452b9c9f926c5b18965",
+      "match": true
+    },
+    {
+      "url": "https://tidresearch.com/dashboards/data/frxusd_liquidity.json",
+      "sha256": "ea469361aa981354c89393e6ac13bed951c7d49a96d19ff5a5ff2242297dc216",
+      "match": true
+    },
+    {
+      "url": "https://todayindefi.github.io/backing-monitor/data/frxusd_liquidity.json",
+      "sha256": "ea469361aa981354c89393e6ac13bed951c7d49a96d19ff5a5ff2242297dc216",
+      "match": true
+    }
+  ],
+  "no_new_scrapers_or_coverage_formulas": true
+}

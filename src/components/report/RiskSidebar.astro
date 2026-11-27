@@ -11,6 +11,7 @@ interface Props {
 }
 
 const { data, dashboardUrl } = Astro.props;
+const targetedFrxusd = data.slug === "frxusd" && data.assessment_version === "frxusd-targeted-2026-11-24-v1";
 const targetedCbeth = data.slug === "cbeth" && data.assessment_version === "cbeth-targeted-2026-11-25-v3";
 const targetedUsdc = data.slug === "usdc" && data.assessment_version === "usdc-monad-assurance-2026-11-25-v1";
 const targetedUsdt = data.slug === "usdt" && data.assessment_version === "usdt-targeted-1bb9e9d-2026-11-25-v1";
@@ -247,7 +248,7 @@ const categoryLabel = (c: string) =>
 
   {liveDashboardUrl && (
     <div>
-      <div class="eyebrow mb-2">Live Data</div>
+      <div class="eyebrow mb-2">{targetedFrxusd ? "Source observations" : "Live Data"}</div>
       <a
         href={liveDashboardUrl}
         target="_blank"
@@ -258,7 +259,7 @@ const categoryLabel = (c: string) =>
         <ArrowRight className="h-3.5 w-3.5" />
       </a>
       <p class="text-xs text-muted-foreground mt-2">
-        {instrumentAxes ? "Shared issuer, market and filing observations; source dates are shown on the dashboard." : "Live reserves, collateralization, peg, and bridge state — updated hourly."}
+        {targetedFrxusd ? "November 27 issuer sheet: 03:43:47 UTC; Ethereum verifier: 04:08:23 UTC. Cross-clock modeled comparison, not independent global coverage. Custodian, quote and authority pins retain separate clocks; full verification remains October 12." : instrumentAxes ? "Shared issuer, market and filing observations; source dates are shown on the dashboard." : "Live reserves, collateralization, peg, and bridge state — updated hourly."}
       </p>
     </div>
   )}
@@ -305,7 +306,7 @@ const categoryLabel = (c: string) =>
       {showLiveCaveat && (
         <p class="text-muted-foreground/70 text-xs mt-3 leading-relaxed">
           {liveAxisPhrase} {liveAxisLabels.length > 1 ? "are" : "is"} authored
-          {authoredAsOf && <> as of {authoredAsOf}</>}. For live readings,{" "}
+          {authoredAsOf && <> as of {authoredAsOf}</>}. {targetedFrxusd ? "For separately dated observations," : "For live readings,"}{" "}
           <a href={liveDashboardUrl} class="underline hover:text-foreground">
             see the dashboard →
           </a>
@@ -437,16 +438,16 @@ const categoryLabel = (c: string) =>
        only surviving date were "last touched" a one-line fix would reset that
        clock silently. ⚠️ Accepted tradeoff: a reader can no longer see how much
        of a partially-refreshed page is old. */}
-    {targetedUsdt || targetedUsdc || targetedCbeth ? (
+    {targetedFrxusd || targetedUsdt || targetedUsdc || targetedCbeth ? (
       <>
         <div data-full-verification-date={fmtDate(data.last_verified)}>
           <div class="eyebrow mb-1">{targetedUsdc ? "Public report baseline" : "Last full verification"}</div>
           <div class="font-mono">{fmtDate(data.last_verified)}</div>
         </div>
         <div data-targeted-review-date={fmtDate(data.last_revised)}>
-          <div class="eyebrow mb-1">{targetedCbeth ? "Targeted cbETH assessment" : targetedUsdc ? "Documentary / Monad review" : "Q3 reserve / Ethereum control review"}</div>
+          <div class="eyebrow mb-1">{targetedFrxusd ? "Targeted reserve and exit review" : targetedCbeth ? "Targeted cbETH assessment" : targetedUsdc ? "Documentary / Monad review" : "Q3 reserve / Ethereum control review"}</div>
           <div class="font-mono">{fmtDate(data.last_revised)}</div>
-          <p class="text-xs text-muted-foreground mt-2">{targetedCbeth ? "Measurement dates appear beside each observation. A targeted update does not renew every measurement or score." : "Source measurement dates differ; other-chain verification clocks remain unchanged."}</p>
+          <p class="text-xs text-muted-foreground mt-2">{targetedFrxusd || targetedCbeth ? "Measurement dates appear beside each observation. A targeted update does not renew every measurement or score." : "Source measurement dates differ; other-chain verification clocks remain unchanged."}</p>
         </div>
       </>
     ) : (

@@ -1,0 +1,8 @@
+{
+  "report_before_sha256": "7a3748831714d786611181cd6cd62b5117d7c02414aedd232b92381bf48654cb",
+  "report_after_sha256": "62450daa11a310b5ebc90907a622da8c4a9971501852d2f7678c12243ecab2d7",
+  "sidebar_before_sha256": "bd653edfe60ffeb00d32019bd1dc41d291d21553159c2746af729dc76dc8d7ac",
+  "sidebar_after_sha256": "4b60cc7f29bbcc9d7a8f327d3b8b828c2ba255d92de38e1a436e8841381d524c",
+  "only_frxusd_report_and_exact_frxusd_sidebar_sentence_changed": true,
+  "no_other_local_edits_touched": true
+}

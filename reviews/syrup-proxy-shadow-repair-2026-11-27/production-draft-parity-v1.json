@@ -1,0 +1,21 @@
+{
+  "all_passed": true,
+  "checked_at": "2026-11-27T04:40:39.530873+00:00",
+  "rows": [
+    {
+      "slug": "syrupusdc",
+      "direct_sha256": "111296dbd993be66c485656d0db46b5947fcaa86fa9ea3dd3418c0851e9e3430",
+      "draft_sha256": "111296dbd993be66c485656d0db46b5947fcaa86fa9ea3dd3418c0851e9e3430",
+      "timestamp": "2026-11-27T03:42:08Z",
+      "normal_route_no_cache_bust": true
+    },
+    {
+      "slug": "syrupusdt",
+      "direct_sha256": "d13fd359942f0ac44daff4ed7b862c2eaa6a277f8a09eb462d96d603d75ec906",
+      "draft_sha256": "d13fd359942f0ac44daff4ed7b862c2eaa6a277f8a09eb462d96d603d75ec906",
+      "timestamp": "2026-11-27T03:43:04Z",
+      "normal_route_no_cache_bust": true
+    }
+  ],
+  "only_two_static_files_removed": true
+}

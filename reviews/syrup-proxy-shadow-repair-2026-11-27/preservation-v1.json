@@ -1,0 +1,16 @@
+{
+  "only_removed_static_paths": [
+    {
+      "path": "/dashboards/data/syrupusdc_backing.json",
+      "old_sha1": "fd70ad0412a2a178ce849992d87a114058de350f"
+    },
+    {
+      "path": "/dashboards/data/syrupusdt_backing.json",
+      "old_sha1": "3e27e1f9f343f1fb3518456b5b6cf7b5580fc771"
+    }
+  ],
+  "all_other_existing_files_unchanged": 202,
+  "all_report_vault_protocol_index_assets_routes_functions_and_schedules_unchanged": true,
+  "staging_deploy_unchanged": "6b09033d4764507905e0740d",
+  "no_new_payload_data_or_jobs": true
+}

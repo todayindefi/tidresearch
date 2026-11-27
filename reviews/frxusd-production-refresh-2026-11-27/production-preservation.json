@@ -1,0 +1,11 @@
+{
+  "changed_existing": [
+    "/reports/frxusd/index.html",
+    "/reports/index.html"
+  ],
+  "new_assets": [],
+  "unrelated_existing_files_unchanged": 200,
+  "unrelated_serialized_index_rows_unchanged": 49,
+  "prior_pair_and_ETHplus_pages_unchanged": true,
+  "staging_site_unchanged": "6b090e06fecfecbcffa47503"
+}

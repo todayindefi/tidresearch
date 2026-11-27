@@ -1,0 +1,36 @@
+{
+  "all_passed": true,
+  "checked_at": "2026-11-27T04:58:15.295716+00:00",
+  "cases": [
+    {
+      "width": 390,
+      "actual_theme": "light",
+      "no_pageerrors_or_overflow": true,
+      "issuer_and_crossclock_comparison_current_v3_controls_visible": true,
+      "normal_route_no_fixtures_or_interception": true
+    },
+    {
+      "width": 390,
+      "actual_theme": "dark",
+      "no_pageerrors_or_overflow": true,
+      "issuer_and_crossclock_comparison_current_v3_controls_visible": true,
+      "normal_route_no_fixtures_or_interception": true
+    },
+    {
+      "width": 1440,
+      "actual_theme": "light",
+      "no_pageerrors_or_overflow": true,
+      "issuer_and_crossclock_comparison_current_v3_controls_visible": true,
+      "normal_route_no_fixtures_or_interception": true
+    },
+    {
+      "width": 1440,
+      "actual_theme": "dark",
+      "no_pageerrors_or_overflow": true,
+      "issuer_and_crossclock_comparison_current_v3_controls_visible": true,
+      "normal_route_no_fixtures_or_interception": true
+    }
+  ],
+  "complete_visible_rationale_alignment": false,
+  "BM_followup": "Historical ContractAdmin rationale still describes undelayed mint admission and no mapped code. Current v3 panel correct; Fraxtal04:08:31 clock not visible although raw payload verified. BM notified for bounded rationale/clock labeling."
+}

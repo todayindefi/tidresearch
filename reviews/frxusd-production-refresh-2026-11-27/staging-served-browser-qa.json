@@ -1,0 +1,105 @@
+{
+  "all_passed": true,
+  "cases": [
+    {
+      "slug": "frxusd",
+      "width": 390,
+      "preference": "light",
+      "actual_theme": "fixed dark",
+      "scores": [
+        5.5,
+        6.5,
+        6.5,
+        5.5,
+        4.5,
+        3.5,
+        5.0
+      ],
+      "full_date": "2026-10-12",
+      "no_pageerrors_or_document_overflow": true,
+      "issuer_partial_verifier_and_crossclock_denominators_separate": true,
+      "queue_and_offchain_recovery_limits_explicit": true,
+      "native_oracle_quote_venue_authority_assessment_clocks_separate": true,
+      "independent_global_coverage_withheld": true,
+      "custodian_inventory_quotes_and_settlement_separate": true,
+      "Ethereum_scope_v3_0_1_current_authority_delayed_admission_immediate_owner_separate": true,
+      "source_body_exact_no_private_context": true
+    },
+    {
+      "slug": "frxusd",
+      "width": 390,
+      "preference": "dark",
+      "actual_theme": "fixed dark",
+      "scores": [
+        5.5,
+        6.5,
+        6.5,
+        5.5,
+        4.5,
+        3.5,
+        5.0
+      ],
+      "full_date": "2026-10-12",
+      "no_pageerrors_or_document_overflow": true,
+      "issuer_partial_verifier_and_crossclock_denominators_separate": true,
+      "queue_and_offchain_recovery_limits_explicit": true,
+      "native_oracle_quote_venue_authority_assessment_clocks_separate": true,
+      "independent_global_coverage_withheld": true,
+      "custodian_inventory_quotes_and_settlement_separate": true,
+      "Ethereum_scope_v3_0_1_current_authority_delayed_admission_immediate_owner_separate": true,
+      "source_body_exact_no_private_context": true
+    },
+    {
+      "slug": "frxusd",
+      "width": 1440,
+      "preference": "light",
+      "actual_theme": "fixed dark",
+      "scores": [
+        5.5,
+        6.5,
+        6.5,
+        5.5,
+        4.5,
+        3.5,
+        5.0
+      ],
+      "full_date": "2026-10-12",
+      "no_pageerrors_or_document_overflow": true,
+      "issuer_partial_verifier_and_crossclock_denominators_separate": true,
+      "queue_and_offchain_recovery_limits_explicit": true,
+      "native_oracle_quote_venue_authority_assessment_clocks_separate": true,
+      "independent_global_coverage_withheld": true,
+      "custodian_inventory_quotes_and_settlement_separate": true,
+      "Ethereum_scope_v3_0_1_current_authority_delayed_admission_immediate_owner_separate": true,
+      "source_body_exact_no_private_context": true
+    },
+    {
+      "slug": "frxusd",
+      "width": 1440,
+      "preference": "dark",
+      "actual_theme": "fixed dark",
+      "scores": [
+        5.5,
+        6.5,
+        6.5,
+        5.5,
+        4.5,
+        3.5,
+        5.0
+      ],
+      "full_date": "2026-10-12",
+      "no_pageerrors_or_document_overflow": true,
+      "issuer_partial_verifier_and_crossclock_denominators_separate": true,
+      "queue_and_offchain_recovery_limits_explicit": true,
+      "native_oracle_quote_venue_authority_assessment_clocks_separate": true,
+      "independent_global_coverage_withheld": true,
+      "custodian_inventory_quotes_and_settlement_separate": true,
+      "Ethereum_scope_v3_0_1_current_authority_delayed_admission_immediate_owner_separate": true,
+      "source_body_exact_no_private_context": true
+    }
+  ],
+  "index_contexts": 2,
+  "no_new_production_listings_or_remote_scope_changes": true,
+  "all_other_hydrated_cards_unchanged": 83,
+  "normal_TLS_no_interception": true
+}

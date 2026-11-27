@@ -1,0 +1,13 @@
+{
+  "exact_scoped_commit_astro_build": "pass",
+  "authored_HTML_matches_QA_approved_release": true,
+  "sidebar_full_and_targeted_dates_and_source_clocks_correct": true,
+  "report_format_gate": "pass",
+  "internal_leak_gate": "pass",
+  "full_npm_build": "blocked_by_preexisting_HEAD_cbeth_denomination_dropped_schema_key",
+  "deployed_release_normal_build": "pass (build.log in original review)",
+  "baseline_failure_unrelated_to_frxusd": true,
+  "unrelated_schema_fix_not_bundled": true,
+  "shared_sidebar_only_frxusd_hunks_staged": true,
+  "no_new_deployment": true
+}

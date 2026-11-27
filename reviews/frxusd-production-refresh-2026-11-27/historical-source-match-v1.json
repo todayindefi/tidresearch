@@ -1,0 +1,17 @@
+{
+  "all_passed": true,
+  "rows": [
+    {
+      "mode": "staging",
+      "deploy_id": "6b09033d4764507905e0740d",
+      "source_matches_served_authored_body": false,
+      "sha256": "489676ea640cc4678a272378268d913771f78558d665994bdd1f5cb43580c274"
+    },
+    {
+      "mode": "production",
+      "deploy_id": "6b090997cd27d3b3110943dd",
+      "source_matches_served_authored_body": true,
+      "sha256": "9f9e138695e1660c81efcc97bf1b8df45a8be955a4c3286321d93a2ecf791346"
+    }
+  ]
+}

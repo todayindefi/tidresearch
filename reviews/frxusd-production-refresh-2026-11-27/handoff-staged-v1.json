@@ -1,0 +1,472 @@
+{
+  "contract_version": 1,
+  "task_id": "frxusd-tidr-staging-2026-11-27-return-v1",
+  "summary": "Existing exact Ethereum frxUSD combined public financial issuer and ContractAdmin release served and checked; grades/fullclock held",
+  "owner": "tidresearch",
+  "recipient": "riskAnalyst",
+  "scope": [
+    {
+      "project": "frax",
+      "component": "frxusd",
+      "chain_id": "eip155:1",
+      "identifiers": [
+        "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+      ]
+    }
+  ],
+  "authority": {
+    "max_stage": "staging",
+    "reference": "User explicitly authorized existing Ethereum frxUSD stagingQA then production refresh, exact scoped public package only"
+  },
+  "state": "evidence_ready",
+  "evidence_version": "frxusd-production-refresh-2026-11-27-v1",
+  "assessment_version": "frxusd-production-refresh-2026-11-27-v1",
+  "artifacts": [
+    {
+      "id": "request_original_v1_json",
+      "path": "/home/danger/tidresearch/reviews/frxusd-production-refresh-2026-11-27/request-original-v1.json",
+      "sha256": "813eb42160491df5cb057713d14211401dfa3801d71685360326380a07f1bb40",
+      "scope": {
+        "project": "frax",
+        "component": "frxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+        ]
+      },
+      "version": "frxusd-production-refresh-2026-11-27-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/frxusd/",
+        "https://tidresearch.com/dashboards/?asset=frxusd"
+      ],
+      "observed_at": "2026-11-27T04:59:15.460759+00:00",
+      "retrieved_at": "2026-11-27T04:59:15.460759+00:00",
+      "clock_note": "ReleaseQA time only; original issuer/verifier/native/quote/authority/fullreview clocks remain separate."
+    },
+    {
+      "id": "TIDR_PRODUCTION_md",
+      "path": "/home/danger/tidresearch/reviews/frxusd-production-refresh-2026-11-27/TIDR-PRODUCTION.md",
+      "sha256": "1cf57a5f1a4cb39d3278c25248d23e779baa440496b927f25cbb18d0a9d0d36c",
+      "scope": {
+        "project": "frax",
+        "component": "frxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+        ]
+      },
+      "version": "frxusd-production-refresh-2026-11-27-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/frxusd/",
+        "https://tidresearch.com/dashboards/?asset=frxusd"
+      ],
+      "observed_at": "2026-11-27T04:59:15.460759+00:00",
+      "retrieved_at": "2026-11-27T04:59:15.460759+00:00",
+      "clock_note": "ReleaseQA time only; original issuer/verifier/native/quote/authority/fullreview clocks remain separate."
+    },
+    {
+      "id": "public_financial_excerpt_v1_md",
+      "path": "/home/danger/tidresearch/reviews/frxusd-production-refresh-2026-11-27/public-financial-excerpt-v1.md",
+      "sha256": "e41c176bf6b3ac09d192caec1e82be6e48cd2693a1178c71fa9152fed47c6d2d",
+      "scope": {
+        "project": "frax",
+        "component": "frxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+        ]
+      },
+      "version": "frxusd-production-refresh-2026-11-27-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/frxusd/",
+        "https://tidresearch.com/dashboards/?asset=frxusd"
+      ],
+      "observed_at": "2026-11-27T04:59:15.460759+00:00",
+      "retrieved_at": "2026-11-27T04:59:15.460759+00:00",
+      "clock_note": "ReleaseQA time only; original issuer/verifier/native/quote/authority/fullreview clocks remain separate."
+    },
+    {
+      "id": "ISSUER_RELEASE_md",
+      "path": "/home/danger/tidresearch/reviews/frxusd-production-refresh-2026-11-27/ISSUER-RELEASE.md",
+      "sha256": "48e26a11574f80f4a38095d9a85a2a849baa2cccf9b119f2a6e04cbfc2c90ddc",
+      "scope": {
+        "project": "frax",
+        "component": "frxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+        ]
+      },
+      "version": "frxusd-production-refresh-2026-11-27-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/frxusd/",
+        "https://tidresearch.com/dashboards/?asset=frxusd"
+      ],
+      "observed_at": "2026-11-27T04:59:15.460759+00:00",
+      "retrieved_at": "2026-11-27T04:59:15.460759+00:00",
+      "clock_note": "ReleaseQA time only; original issuer/verifier/native/quote/authority/fullreview clocks remain separate."
+    },
+    {
+      "id": "CONTRACT_ADMIN_RELEASE_md",
+      "path": "/home/danger/tidresearch/reviews/frxusd-production-refresh-2026-11-27/CONTRACT-ADMIN-RELEASE.md",
+      "sha256": "b019bbb5a1ed61c10c46072d6e056b11054c22ad9bd96d16cd4636e5002460be",
+      "scope": {
+        "project": "frax",
+        "component": "frxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+        ]
+      },
+      "version": "frxusd-production-refresh-2026-11-27-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/frxusd/",
+        "https://tidresearch.com/dashboards/?asset=frxusd"
+      ],
+      "observed_at": "2026-11-27T04:59:15.460759+00:00",
+      "retrieved_at": "2026-11-27T04:59:15.460759+00:00",
+      "clock_note": "ReleaseQA time only; original issuer/verifier/native/quote/authority/fullreview clocks remain separate."
+    },
+    {
+      "id": "production_dashboard_receipt_v1_json",
+      "path": "/home/danger/tidresearch/reviews/frxusd-production-refresh-2026-11-27/production-dashboard-receipt-v1.json",
+      "sha256": "ce36f076cc70dfbad5069780b88181e51ca9509e8973a6f8706887c3a278da35",
+      "scope": {
+        "project": "frax",
+        "component": "frxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+        ]
+      },
+      "version": "frxusd-production-refresh-2026-11-27-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/frxusd/",
+        "https://tidresearch.com/dashboards/?asset=frxusd"
+      ],
+      "observed_at": "2026-11-27T04:59:15.460759+00:00",
+      "retrieved_at": "2026-11-27T04:59:15.460759+00:00",
+      "clock_note": "ReleaseQA time only; original issuer/verifier/native/quote/authority/fullreview clocks remain separate."
+    },
+    {
+      "id": "selection_json",
+      "path": "/home/danger/tidresearch/reviews/frxusd-production-refresh-2026-11-27/selection.json",
+      "sha256": "6f433607a4e6e91404b7a8423f3475214146e914f0ea0153e11ae3cdad06a629",
+      "scope": {
+        "project": "frax",
+        "component": "frxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+        ]
+      },
+      "version": "frxusd-production-refresh-2026-11-27-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/frxusd/",
+        "https://tidresearch.com/dashboards/?asset=frxusd"
+      ],
+      "observed_at": "2026-11-27T04:59:15.460759+00:00",
+      "retrieved_at": "2026-11-27T04:59:15.460759+00:00",
+      "clock_note": "ReleaseQA time only; original issuer/verifier/native/quote/authority/fullreview clocks remain separate."
+    },
+    {
+      "id": "historical_source_match_v1_json",
+      "path": "/home/danger/tidresearch/reviews/frxusd-production-refresh-2026-11-27/historical-source-match-v1.json",
+      "sha256": "dc67d7ee8c2b1f0110d6c1d302f5b00a047273de2f73d961b01b2a9bca0f5e63",
+      "scope": {
+        "project": "frax",
+        "component": "frxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+        ]
+      },
+      "version": "frxusd-production-refresh-2026-11-27-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/frxusd/",
+        "https://tidresearch.com/dashboards/?asset=frxusd"
+      ],
+      "observed_at": "2026-11-27T04:59:15.460759+00:00",
+      "retrieved_at": "2026-11-27T04:59:15.460759+00:00",
+      "clock_note": "ReleaseQA time only; original issuer/verifier/native/quote/authority/fullreview clocks remain separate."
+    },
+    {
+      "id": "source_score_style_qa_v1_json",
+      "path": "/home/danger/tidresearch/reviews/frxusd-production-refresh-2026-11-27/source-score-style-qa-v1.json",
+      "sha256": "a7aecac55f6f9b0524d80d6781d72f587bde15ee702e31c6a9c5c1d5deee289d",
+      "scope": {
+        "project": "frax",
+        "component": "frxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+        ]
+      },
+      "version": "frxusd-production-refresh-2026-11-27-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/frxusd/",
+        "https://tidresearch.com/dashboards/?asset=frxusd"
+      ],
+      "observed_at": "2026-11-27T04:59:15.460759+00:00",
+      "retrieved_at": "2026-11-27T04:59:15.460759+00:00",
+      "clock_note": "ReleaseQA time only; original issuer/verifier/native/quote/authority/fullreview clocks remain separate."
+    },
+    {
+      "id": "RiskSidebar_scoped_patch",
+      "path": "/home/danger/tidresearch/reviews/frxusd-production-refresh-2026-11-27/RiskSidebar.scoped.patch",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scope": {
+        "project": "frax",
+        "component": "frxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+        ]
+      },
+      "version": "frxusd-production-refresh-2026-11-27-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/frxusd/",
+        "https://tidresearch.com/dashboards/?asset=frxusd"
+      ],
+      "observed_at": "2026-11-27T04:59:15.460759+00:00",
+      "retrieved_at": "2026-11-27T04:59:15.460759+00:00",
+      "clock_note": "ReleaseQA time only; original issuer/verifier/native/quote/authority/fullreview clocks remain separate."
+    },
+    {
+      "id": "public_source_links_v1_json",
+      "path": "/home/danger/tidresearch/reviews/frxusd-production-refresh-2026-11-27/public-source-links-v1.json",
+      "sha256": "bfee8093f3160eb28ac68ca7a2dc57a2219a47cb45d4e4b8580ebfcdc11e2a24",
+      "scope": {
+        "project": "frax",
+        "component": "frxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+        ]
+      },
+      "version": "frxusd-production-refresh-2026-11-27-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/frxusd/",
+        "https://tidresearch.com/dashboards/?asset=frxusd"
+      ],
+      "observed_at": "2026-11-27T04:59:15.460759+00:00",
+      "retrieved_at": "2026-11-27T04:59:15.460759+00:00",
+      "clock_note": "ReleaseQA time only; original issuer/verifier/native/quote/authority/fullreview clocks remain separate."
+    },
+    {
+      "id": "public_dashboard_parity_v1_json",
+      "path": "/home/danger/tidresearch/reviews/frxusd-production-refresh-2026-11-27/public-dashboard-parity-v1.json",
+      "sha256": "7a418213db6e5462e8793827428b8c4b896df92d27a541a4309d790bc41254d9",
+      "scope": {
+        "project": "frax",
+        "component": "frxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+        ]
+      },
+      "version": "frxusd-production-refresh-2026-11-27-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/frxusd/",
+        "https://tidresearch.com/dashboards/?asset=frxusd"
+      ],
+      "observed_at": "2026-11-27T04:59:15.460759+00:00",
+      "retrieved_at": "2026-11-27T04:59:15.460759+00:00",
+      "clock_note": "ReleaseQA time only; original issuer/verifier/native/quote/authority/fullreview clocks remain separate."
+    },
+    {
+      "id": "dashboard_served_browser_qa_v1_json",
+      "path": "/home/danger/tidresearch/reviews/frxusd-production-refresh-2026-11-27/dashboard-served-browser-qa-v1.json",
+      "sha256": "d6dde675b5c062f3700e6949bb057ad651ea28be967f8bef3db6dfc7a95a2654",
+      "scope": {
+        "project": "frax",
+        "component": "frxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+        ]
+      },
+      "version": "frxusd-production-refresh-2026-11-27-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/frxusd/",
+        "https://tidresearch.com/dashboards/?asset=frxusd"
+      ],
+      "observed_at": "2026-11-27T04:59:15.460759+00:00",
+      "retrieved_at": "2026-11-27T04:59:15.460759+00:00",
+      "clock_note": "ReleaseQA time only; original issuer/verifier/native/quote/authority/fullreview clocks remain separate."
+    },
+    {
+      "id": "candidates_frxusd_md",
+      "path": "/home/danger/tidresearch/reviews/frxusd-production-refresh-2026-11-27/candidates/frxusd.md",
+      "sha256": "62450daa11a310b5ebc90907a622da8c4a9971501852d2f7678c12243ecab2d7",
+      "scope": {
+        "project": "frax",
+        "component": "frxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+        ]
+      },
+      "version": "frxusd-production-refresh-2026-11-27-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/frxusd/",
+        "https://tidresearch.com/dashboards/?asset=frxusd"
+      ],
+      "observed_at": "2026-11-27T04:59:15.460759+00:00",
+      "retrieved_at": "2026-11-27T04:59:15.460759+00:00",
+      "clock_note": "ReleaseQA time only; original issuer/verifier/native/quote/authority/fullreview clocks remain separate."
+    },
+    {
+      "id": "staging_served_browser_qa_json",
+      "path": "/home/danger/tidresearch/reviews/frxusd-production-refresh-2026-11-27/staging-served-browser-qa.json",
+      "sha256": "ba6653d9098bfee95b439d801096c8a5f31a51839320585b33343dd2d1a822df",
+      "scope": {
+        "project": "frax",
+        "component": "frxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+        ]
+      },
+      "version": "frxusd-production-refresh-2026-11-27-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/frxusd/",
+        "https://tidresearch.com/dashboards/?asset=frxusd"
+      ],
+      "observed_at": "2026-11-27T04:59:15.460759+00:00",
+      "retrieved_at": "2026-11-27T04:59:15.460759+00:00",
+      "clock_note": "ReleaseQA time only; original issuer/verifier/native/quote/authority/fullreview clocks remain separate."
+    },
+    {
+      "id": "staging_served_hashes_v1_json",
+      "path": "/home/danger/tidresearch/reviews/frxusd-production-refresh-2026-11-27/staging-served-hashes-v1.json",
+      "sha256": "d7dd97314169ad386c6d5d878a5500d7009d647aa073b3d3715b29ff6252d8df",
+      "scope": {
+        "project": "frax",
+        "component": "frxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+        ]
+      },
+      "version": "frxusd-production-refresh-2026-11-27-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/frxusd/",
+        "https://tidresearch.com/dashboards/?asset=frxusd"
+      ],
+      "observed_at": "2026-11-27T04:59:15.460759+00:00",
+      "retrieved_at": "2026-11-27T04:59:15.460759+00:00",
+      "clock_note": "ReleaseQA time only; original issuer/verifier/native/quote/authority/fullreview clocks remain separate."
+    },
+    {
+      "id": "staging_completion_receipt_v1_json",
+      "path": "/home/danger/tidresearch/reviews/frxusd-production-refresh-2026-11-27/staging-completion-receipt-v1.json",
+      "sha256": "3bbf240981e232582ba213f986a7743a1a3d6f7c019d6cb9db68e6886d6bf53d",
+      "scope": {
+        "project": "frax",
+        "component": "frxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+        ]
+      },
+      "version": "frxusd-production-refresh-2026-11-27-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/frxusd/",
+        "https://tidresearch.com/dashboards/?asset=frxusd"
+      ],
+      "observed_at": "2026-11-27T04:59:15.460759+00:00",
+      "retrieved_at": "2026-11-27T04:59:15.460759+00:00",
+      "clock_note": "ReleaseQA time only; original issuer/verifier/native/quote/authority/fullreview clocks remain separate."
+    },
+    {
+      "id": "staging_release_file_map_json",
+      "path": "/home/danger/tidresearch/reviews/frxusd-production-refresh-2026-11-27/staging-release-file-map.json",
+      "sha256": "487ee5dc7859c97b4e21ce577b980e703be697fe59eed9fc8bf8a184911c615b",
+      "scope": {
+        "project": "frax",
+        "component": "frxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+        ]
+      },
+      "version": "frxusd-production-refresh-2026-11-27-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/frxusd/",
+        "https://tidresearch.com/dashboards/?asset=frxusd"
+      ],
+      "observed_at": "2026-11-27T04:59:15.460759+00:00",
+      "retrieved_at": "2026-11-27T04:59:15.460759+00:00",
+      "clock_note": "ReleaseQA time only; original issuer/verifier/native/quote/authority/fullreview clocks remain separate."
+    },
+    {
+      "id": "staging_preservation_json",
+      "path": "/home/danger/tidresearch/reviews/frxusd-production-refresh-2026-11-27/staging-preservation.json",
+      "sha256": "bcdaa3a1d6df1d1be9bacaa648213406de0a3dfcaff5e1df411392a73e3aa14c",
+      "scope": {
+        "project": "frax",
+        "component": "frxusd",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0xcacd6fd266af91b8aed52accc382b4e165586e29"
+        ]
+      },
+      "version": "frxusd-production-refresh-2026-11-27-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/frxusd/",
+        "https://tidresearch.com/dashboards/?asset=frxusd"
+      ],
+      "observed_at": "2026-11-27T04:59:15.460759+00:00",
+      "retrieved_at": "2026-11-27T04:59:15.460759+00:00",
+      "clock_note": "ReleaseQA time only; original issuer/verifier/native/quote/authority/fullreview clocks remain separate."
+    }
+  ],
+  "checks": [
+    {
+      "id": "evidence_acceptance",
+      "kind": "review",
+      "required": true,
+      "status": "accepted",
+      "reviewer": "tidresearch",
+      "artifact": "staging_completion_receipt_v1_json",
+      "note": "Exact released hashes/production baseline; grades/date parity; distinct issuer, partial model, quotes, control and legal limits; source/render/index/hash checks reviewed. Dashboard old rationale and source access exceptions explicitly recorded, not falsely accepted."
+    },
+    {
+      "id": "served_pass",
+      "kind": "json_equals",
+      "required": true,
+      "artifact": "staging_completion_receipt_v1_json",
+      "pointer": "/all_passed",
+      "expected": true
+    },
+    {
+      "id": "browser_pass",
+      "kind": "json_equals",
+      "required": true,
+      "artifact": "staging_served_browser_qa_json",
+      "pointer": "/all_passed",
+      "expected": true
+    }
+  ],
+  "gaps": [
+    {
+      "id": "retained_limits",
+      "description": "Issuer103.2130percent and modeled100.9228percent comparison use separate clocks; independent global coverage withheld; Remote token lineage, lockbox offsets, burn/mint and in-flight accounting incomplete; issuerremote rows not inferred missing liabilities; BitGoWTGXX ownership/access and Erebor bank evidence independently unverified; model/par values not recovery; USDCandWTGXXinventory/preview/eligibility distinct from funded settled proceeds; no route aggregation; Quote batch and individual-rung clocks differ; indicative50bp7.711m\u20138.052m/200bpnotreached10m not executable capacity; V3.0.1 new-minterandupgrade delay distinct from immediate4of7ownerbalance powers and existingmint routes; 6tokenfilematch and checkedownerburnbehavior not complete dependency/compiler/fix/module/bridge/test/proof assurance; Published bounty category/deployer scope not exactaddress/unconditionalpayout guarantee; FraxIncterms/license and priorityintent not verified holder-title/recoveryopinion/fundedsettlement; ExactEthereumonly; sfrxUSD/legacyFRAX and remote controls not cleared",
+      "blocking": false,
+      "reopen_when": "Separately released complete liabilities/reserve access/assurance and funded execution evidence"
+    },
+    {
+      "id": "BM_dashboard_rationale_followup",
+      "description": "Historical ContractAdmin rationale still describes undelayed mint admission and no mapped code. Current v3 panel correct; Fraxtal04:08:31 clock not visible although raw payload verified. BM notified for bounded rationale/clock labeling.",
+      "blocking": false,
+      "reopen_when": "BM returns bounded public rationale/label correction; check display without report redeployment"
+    },
+    {
+      "id": "citation_access",
+      "description": "[{\"url\": \"https://reports.zellic.io/publications/frax-usd-stablecoin/\", \"error\": \"HTTP Error 403: Forbidden\"}]",
+      "blocking": false,
+      "reopen_when": "Public host permits normal automated GET; no claim of accessible contents from failed request"
+    }
+  ]
+}

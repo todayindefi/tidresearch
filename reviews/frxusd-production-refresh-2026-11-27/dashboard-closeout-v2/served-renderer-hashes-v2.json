@@ -1,0 +1,25 @@
+{
+  "all_passed": true,
+  "rows": [
+    {
+      "url": "https://tidresearch.com/dashboards/js/renderers/frxusd.js",
+      "sha256": "1d201811b5aca7ae480b53aa95076486080d58cc1e6f5170fd6e3a2f48da899e",
+      "matches_release": true
+    },
+    {
+      "url": "https://todayindefi.github.io/backing-monitor/js/renderers/frxusd.js",
+      "sha256": "1d201811b5aca7ae480b53aa95076486080d58cc1e6f5170fd6e3a2f48da899e",
+      "matches_release": true
+    },
+    {
+      "url": "https://tidresearch.com/dashboards/js/renderers/common.js",
+      "sha256": "86075b13a3f0eaff8363d9cac2700e6fafbc1a99f139823e90239961944006b7",
+      "matches_release": true
+    },
+    {
+      "url": "https://todayindefi.github.io/backing-monitor/js/renderers/common.js",
+      "sha256": "86075b13a3f0eaff8363d9cac2700e6fafbc1a99f139823e90239961944006b7",
+      "matches_release": true
+    }
+  ]
+}

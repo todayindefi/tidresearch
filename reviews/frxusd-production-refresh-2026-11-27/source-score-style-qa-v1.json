@@ -1,0 +1,12 @@
+{
+  "all_passed": true,
+  "all_source_pins_match": true,
+  "frontmatter_only_last_revised_changed": true,
+  "six_grades_and_overall_held": true,
+  "full_clock_held": true,
+  "issuer_independent_crossclock_and_historical_DL_separate": true,
+  "all_public_copy_only": true,
+  "internal_dependency_rationale_and_staging_links_removed": true,
+  "no_new_research_formulas_jobs_transactions": true,
+  "summary_first_six_descriptive_axes_metadata_and_revisions_last": true
+}

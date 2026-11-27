@@ -1,0 +1,182 @@
+{
+  "scope": "Ethereum chain 1 frxUSD 0xcacd6fd266af91b8aed52accc382b4e165586e29",
+  "status": "verified existing Ethereum dashboard production",
+  "commit": "79da69029d0aa9158794602edcad5c174195a6d5",
+  "pages_run": 45939279393,
+  "source_clocks": {
+    "issuer_effective_at": "2026-11-27T03:43:47Z",
+    "issuer_retrieved_at": "2026-11-27T03:53:21Z",
+    "issuer_ethereum_pin": 26503932,
+    "independent_verifier": {
+      "block_number": 26504053,
+      "block_timestamp": "2026-11-27T04:08:23Z"
+    },
+    "independent_generation_marker": "2026-11-27T04:08:02.405248Z",
+    "fraxtal_pin": {
+      "block_number": 44470900,
+      "block_timestamp": "2026-11-27T04:08:31Z"
+    },
+    "dex_custodian_probe": {
+      "as_of": "2026-11-27T01:07:32Z",
+      "block": 26503155
+    },
+    "peg_market_mark_update": "2026-11-26T21:41:35Z",
+    "quote_window_reported": {
+      "first_quote_at": "2026-11-27T03:53:35Z",
+      "last_quote_at": "2026-11-27T03:53:49Z"
+    },
+    "per_rung_quote_timestamp_range": [
+      "2026-11-27T03:54:01Z",
+      "2026-11-27T03:54:21Z"
+    ]
+  },
+  "pre_activation_served_sha256_both_origins": {
+    "frxusd_backing.json": "0f30730385e7cb3b087abd121ac9607b310a1aea6c1f6bc76835f7e43a6aee59",
+    "frxusd_backing_verification.json": "ed91dae28f6137902bcf224f6f49895f8097a2ced9a4e8296eae85352b01c12e",
+    "frxusd_exit_ladder.json": "feb0b2ccc00ee2ab84c34781657d42e0b5e899124f6319b8e56d167053da89df",
+    "frxusd_liquidity.json": "f5bf6435bc9a0859f330130e0138a579bf0e0dc29ca6d07cc9b95fd66a1ef1b1"
+  },
+  "selected_and_served_sha256_both_origins": {
+    "frxusd_backing.json": "d0f84b337e8a08aab1dd0f4ff0e6716efb0e299e73ead086749bea557b08e8d5",
+    "frxusd_backing_verification.json": "a4a55bc1624f1b4c8bb6a0fafa545f68494149f946ade55b236032733825925e",
+    "frxusd_exit_ladder.json": "4a0fdbd56e94460b6cc0e630c6ab5fdf9864e4a31df76452b9c9f926c5b18965",
+    "frxusd_liquidity.json": "ea469361aa981354c89393e6ac13bed951c7d49a96d19ff5a5ff2242297dc216"
+  },
+  "browser_qa": {
+    "local": [
+      {
+        "asset": "frxusd",
+        "width": 390,
+        "theme": "light",
+        "status": "pass",
+        "fixture": false
+      },
+      {
+        "asset": "frxusd",
+        "width": 390,
+        "theme": "dark",
+        "status": "pass",
+        "fixture": false
+      },
+      {
+        "asset": "frxusd",
+        "width": 1440,
+        "theme": "light",
+        "status": "pass",
+        "fixture": false
+      },
+      {
+        "asset": "frxusd",
+        "width": 1440,
+        "theme": "dark",
+        "status": "pass",
+        "fixture": false
+      }
+    ],
+    "direct": [
+      {
+        "asset": "frxusd",
+        "width": 390,
+        "theme": "light",
+        "status": "pass",
+        "fixture": false
+      },
+      {
+        "asset": "frxusd",
+        "width": 390,
+        "theme": "dark",
+        "status": "pass",
+        "fixture": false
+      },
+      {
+        "asset": "frxusd",
+        "width": 1440,
+        "theme": "light",
+        "status": "pass",
+        "fixture": false
+      },
+      {
+        "asset": "frxusd",
+        "width": 1440,
+        "theme": "dark",
+        "status": "pass",
+        "fixture": false
+      }
+    ],
+    "proxy": [
+      {
+        "asset": "frxusd",
+        "width": 390,
+        "theme": "light",
+        "status": "pass",
+        "fixture": false
+      },
+      {
+        "asset": "frxusd",
+        "width": 390,
+        "theme": "dark",
+        "status": "pass",
+        "fixture": false
+      },
+      {
+        "asset": "frxusd",
+        "width": 1440,
+        "theme": "light",
+        "status": "pass",
+        "fixture": false
+      },
+      {
+        "asset": "frxusd",
+        "width": 1440,
+        "theme": "dark",
+        "status": "pass",
+        "fixture": false
+      }
+    ]
+  },
+  "public_excerpt_sha256": "e41c176bf6b3ac09d192caec1e82be6e48cd2693a1178c71fa9152fed47c6d2d",
+  "gaps": [
+    "Independent global liability scope and remote lockbox/burn-mint/in-flight reconciliation",
+    "Beneficial ownership, restrictions and offchain cash assurance",
+    "Custodian completeness and eligible funded settlement",
+    "Secondary route execution and realized cash"
+  ],
+  "served_sha256": {
+    "https://todayindefi.github.io/backing-monitor/data/frxusd_issuer.json": "f6ef4c1f0bc6f39ca34b25268596d9d5cf945e11dbf9ee08f4a47e4de42d208d",
+    "https://todayindefi.github.io/backing-monitor/data/frxusd_contract_overlay.json": "5a91de24e3ec602f615fc0d916d81e0448b50ead1f621872ae533fc0dce830a9",
+    "https://todayindefi.github.io/backing-monitor/data/frxusd_backing.json": "d0f84b337e8a08aab1dd0f4ff0e6716efb0e299e73ead086749bea557b08e8d5",
+    "https://todayindefi.github.io/backing-monitor/data/frxusd_backing_verification.json": "a4a55bc1624f1b4c8bb6a0fafa545f68494149f946ade55b236032733825925e",
+    "https://todayindefi.github.io/backing-monitor/data/frxusd_exit_ladder.json": "4a0fdbd56e94460b6cc0e630c6ab5fdf9864e4a31df76452b9c9f926c5b18965",
+    "https://todayindefi.github.io/backing-monitor/data/frxusd_liquidity.json": "ea469361aa981354c89393e6ac13bed951c7d49a96d19ff5a5ff2242297dc216",
+    "https://todayindefi.github.io/backing-monitor/js/renderers/frxusd.js?v=20261127-cross-clock": "deb2dceaa5d21a79c7d067a88b362db8b73f5efb9dabfd50da3205a1707d8842",
+    "https://todayindefi.github.io/backing-monitor/js/app.js?v=20261127-frxusd-release": "cbc69c9cd841c95c47ed4ed45baa7e5ebba35dce7bf983798befe6c6108b0344",
+    "https://tidresearch.com/dashboards/data/frxusd_issuer.json": "f6ef4c1f0bc6f39ca34b25268596d9d5cf945e11dbf9ee08f4a47e4de42d208d",
+    "https://tidresearch.com/dashboards/data/frxusd_contract_overlay.json": "5a91de24e3ec602f615fc0d916d81e0448b50ead1f621872ae533fc0dce830a9",
+    "https://tidresearch.com/dashboards/data/frxusd_backing.json": "d0f84b337e8a08aab1dd0f4ff0e6716efb0e299e73ead086749bea557b08e8d5",
+    "https://tidresearch.com/dashboards/data/frxusd_backing_verification.json": "a4a55bc1624f1b4c8bb6a0fafa545f68494149f946ade55b236032733825925e",
+    "https://tidresearch.com/dashboards/data/frxusd_exit_ladder.json": "4a0fdbd56e94460b6cc0e630c6ab5fdf9864e4a31df76452b9c9f926c5b18965",
+    "https://tidresearch.com/dashboards/data/frxusd_liquidity.json": "ea469361aa981354c89393e6ac13bed951c7d49a96d19ff5a5ff2242297dc216",
+    "https://tidresearch.com/dashboards/js/renderers/frxusd.js?v=20261127-cross-clock": "deb2dceaa5d21a79c7d067a88b362db8b73f5efb9dabfd50da3205a1707d8842",
+    "https://tidresearch.com/dashboards/js/app.js?v=20261127-frxusd-release": "cbc69c9cd841c95c47ed4ed45baa7e5ebba35dce7bf983798befe6c6108b0344"
+  },
+  "grades": {
+    "overall": 5.5,
+    "issuer": 5.0,
+    "contract_admin": 3.5
+  },
+  "clocks": {
+    "whole_review": "2026-10-12",
+    "issuer_score": "2026-10-11T16:00:00Z",
+    "contract_score": "2026-10-12T00:00:00Z",
+    "issuer_documentary_review": "2026-11-27",
+    "targeted_contract_block": 26504027,
+    "targeted_contract_time": "2026-11-27T04:02:59Z"
+  },
+  "cleared_release_sha256": {
+    "ISSUER-RELEASE.md": "48e26a11574f80f4a38095d9a85a2a849baa2cccf9b119f2a6e04cbfc2c90ddc",
+    "CONTRACT-ADMIN-RELEASE.md": "b019bbb5a1ed61c10c46072d6e056b11054c22ad9bd96d16cd4636e5002460be",
+    "public-financial-excerpt-v1.md": "e41c176bf6b3ac09d192caec1e82be6e48cd2693a1178c71fa9152fed47c6d2d"
+  },
+  "coverage_display": "100.9228% cross-clock comparison; independent global coverage withheld",
+  "proxy_note": "Initial browser checks loaded cached prior wording. Normal URL recheck passed all four cases after edge revalidation."
+}

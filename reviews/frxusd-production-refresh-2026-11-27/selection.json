@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "frxusd",
+    "candidate": "/home/danger/tidresearch/reviews/frxusd-production-refresh-2026-11-27/candidates/frxusd.md",
+    "candidate_sha256": "62450daa11a310b5ebc90907a622da8c4a9971501852d2f7678c12243ecab2d7",
+    "wrapper": "[data-frxusd-nov27-refresh]",
+    "full_date": "2026-10-12",
+    "assessment_version": "frxusd-targeted-2026-11-24-v1",
+    "evidence_version": "frxusd-targeted-2026-11-24-v1",
+    "targeted_release_version": "frxusd-production-refresh-2026-11-27-v1",
+    "scores": {
+      "peg_mechanism_score": 6.5,
+      "backing_score": 6.5,
+      "liquidity_score": 5.5,
+      "underlying_score": 4.5,
+      "structural_score": 3.5,
+      "issuer_score": 5.0,
+      "overall_score": 5.5
+    },
+    "overall": 5.5,
+    "production": true
+  }
+]

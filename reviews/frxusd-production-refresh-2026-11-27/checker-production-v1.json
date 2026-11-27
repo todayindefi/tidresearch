@@ -1,0 +1,141 @@
+{
+  "manifest": "reviews/frxusd-production-refresh-2026-11-27/handoff-production-v1.json",
+  "exit_code": 0,
+  "checks": [
+    {
+      "status": "PASS",
+      "check": "contract",
+      "detail": "Shared handoff v1 structure"
+    },
+    {
+      "status": "PASS",
+      "check": "authority",
+      "detail": "Scope consistent; authorization reference is not independently verified"
+    },
+    {
+      "status": "PASS",
+      "check": "request_original_v1_json",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "TIDR_PRODUCTION_md",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "public_financial_excerpt_v1_md",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "ISSUER_RELEASE_md",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "CONTRACT_ADMIN_RELEASE_md",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "production_dashboard_receipt_v1_json",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "selection_json",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "historical_source_match_v1_json",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "source_score_style_qa_v1_json",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "RiskSidebar_scoped_patch",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "public_source_links_v1_json",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "public_dashboard_parity_v1_json",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "dashboard_served_browser_qa_v1_json",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "candidates_frxusd_md",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "production_served_browser_qa_json",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "production_served_hashes_v1_json",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "production_completion_receipt_v1_json",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "production_release_file_map_json",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "PASS",
+      "check": "production_preservation_json",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "ATTESTED",
+      "check": "evidence_acceptance",
+      "detail": "Recorded review by tidresearch; judgment not machine-verified"
+    },
+    {
+      "status": "PASS",
+      "check": "served_pass",
+      "detail": "JSON values match"
+    },
+    {
+      "status": "PASS",
+      "check": "browser_pass",
+      "detail": "JSON values match"
+    },
+    {
+      "status": "GAP",
+      "check": "retained_limits",
+      "detail": "Issuer103.2130percent and modeled100.9228percent comparison use separate clocks; independent global coverage withheld; Remote token lineage, lockbox offsets, burn/mint and in-flight accounting incomplete; issuerremote rows not inferred missing liabilities; BitGoWTGXX ownership/access and Erebor bank evidence independently unverified; model/par values not recovery; USDCandWTGXXinventory/preview/eligibility distinct from funded settled proceeds; no route aggregation; Quote batch and individual-rung clocks differ; indicative50bp7.711m\u20138.052m/200bpnotreached10m not executable capacity; V3.0.1 new-minterandupgrade delay distinct from immediate4of7ownerbalance powers and existingmint routes; 6tokenfilematch and checkedownerburnbehavior not complete dependency/compiler/fix/module/bridge/test/proof assurance; Published bounty category/deployer scope not exactaddress/unconditionalpayout guarantee; FraxIncterms/license and priorityintent not verified holder-title/recoveryopinion/fundedsettlement; ExactEthereumonly; sfrxUSD/legacyFRAX and remote controls not cleared; reopen: Separately released complete liabilities/reserve access/assurance and funded execution evidence"
+    },
+    {
+      "status": "GAP",
+      "check": "BM_dashboard_rationale_followup",
+      "detail": "Historical ContractAdmin rationale still describes undelayed mint admission and no mapped code. Current v3 panel correct; Fraxtal04:08:31 clock not visible although raw payload verified. BM notified for bounded rationale/clock labeling.; reopen: BM returns bounded public rationale/label correction; check display without report redeployment"
+    },
+    {
+      "status": "GAP",
+      "check": "citation_access",
+      "detail": "[{\"url\": \"https://reports.zellic.io/publications/frax-usd-stablecoin/\", \"error\": \"HTTP Error 403: Forbidden\"}]; reopen: Public host permits normal automated GET; no claim of accessible contents from failed request"
+    }
+  ]
+}

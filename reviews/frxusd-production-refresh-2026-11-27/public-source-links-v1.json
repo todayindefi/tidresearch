@@ -1,0 +1,136 @@
+{
+  "checked_at": "2026-11-27T04:57:14.013157+00:00",
+  "all_http200": false,
+  "access_limited": [
+    {
+      "url": "https://reports.zellic.io/publications/frax-usd-stablecoin/",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "rows": [
+    {
+      "url": "https://api.frax.finance/v2/frxusd/balance-sheet/latest",
+      "status": 200,
+      "resolved_url": "https://api.frax.finance/v2/frxusd/balance-sheet/latest",
+      "check": "Citation accessibility only, not new source research/native proof"
+    },
+    {
+      "url": "https://defillama.com/verified/frxusd",
+      "status": 200,
+      "resolved_url": "https://defillama.com/verified/frxusd",
+      "check": "Citation accessibility only, not new source research/native proof"
+    },
+    {
+      "url": "https://docs.frax.com/protocol/assets/frxusd/addresses",
+      "status": 200,
+      "resolved_url": "https://docs.frax.com/protocol/assets/frxusd/addresses",
+      "check": "Citation accessibility only, not new source research/native proof"
+    },
+    {
+      "url": "https://docs.frax.com/protocol/assets/frxusd/frxusd",
+      "status": 200,
+      "resolved_url": "https://docs.frax.com/protocol/assets/frxusd/frxusd",
+      "check": "Citation accessibility only, not new source research/native proof"
+    },
+    {
+      "url": "https://docs.frax.finance/smart-contracts/bug-bounty",
+      "status": 200,
+      "resolved_url": "https://docs.frax.finance/smart-contracts/bug-bounty",
+      "check": "Citation accessibility only, not new source research/native proof"
+    },
+    {
+      "url": "https://docs.kyberswap.com/kyberswap-solutions/kyberswap-aggregator/developer-guides/execute-a-swap-with-the-aggregator-api",
+      "status": 200,
+      "resolved_url": "https://docs.kyberswap.com/developer-guide/aggregator-api/how-to-guides/execute-a-swap-with-the-aggregator-api",
+      "check": "Citation accessibility only, not new source research/native proof"
+    },
+    {
+      "url": "https://etherscan.io/block/26497776",
+      "status": 200,
+      "resolved_url": "https://etherscan.io/block/26497776",
+      "check": "Citation accessibility only, not new source research/native proof"
+    },
+    {
+      "url": "https://etherscan.io/block/26503155",
+      "status": 200,
+      "resolved_url": "https://etherscan.io/block/26503155",
+      "check": "Citation accessibility only, not new source research/native proof"
+    },
+    {
+      "url": "https://etherscan.io/block/26503932",
+      "status": 200,
+      "resolved_url": "https://etherscan.io/block/26503932",
+      "check": "Citation accessibility only, not new source research/native proof"
+    },
+    {
+      "url": "https://etherscan.io/block/26504053",
+      "status": 200,
+      "resolved_url": "https://etherscan.io/block/26504053",
+      "check": "Citation accessibility only, not new source research/native proof"
+    },
+    {
+      "url": "https://frax.com/frxusd-terms",
+      "status": 200,
+      "resolved_url": "https://frax.com/frxusd-terms",
+      "check": "Citation accessibility only, not new source research/native proof"
+    },
+    {
+      "url": "https://fraxscan.com/block/44470900",
+      "status": 200,
+      "resolved_url": "https://fraxscan.com/block/44470900",
+      "check": "Citation accessibility only, not new source research/native proof"
+    },
+    {
+      "url": "https://github.com/FraxFinance/docs/blob/master/pages/fraxnet/addresses/fraxnet-custodians.mdx",
+      "status": 200,
+      "resolved_url": "https://github.com/FraxFinance/docs/blob/master/pages/fraxnet/addresses/fraxnet-custodians.mdx",
+      "check": "Citation accessibility only, not new source research/native proof"
+    },
+    {
+      "url": "https://github.com/FraxFinance/frax-solidity/blob/master/src/audits/Frax%20-%20Zellic%20Audit%20Report.pdf",
+      "status": 200,
+      "resolved_url": "https://github.com/FraxFinance/frax-solidity/blob/master/src/audits/Frax%20-%20Zellic%20Audit%20Report.pdf",
+      "check": "Citation accessibility only, not new source research/native proof"
+    },
+    {
+      "url": "https://github.com/FraxFinance/frax-solidity/blob/master/src/audits/frxUSD%20Ecosystem%20-%20Zellic%20Audit%20Report.pdf",
+      "status": 200,
+      "resolved_url": "https://github.com/FraxFinance/frax-solidity/blob/master/src/audits/frxUSD%20Ecosystem%20-%20Zellic%20Audit%20Report.pdf",
+      "check": "Citation accessibility only, not new source research/native proof"
+    },
+    {
+      "url": "https://github.com/FraxFinance/frax-tokens/tree/f0f24fb59fb2ea234afc38e5bb45aeee54c76768",
+      "status": 200,
+      "resolved_url": "https://github.com/FraxFinance/frax-tokens/tree/f0f24fb59fb2ea234afc38e5bb45aeee54c76768",
+      "check": "Citation accessibility only, not new source research/native proof"
+    },
+    {
+      "url": "https://gov.frax.finance/",
+      "status": 200,
+      "resolved_url": "https://gov.frax.finance/",
+      "check": "Citation accessibility only, not new source research/native proof"
+    },
+    {
+      "url": "https://reports.zellic.io/publications/frax-usd-stablecoin/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://sourcify.dev/server/v2/contract/1/0x5c19d7c2838769ed3c5a1e506600940e62ff901f?fields=all",
+      "status": 200,
+      "resolved_url": "https://sourcify.dev/server/v2/contract/1/0x5c19d7c2838769ed3c5a1e506600940e62ff901f?fields=all",
+      "check": "Citation accessibility only, not new source research/native proof"
+    },
+    {
+      "url": "https://tidresearch.com/dashboards/?asset=frxusd",
+      "status": 200,
+      "resolved_url": "https://tidresearch.com/dashboards/?asset=frxusd",
+      "check": "Citation accessibility only, not new source research/native proof"
+    },
+    {
+      "url": "https://todayindefi.github.io/backing-monitor/data/frxusd_evidence_snapshots/0f4730bbd9f0fd98eee873eb88741f5b98a35193a687a3b41f7a34b3171757cd.json",
+      "status": 200,
+      "resolved_url": "https://todayindefi.github.io/backing-monitor/data/frxusd_evidence_snapshots/0f4730bbd9f0fd98eee873eb88741f5b98a35193a687a3b41f7a34b3171757cd.json",
+      "check": "Citation accessibility only, not new source research/native proof"
+    }
+  ]
+}

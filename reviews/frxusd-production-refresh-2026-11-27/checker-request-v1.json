@@ -1,0 +1,111 @@
+{
+  "manifest": "/home/danger/riskAnalyst/data/reviews/frxusd-production-refresh-2026-11-27/tidr-production-request-v1.json",
+  "exit_code": 0,
+  "checks": [
+    {
+      "status": "PASS",
+      "check": "contract",
+      "detail": "Shared handoff v1 structure"
+    },
+    {
+      "status": "PASS",
+      "check": "authority",
+      "detail": "Scope consistent; authorization reference is not independently verified"
+    },
+    {
+      "status": "GAP",
+      "check": "request",
+      "detail": "Observation time unknown: Field-level observation dates are kept in the release excerpts and dashboard receipt."
+    },
+    {
+      "status": "GAP",
+      "check": "request",
+      "detail": "Retrieval time unknown: Field-level observation dates are kept in the release excerpts and dashboard receipt."
+    },
+    {
+      "status": "PASS",
+      "check": "request",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "GAP",
+      "check": "financial",
+      "detail": "Observation time unknown: Field-level observation dates are kept in the release excerpts and dashboard receipt."
+    },
+    {
+      "status": "GAP",
+      "check": "financial",
+      "detail": "Retrieval time unknown: Field-level observation dates are kept in the release excerpts and dashboard receipt."
+    },
+    {
+      "status": "PASS",
+      "check": "financial",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "GAP",
+      "check": "issuer",
+      "detail": "Observation time unknown: Field-level observation dates are kept in the release excerpts and dashboard receipt."
+    },
+    {
+      "status": "GAP",
+      "check": "issuer",
+      "detail": "Retrieval time unknown: Field-level observation dates are kept in the release excerpts and dashboard receipt."
+    },
+    {
+      "status": "PASS",
+      "check": "issuer",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "GAP",
+      "check": "contract_admin",
+      "detail": "Observation time unknown: Field-level observation dates are kept in the release excerpts and dashboard receipt."
+    },
+    {
+      "status": "GAP",
+      "check": "contract_admin",
+      "detail": "Retrieval time unknown: Field-level observation dates are kept in the release excerpts and dashboard receipt."
+    },
+    {
+      "status": "PASS",
+      "check": "contract_admin",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "GAP",
+      "check": "dashboard",
+      "detail": "Observation time unknown: Field-level observation dates are kept in the release excerpts and dashboard receipt."
+    },
+    {
+      "status": "GAP",
+      "check": "dashboard",
+      "detail": "Retrieval time unknown: Field-level observation dates are kept in the release excerpts and dashboard receipt."
+    },
+    {
+      "status": "PASS",
+      "check": "dashboard",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "ATTESTED",
+      "check": "evidence_acceptance",
+      "detail": "Recorded review by riskAnalyst; judgment not machine-verified"
+    },
+    {
+      "status": "ATTESTED",
+      "check": "assessment_acceptance",
+      "detail": "Recorded review by riskAnalyst; judgment not machine-verified"
+    },
+    {
+      "status": "GAP",
+      "check": "execution",
+      "detail": "Executable secondary depth and primary redemption proceeds remain unverified.; reopen: Validated executable routes or settled fills with realized proceeds."
+    },
+    {
+      "status": "GAP",
+      "check": "remote_liabilities",
+      "detail": "Independent global liability reconstruction remains incomplete.; reopen: Verified remote supply and lockbox lineage."
+    }
+  ]
+}

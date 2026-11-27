@@ -1,0 +1,40 @@
+{
+  "checked_at": "2026-11-27T04:43:17.666119+00:00",
+  "rows": [
+    {
+      "kind": "proxy",
+      "url": "https://tidresearch.com/dashboards/data/assets.json?v=498820&r=20261018a",
+      "sha256": "4c242e3858669a177ea414146277f7da639e85d113cbdc9b70c63a6fa09292b6",
+      "fxsp": null
+    },
+    {
+      "kind": "direct",
+      "url": "https://todayindefi.github.io/backing-monitor/data/assets.json?v=498820&r=20261018a",
+      "sha256": "2375bfff0829c65ff2e4066dba9c044f178e5aebfe16fd2d280f3a98f2ec1772",
+      "fxsp": {
+        "slug": "fxsp",
+        "published": true,
+        "name": "fxSP (f(x) Stability Pool)",
+        "chain": "Ethereum",
+        "contract_address": "0x65c9a641afceb9c0e6034e558a319488fa0fa3be",
+        "description": "Variable fxUSD/USDC basket with a configured Aave lending strategy. Native NAV and cash-access monitor; no inherited vault grade.",
+        "dashboard_kind": "vault",
+        "dashboard_path": "vaults/fxsp/",
+        "refresh_interval_seconds": 28800,
+        "source_status_ref": "fxsp_source_status.json",
+        "report_url": "https://staging.tidresearch.com/reports/fxsp/",
+        "report_status": "staged"
+      }
+    }
+  ],
+  "static_file": {
+    "id": "/dashboards/data/assets.json",
+    "path": "/dashboards/data/assets.json",
+    "sha": "202623fd4596ffbd2337cc543ba5712b38ae0e4f",
+    "mime_type": "application/json",
+    "size": 19214,
+    "site_id": "2cfd0e72-35ca-4208-94cf-7e2942f251cb",
+    "deploy_id": "6b090997cd27d3b3110943dd"
+  },
+  "confirmed": true
+}
