@@ -1,0 +1,46 @@
+{
+  "manifest": "reviews/oeth-refresh-2026-11-29/tidr-request-v1.json",
+  "exit_code": 0,
+  "checks": [
+    {
+      "status": "PASS",
+      "check": "contract",
+      "detail": "Shared handoff v1 structure"
+    },
+    {
+      "status": "PASS",
+      "check": "authority",
+      "detail": "Scope consistent; authorization reference is not independently verified"
+    },
+    {
+      "status": "GAP",
+      "check": "copy",
+      "detail": "Observation time unknown: Nov29 financial/control observations and Nov30 assessment retained."
+    },
+    {
+      "status": "GAP",
+      "check": "copy",
+      "detail": "Retrieval time unknown: Nov29 financial/control observations and Nov30 assessment retained."
+    },
+    {
+      "status": "PASS",
+      "check": "copy",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "ATTESTED",
+      "check": "evidence_acceptance",
+      "detail": "Recorded review by riskAnalyst; judgment not machine-verified"
+    },
+    {
+      "status": "ATTESTED",
+      "check": "assessment_acceptance",
+      "detail": "Recorded review by riskAnalyst; judgment not machine-verified"
+    },
+    {
+      "status": "GAP",
+      "check": "settlement",
+      "detail": "Independent AMO-net backing, complete module authority, deployed assurance and full-size executed exits remain unverified.; reopen: Qualified settled execution and eligibility evidence."
+    }
+  ]
+}

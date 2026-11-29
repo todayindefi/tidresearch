@@ -1,0 +1,74 @@
+{
+  "contract_version": 1,
+  "task_id": "oeth-six-axis-2026-11-30-v1",
+  "summary": "Create Ethereum OETH six-axis report on staging only.",
+  "owner": "riskAnalyst",
+  "recipient": "tidresearch",
+  "scope": [
+    {
+      "project": "origin-defi",
+      "component": "oeth",
+      "chain_id": "eip155:1",
+      "identifiers": [
+        "0x856c4efb76c1d1ae02e20ceb03a2a6a08b0b8dc3"
+      ]
+    }
+  ],
+  "authority": {
+    "max_stage": "staging",
+    "reference": "User explicitly requested OETH commit and TIDR staging report."
+  },
+  "state": "assessed",
+  "evidence_version": "oeth-six-axis-2026-11-30-v1",
+  "assessment_version": "oeth-six-axis-2026-11-30-v1",
+  "artifacts": [
+    {
+      "id": "copy",
+      "path": "PUBLIC.md",
+      "sha256": "0030ec6bf2bec7633c81c827adda05360a5aee26022cabc17dfe0bfd3da49fb1",
+      "scope": {
+        "project": "origin-defi",
+        "component": "oeth",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0x856c4efb76c1d1ae02e20ceb03a2a6a08b0b8dc3"
+        ]
+      },
+      "version": "oeth-six-axis-2026-11-30-v1",
+      "source_refs": [
+        "https://docs.originprotocol.com/registry/contracts/oeth-registry"
+      ],
+      "observed_at": null,
+      "retrieved_at": null,
+      "clock_note": "Nov29 financial/control observations and Nov30 assessment retained."
+    }
+  ],
+  "checks": [
+    {
+      "id": "evidence_acceptance",
+      "kind": "review",
+      "required": true,
+      "status": "accepted",
+      "reviewer": "riskAnalyst",
+      "note": "Checked six-axis assessment against canonical DA, BM and Security handbacks. Exact Ethereum scope and limits preserved.",
+      "artifact": "copy"
+    },
+    {
+      "id": "assessment_acceptance",
+      "kind": "review",
+      "required": true,
+      "status": "accepted",
+      "reviewer": "riskAnalyst",
+      "note": "Checked six-axis assessment against canonical DA, BM and Security handbacks. Exact Ethereum scope and limits preserved.",
+      "artifact": "copy"
+    }
+  ],
+  "gaps": [
+    {
+      "id": "settlement",
+      "description": "Independent AMO-net backing, complete module authority, deployed assurance and full-size executed exits remain unverified.",
+      "blocking": false,
+      "reopen_when": "Qualified settled execution and eligibility evidence."
+    }
+  ]
+}

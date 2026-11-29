@@ -1,0 +1,24 @@
+{
+  "policy_version": "public-report-policy-v1",
+  "all_passed": true,
+  "target": "staging",
+  "checked_artifacts": [
+    {
+      "path": "/reports/index.html",
+      "sha1": "652f648e3852c1ac1fc7d17e17cec9688540fa4c",
+      "sha256": "873f6c0158b0f72187657db58f2a50ba396b0ec6cdce86bcdfe5e507a0b14790",
+      "strict_report_policy": false
+    },
+    {
+      "path": "/reports/oeth/index.html",
+      "sha1": "fbf33041583713e5987ddc2b77d32cb9c947964c",
+      "sha256": "86412bbc7d02cf22617b9944366b5441e81d7e475d58447d7b285950e79365a7",
+      "strict_report_policy": true
+    }
+  ],
+  "editorial_reviewer": "tidresearch",
+  "editorial_receipt_sha256": "a0678899f3ec36fe7510efb57391efeb0f541499025e627bd33a9e0b4d652797",
+  "failures": [],
+  "migration_exemptions": false,
+  "no_deployment_performed": true
+}

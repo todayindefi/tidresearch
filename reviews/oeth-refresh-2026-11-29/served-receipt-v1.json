@@ -1,0 +1,45 @@
+{
+  "all_passed": true,
+  "deploy_id": "6b0c557d829fabc4c552b310",
+  "url": "https://staging.tidresearch.com/reports/oeth/",
+  "pinned_url": "https://6b0c557d829fabc4c552b310--tidresearch-staging.netlify.app/reports/oeth/",
+  "served_sha256": "86412bbc7d02cf22617b9944366b5441e81d7e475d58447d7b285950e79365a7",
+  "pinned_sha256": "86412bbc7d02cf22617b9944366b5441e81d7e475d58447d7b285950e79365a7",
+  "cases": [
+    {
+      "width": 390,
+      "system_preference": "light",
+      "report_theme": "fixed dark",
+      "report_and_index_passed": true
+    },
+    {
+      "width": 390,
+      "system_preference": "dark",
+      "report_theme": "fixed dark",
+      "report_and_index_passed": true
+    },
+    {
+      "width": 1440,
+      "system_preference": "light",
+      "report_theme": "fixed dark",
+      "report_and_index_passed": true
+    },
+    {
+      "width": 1440,
+      "system_preference": "dark",
+      "report_theme": "fixed dark",
+      "report_and_index_passed": true
+    }
+  ],
+  "scope": {
+    "project": "origin-defi",
+    "component": "oeth",
+    "chain_id": "eip155:1",
+    "identifiers": [
+      "0x856c4efb76c1d1ae02e20ceb03a2a6a08b0b8dc3"
+    ]
+  },
+  "production_deploy_unchanged": "6b09b9f4ac71e6adc2bf0dff",
+  "production_oeth_listed": false,
+  "source_sha256": "0030ec6bf2bec7633c81c827adda05360a5aee26022cabc17dfe0bfd3da49fb1"
+}
