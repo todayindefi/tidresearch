@@ -1,0 +1,34 @@
+{
+  "all_passed": true,
+  "deploy_id": "6b0c557d829fabc4c552b310",
+  "url": "https://staging.tidresearch.com/reports/oeth/",
+  "pinned_url": "https://6b0c557d829fabc4c552b310--tidresearch-staging.netlify.app/reports/oeth/",
+  "served_sha256": "86412bbc7d02cf22617b9944366b5441e81d7e475d58447d7b285950e79365a7",
+  "pinned_sha256": "86412bbc7d02cf22617b9944366b5441e81d7e475d58447d7b285950e79365a7",
+  "cases": [
+    {
+      "width": 390,
+      "system_preference": "light",
+      "report_theme": "fixed dark",
+      "report_and_index_passed": true
+    },
+    {
+      "width": 390,
+      "system_preference": "dark",
+      "report_theme": "fixed dark",
+      "report_and_index_passed": true
+    },
+    {
+      "width": 1440,
+      "system_preference": "light",
+      "report_theme": "fixed dark",
+      "report_and_index_passed": true
+    },
+    {
+      "width": 1440,
+      "system_preference": "dark",
+      "report_theme": "fixed dark",
+      "report_and_index_passed": true
+    }
+  ]
+}

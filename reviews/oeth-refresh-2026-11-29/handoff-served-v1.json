@@ -1,0 +1,129 @@
+{
+  "contract_version": 1,
+  "task_id": "oeth-ethereum-2026-11-29-served-v1",
+  "summary": "Create Ethereum OETH six-axis report on staging only.",
+  "owner": "tidresearch",
+  "recipient": "riskAnalyst",
+  "scope": [
+    {
+      "project": "origin-defi",
+      "component": "oeth",
+      "chain_id": "eip155:1",
+      "identifiers": [
+        "0x856c4efb76c1d1ae02e20ceb03a2a6a08b0b8dc3"
+      ]
+    }
+  ],
+  "authority": {
+    "max_stage": "staging",
+    "reference": "User explicitly requested OETH commit and TIDR staging report."
+  },
+  "state": "evidence_ready",
+  "evidence_version": "oeth-six-axis-2026-11-30-v1",
+  "assessment_version": "oeth-six-axis-2026-11-30-v1",
+  "artifacts": [
+    {
+      "id": "served_receipt_v1",
+      "path": "/home/danger/tidresearch/reviews/oeth-refresh-2026-11-29/served-receipt-v1.json",
+      "sha256": "cad6f46c71b198a98dc3363904fab8a9eb4552ea9fc19c194b8107e363c02fcd",
+      "scope": {
+        "project": "origin-defi",
+        "component": "oeth",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0x856c4efb76c1d1ae02e20ceb03a2a6a08b0b8dc3"
+        ]
+      },
+      "version": "oeth-six-axis-2026-11-30-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/oeth/"
+      ],
+      "observed_at": null,
+      "retrieved_at": null,
+      "clock_note": "Nov29 financial/control observations and Nov30 assessment retained."
+    },
+    {
+      "id": "staging_artifact_policy_v1",
+      "path": "/home/danger/tidresearch/reviews/oeth-refresh-2026-11-29/staging-artifact-policy-v1.json",
+      "sha256": "46d22f67a4d3ec431b35923a5a79ec497f34857bbe5a92e8c710ba1b15d3131b",
+      "scope": {
+        "project": "origin-defi",
+        "component": "oeth",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0x856c4efb76c1d1ae02e20ceb03a2a6a08b0b8dc3"
+        ]
+      },
+      "version": "oeth-six-axis-2026-11-30-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/oeth/"
+      ],
+      "observed_at": null,
+      "retrieved_at": null,
+      "clock_note": "Nov29 financial/control observations and Nov30 assessment retained."
+    },
+    {
+      "id": "source_links_v1",
+      "path": "/home/danger/tidresearch/reviews/oeth-refresh-2026-11-29/source-links-v1.json",
+      "sha256": "f97b38abc95c217486b41400a63a74421d0aef51708ea1ed13e75fc0e15220f6",
+      "scope": {
+        "project": "origin-defi",
+        "component": "oeth",
+        "chain_id": "eip155:1",
+        "identifiers": [
+          "0x856c4efb76c1d1ae02e20ceb03a2a6a08b0b8dc3"
+        ]
+      },
+      "version": "oeth-six-axis-2026-11-30-v1",
+      "source_refs": [
+        "https://staging.tidresearch.com/reports/oeth/"
+      ],
+      "observed_at": null,
+      "retrieved_at": null,
+      "clock_note": "Nov29 financial/control observations and Nov30 assessment retained."
+    }
+  ],
+  "checks": [
+    {
+      "id": "evidence_acceptance",
+      "kind": "review",
+      "required": true,
+      "status": "accepted",
+      "reviewer": "tidresearch",
+      "artifact": "served_receipt_v1",
+      "note": "Active staging deployment, pinned and canonical hashes, browser QA, scope, score and full review date verified."
+    },
+    {
+      "id": "served",
+      "kind": "json_equals",
+      "required": true,
+      "artifact": "served_receipt_v1",
+      "pointer": "/all_passed",
+      "expected": true
+    },
+    {
+      "id": "policy",
+      "kind": "json_equals",
+      "required": true,
+      "artifact": "staging_artifact_policy_v1",
+      "pointer": "/all_passed",
+      "expected": true
+    },
+    {
+      "id": "public_links",
+      "kind": "json_equals",
+      "required": true,
+      "artifact": "source_links_v1",
+      "pointer": "/all_passed",
+      "expected": true
+    }
+  ],
+  "gaps": [
+    {
+      "id": "settlement",
+      "description": "Independent AMO-net backing, complete module authority, deployed assurance and full-size executed exits remain unverified.",
+      "blocking": false,
+      "reopen_when": "Qualified settled execution and eligibility evidence."
+    }
+  ]
+}

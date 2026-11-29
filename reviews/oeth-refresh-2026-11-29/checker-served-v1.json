@@ -1,0 +1,86 @@
+{
+  "manifest": "reviews/oeth-refresh-2026-11-29/handoff-served-v1.json",
+  "exit_code": 0,
+  "checks": [
+    {
+      "status": "PASS",
+      "check": "contract",
+      "detail": "Shared handoff v1 structure"
+    },
+    {
+      "status": "PASS",
+      "check": "authority",
+      "detail": "Scope consistent; authorization reference is not independently verified"
+    },
+    {
+      "status": "GAP",
+      "check": "served_receipt_v1",
+      "detail": "Observation time unknown: Nov29 financial/control observations and Nov30 assessment retained."
+    },
+    {
+      "status": "GAP",
+      "check": "served_receipt_v1",
+      "detail": "Retrieval time unknown: Nov29 financial/control observations and Nov30 assessment retained."
+    },
+    {
+      "status": "PASS",
+      "check": "served_receipt_v1",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "GAP",
+      "check": "staging_artifact_policy_v1",
+      "detail": "Observation time unknown: Nov29 financial/control observations and Nov30 assessment retained."
+    },
+    {
+      "status": "GAP",
+      "check": "staging_artifact_policy_v1",
+      "detail": "Retrieval time unknown: Nov29 financial/control observations and Nov30 assessment retained."
+    },
+    {
+      "status": "PASS",
+      "check": "staging_artifact_policy_v1",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "GAP",
+      "check": "source_links_v1",
+      "detail": "Observation time unknown: Nov29 financial/control observations and Nov30 assessment retained."
+    },
+    {
+      "status": "GAP",
+      "check": "source_links_v1",
+      "detail": "Retrieval time unknown: Nov29 financial/control observations and Nov30 assessment retained."
+    },
+    {
+      "status": "PASS",
+      "check": "source_links_v1",
+      "detail": "Artifact hash and declared scope match (contents not identity-certified)"
+    },
+    {
+      "status": "ATTESTED",
+      "check": "evidence_acceptance",
+      "detail": "Recorded review by tidresearch; judgment not machine-verified"
+    },
+    {
+      "status": "PASS",
+      "check": "served",
+      "detail": "JSON values match"
+    },
+    {
+      "status": "PASS",
+      "check": "policy",
+      "detail": "JSON values match"
+    },
+    {
+      "status": "PASS",
+      "check": "public_links",
+      "detail": "JSON values match"
+    },
+    {
+      "status": "GAP",
+      "check": "settlement",
+      "detail": "Independent AMO-net backing, complete module authority, deployed assurance and full-size executed exits remain unverified.; reopen: Qualified settled execution and eligibility evidence."
+    }
+  ]
+}
