@@ -41,6 +41,19 @@
   [redirects.query]
     asset = ":asset"
 
+# Always serve these live Syrup redemption feeds from Backing Monitor.
+[[redirects]]
+  from = "/dashboards/data/syrupusdc_redemptions.json"
+  to = "https://todayindefi.github.io/backing-monitor/data/syrupusdc_redemptions.json"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/dashboards/data/syrupusdt_redemptions.json"
+  to = "https://todayindefi.github.io/backing-monitor/data/syrupusdt_redemptions.json"
+  status = 200
+  force = true
+
 # backing-monitor sub-resources. No force, so Astro's static dashboards/index.html
 # wins for the bare path; sub-paths under /dashboards/ that aren't static files
 # (js/, css/, data/) fall through to here.
