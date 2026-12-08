@@ -48,6 +48,35 @@ The vault grew materially over the summer — **total assets of $354.99M as of 2
 
 ## What's backing sUSDai
 
+## December 9 backing, credit and Plasma exit refresh
+
+sUSDai remains an illiquid-credit vault share with conditional exits, not a par stablecoin. The new BM-selected accounting observation is **December 8 16:45:18 UTC**; primary documentary checks are dated December 9 Taipei. This is a targeted update, not a new whole-asset verification.
+
+| Accounting measure | Selected reading |
+|---|---:|
+| Reported vault assets | **400.255m nominal USDai** |
+| Idle USDai held | **102.980m / 25.73%** |
+| Implied deployed residual | **297.275m / 74.27%** |
+| Deposit-side optimistic price | **1.131195 USDai/share** |
+| Redemption-side price | **1.129481 USDai/share** |
+| Pending redemption shares | **29,873.93** |
+
+Local Arbitrum shares were 119.086m, bridged aggregate was 234.718m and pending shares are disjoint components of 353.834m shares; do not divide assets by local supply alone or count bridged claims twice. The loan figure is an accounting residual, not a verified funded-principal census. Idle USDai is not independently established free cash reserved for an eligible withdrawal. Deposit/redemption price differences reflect expected versus recognized payment accounting, not a fixed exit fee. [Selected backing export](https://todayindefi.github.io/backing-monitor/data/susdai_backing.json).
+
+### Credit performance is still not established
+
+The bounded current issuer-source refresh returned **0 default events out of 23** in its reported metric, versus 0/28 in the older source. That is not a comparable complete loan denominator, arrears aging or independent collectability assurance. The loan-snapshot endpoint returned HTTP 404 and the pass stopped: no new per-loan schedule/payment-history matching was completed. The retained November 6 loan evidence must remain explicitly dated.
+
+The issuer's future schedule lists approximately**5.371m principal +1.422m interest** over the next 30 days in nominal USDai. These are scheduled obligations, not received cash or funded redemption capacity. Small publisher/local clock inversions are preserved; no continuous financial freshness is inferred. A missing endpoint, zero emitted default events or rising NAV cannot establish zero late payments, forbearance or impairments. The latest linked public TNF agreed-upon-procedures snapshot remains **July 15**, not a current credit-quality or solvency audit. [Proof of Loans](https://docs.usd.ai/usdai/proof-of-loans).
+
+### Primary redemption and Plasma sale are different routes
+
+The current product documentation describes global 30-day epochs: requests during days 1–29 and the applicable **day-30 cutoff/close**, superseding older day-29 cutoff wording as documentary guidance. Eligible requests are paid FIFO from available USDai; partial/unfilled amounts can carry to another cycle. Holders cannot force active GPU-loan liquidation. QEV priority auctions remain explicitly planned/not implemented; GLX's approximately 90-day holding objective is not a settled loan sale or payment guarantee. Current aggregate queue funding and deployed epoch eligibility were not qualified by this refresh. [Redemption mechanics](https://docs.usd.ai/depositor/susdai) · [Withdrawal pricing](https://docs.usd.ai/depositor/susdai/susdai-withdrawal-estimates).
+
+For **Plasma 9745**, two indicative direct FluidT1 swaps returned **10,000 shares→11,307.458954 USDT0** and **100,000 shares→113,013.644957 USDT0**, before gas, at December 8 17:16 UTC retrieval. No asynchronous leg was reported. These are not dollar-sized ladders, executed sales, liquidation guarantees or primary redemption evidence. Provider timestamps differ from local receipts by about1.0–1.2 seconds and lack a verified native block hash. Preserve that scope; no independently qualified USD/NAV-discount or continuous-live-price claim follows. Arbitrum liquidity must not be assigned to Plasma.
+
+**Risk interpretation:** the sampled Plasma sale route is available as a provider quote, but primary cash eligibility and loan performance remain materially uncertain. Do not upgrade Backing or Liquidity because an optimistic NAV, idle balance or quoted route looks healthy. For Fluid lenders, sUSDai/GHO now represents about 85% of the sampled GHO borrowing pool; its changed oracle requires a fresh basis/control review rather than inherited historical assumptions. [Fluid interface](https://fluid.io).
+
 We verify this on-chain rather than taking the protocol's number. As of 2026-08-12, `totalAssets` reports **$354.99M**, and it decomposes exactly: **$92.37M of idle USDai** sitting in the vault as the redemption buffer, plus **$262.62M of drawn GPU loans**. ⚠️ **That "adds up exactly" check is weaker than it sounds, and it is worth being precise about why.** The drawn-loan figure is not measured — it is `totalAssets` minus idle. **It ties to the total by construction**, so the arithmetic reconciling is not evidence of anything. **The only independently sourced quantity in the decomposition is the issuer API's loan figure**, and that is the one that disagrees.
 
 ⚠️ **Re-read 2026-08-27, the gap is $11.1M — 3.094% of assets — and the finding is no longer the gap itself but that it has not closed.** The vault's `totalAssets` implies materially more deployed than the issuer's API reports.

@@ -63,6 +63,40 @@ The current Immunefi program advertises a **$500,000 maximum smart-contract boun
 
 Sources: [official security index](https://docs.fluid.instadapp.io/audits-and-security.html), [Immunefi program](https://immunefi.com/bug-bounty/instadapp/information/).
 
+## December 9 Plasma lending refresh
+
+Funding pressure eased at the sampled GHO pool, while borrowing became more concentrated in the sUSDai vault. The reserve, oracle and quote observations have separate clocks.
+
+At **Plasma block 39,774,307 / December 8 17:13:03 UTC (December 9 Taipei)**:
+
+| Native observation | GHO pool | USDT0 pool |
+|---|---:|---:|
+| Liquidity Layer supply | 5.730m GHO | 12.776m USDT0 |
+| Borrowing | 5.202m GHO | 7.911m USDT0 |
+| Debt/supply utilization | **90.78%** | **61.92%** |
+| Physical shared cash | **554,498 GHO** | **4.866m USDT0** |
+| Native supply/borrow rates | 5.26% /6.44% | 2.68% /4.81% |
+
+The native rates are basis-point-derived resolver rates, not the compounded APYs shown by a separate API. fGHO reports **554,498 GHO withdrawable**, matching the same physical inventory: do not add them as two reserves or treat the figure as a wallet-specific executable withdrawal. A separate later chain/header witness confirms the saved block/hash; the original capture stopped before its closing header. Current USDT0 pool readings are not the tiny syrupUSDT/USDT0 vault's different utilization series. [Fluid interface](https://fluid.io) · [Official contracts](https://github.com/Instadapp/fluid-contracts-public).
+
+Compared with the November 6 assessed GHO cut, utilization fell **99.01%→90.78%** and shared cash rose **94,189→554,498 GHO**. However, **sUSDai/GHO vault 38 now borrows 4.432m GHO, about85.20% of pool debt**, versus 73.95% previously. The two sampled vaults leave **769,696 GHO** of other borrowing unclassified; this is not a complete current borrower census. Relief in utilization is not diversification or proof that illiquid collateral can be recovered near its oracle mark.
+
+### Changed oracle bindings and conditional health
+
+The current resolver returns vault 38 oracle **0x1a96fd06d3f0dc24868369903903d2411f7380b6** and vault 30 oracle **0xbf5a5d21d81467da74b26ede4e2e1a330157c0a8**, different from the historical targets. The bounded capture stopped before old oracle getters, ticks and the old fixed borrower sample. **The old NAV-only oracle classification must not be presented as current verification.**
+
+The current Fluid API describes vault 38 collateral as the lower of capped sUSDai/USDai exchange-rate and that rate adjusted by Chainlink USDai/USD; GHO debt is floored at $1 for operations and flat $1 for liquidations. It describes 1% reference checks and a borrow/withdraw pause on unavailable reference data while liquidations use the main price. These are publisher descriptions, **not a source/runtime or cap-setting audit**. Its “market” label does not establish use of the sUSDai DEX-share price. A secondary discount, base-asset depeg, oracle adjustment and interest accrual are separate risk channels.
+
+Vault38's current configured collateral factor is 88%, liquidation threshold 90%, and aggregate oracle-valued LTV approximately**86.24%**. Holding debt, threshold and other inputs fixed implies about**4.18%** adverse collateral/debt oracle-ratio movement to the aggregate threshold. This is neither an individual position's HF nor a BTC/ETH spot-price threshold; closest-position/tick data were not captured.
+
+### Recovery, collateral exits and current limits
+
+Vault30's current gross borrow is approximately**4.22 GHO**, and its resolver absorbed-liquidity/dust getters return zero. This supersedes the historical bucket as a current state observation, **not** a cash-recovery, loss-allocation or compensation reconciliation. No current slot2 read or historical settlement replay was performed. November26–30 DEX-pause notices have product-specific scope; neither those notices nor two successful quotes establish universal current swap/withdrawal availability.
+
+Two Plasma indicative direct FluidT1 sale routes returned **10,000 sUSDai→11,307.458954 USDT0** and **100,000 sUSDai→113,013.644957 USDT0**, before gas, at December 8 17:16 UTC retrieval. No asynchronous leg was reported. These are native-share scenarios, not dollar notionals, funded liquidations or a protocol-wide depth guarantee. Provider clocks run approximately 1.0–1.2 seconds ahead of local receipts; original clocks and unknown block hash are retained, with no certified execution/freshness or USD/NAV-discount claim.
+
+Underlying sUSDai loan collections, arrears, eligible funded primary redemption and enforceable GPU recovery remain unresolved. Current issuer API default-event reporting is not a complete credit census. **No score upgrade follows from lower utilization, a zero absorbed getter or unexecuted quote.** See the refreshed [sUSDai report](https://tidresearch.com/reports/susdai/). Full authority, exact current oracle controls and recovery remain unverified.
+
 ### Ethereum authority — current observations
 
 <div class="overflow-x-auto" tabindex="0" role="region" aria-label="Ethereum authority observations">
