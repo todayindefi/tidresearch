@@ -1,0 +1,26 @@
+{
+  "deploy_id": "6b23562ccca4da9a9bdbabe2",
+  "all_passed": true,
+  "cases": [
+    {
+      "width": 390,
+      "theme_preference": "light",
+      "report_and_listing": true
+    },
+    {
+      "width": 390,
+      "theme_preference": "dark",
+      "report_and_listing": true
+    },
+    {
+      "width": 1440,
+      "theme_preference": "light",
+      "report_and_listing": true
+    },
+    {
+      "width": 1440,
+      "theme_preference": "dark",
+      "report_and_listing": true
+    }
+  ]
+}

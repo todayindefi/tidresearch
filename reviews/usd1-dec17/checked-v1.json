@@ -1,0 +1,199 @@
+{
+  "version": "v1",
+  "scope": "USD1 exact Ethereum only",
+  "assessment_version": "usd1-ethereum-2026-12-17-v1",
+  "evidence_version": "usd1-ethereum-2026-12-17-v1",
+  "full_verified": "2026-11-29",
+  "last_revised": "2026-12-17",
+  "input": {
+    "sha256": "f06b051be3aa5d33d21d8386a18eb5c5475be3d4a3f543d9eb00b9c3db689aa7",
+    "scope": {
+      "project": "world-liberty-financial",
+      "component": "usd1",
+      "chain_id": "eip155:1",
+      "identifiers": [
+        "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d"
+      ]
+    },
+    "version": "usd1-ethereum-six-axis-2026-11-29-v1",
+    "whole_review": "2026-11-29",
+    "targeted_revision": "2026-12-17"
+  },
+  "local_browser_qa": {
+    "cases": [
+      {
+        "mode": "staging",
+        "width": 390,
+        "theme": "light",
+        "report_and_index": true
+      },
+      {
+        "mode": "staging",
+        "width": 390,
+        "theme": "dark",
+        "report_and_index": true
+      },
+      {
+        "mode": "staging",
+        "width": 1440,
+        "theme": "light",
+        "report_and_index": true
+      },
+      {
+        "mode": "staging",
+        "width": 1440,
+        "theme": "dark",
+        "report_and_index": true
+      },
+      {
+        "mode": "production",
+        "width": 390,
+        "theme": "light",
+        "report_and_index": true
+      },
+      {
+        "mode": "production",
+        "width": 390,
+        "theme": "dark",
+        "report_and_index": true
+      },
+      {
+        "mode": "production",
+        "width": 1440,
+        "theme": "light",
+        "report_and_index": true
+      },
+      {
+        "mode": "production",
+        "width": 1440,
+        "theme": "dark",
+        "report_and_index": true
+      }
+    ],
+    "all_passed": true,
+    "mode": "Local candidate response substitution, served QA pending"
+  },
+  "policy_passed": true,
+  "intended_staging": {
+    "/reports/usd1/index.html": "83eee3eb10347e808301fa6fa094f5f19b4b0c4438f1d738830cfa2d85fdb7dc"
+  },
+  "intended_production": {
+    "/reports/usd1/index.html": "83eee3eb10347e808301fa6fa094f5f19b4b0c4438f1d738830cfa2d85fdb7dc",
+    "/reports/index.html": "07865cf2bb39be3d2e536c270c3a3b1479bc51cb433255d5df72da6aaf191419",
+    "/sitemap-0.xml": "e558145590f6c2cf98c871b7960cc942885ad1a662dd0a4350ad6312b03fa7b8",
+    "/_astro/_slug_.BvRqtFSj.css": "edf47cdc0ee1f44865f588c1952e3efc8022d119748679c8f80f42be56db0cb1"
+  },
+  "staging_draft": "6b2354ecb391294f91043514",
+  "staging_activated": true,
+  "production_published": true,
+  "served_qa": {
+    "staging-draft": {
+      "deploy_id": "6b2354ecb391294f91043514",
+      "all_passed": true,
+      "cases": [
+        {
+          "width": 390,
+          "theme_preference": "light",
+          "report_and_listing": true
+        },
+        {
+          "width": 390,
+          "theme_preference": "dark",
+          "report_and_listing": true
+        },
+        {
+          "width": 1440,
+          "theme_preference": "light",
+          "report_and_listing": true
+        },
+        {
+          "width": 1440,
+          "theme_preference": "dark",
+          "report_and_listing": true
+        }
+      ]
+    },
+    "staging-live": {
+      "deploy_id": "6b2354ecb391294f91043514",
+      "all_passed": true,
+      "cases": [
+        {
+          "width": 390,
+          "theme_preference": "light",
+          "report_and_listing": true
+        },
+        {
+          "width": 390,
+          "theme_preference": "dark",
+          "report_and_listing": true
+        },
+        {
+          "width": 1440,
+          "theme_preference": "light",
+          "report_and_listing": true
+        },
+        {
+          "width": 1440,
+          "theme_preference": "dark",
+          "report_and_listing": true
+        }
+      ]
+    },
+    "production-draft": {
+      "deploy_id": "6b23562ccca4da9a9bdbabe2",
+      "all_passed": true,
+      "cases": [
+        {
+          "width": 390,
+          "theme_preference": "light",
+          "report_and_listing": true
+        },
+        {
+          "width": 390,
+          "theme_preference": "dark",
+          "report_and_listing": true
+        },
+        {
+          "width": 1440,
+          "theme_preference": "light",
+          "report_and_listing": true
+        },
+        {
+          "width": 1440,
+          "theme_preference": "dark",
+          "report_and_listing": true
+        }
+      ]
+    },
+    "production-live": {
+      "deploy_id": "6b23562ccca4da9a9bdbabe2",
+      "all_passed": true,
+      "cases": [
+        {
+          "width": 390,
+          "theme_preference": "light",
+          "report_and_listing": true
+        },
+        {
+          "width": 390,
+          "theme_preference": "dark",
+          "report_and_listing": true
+        },
+        {
+          "width": 1440,
+          "theme_preference": "light",
+          "report_and_listing": true
+        },
+        {
+          "width": 1440,
+          "theme_preference": "dark",
+          "report_and_listing": true
+        }
+      ]
+    }
+  },
+  "sitemap_verified": true,
+  "url": "https://tidresearch.com/reports/usd1/",
+  "production_deploy": "6b23562ccca4da9a9bdbabe2",
+  "file_inventory_verified": true
+}

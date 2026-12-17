@@ -1,0 +1,54 @@
+{
+  "cases": [
+    {
+      "mode": "staging",
+      "width": 390,
+      "theme": "light",
+      "report_and_index": true
+    },
+    {
+      "mode": "staging",
+      "width": 390,
+      "theme": "dark",
+      "report_and_index": true
+    },
+    {
+      "mode": "staging",
+      "width": 1440,
+      "theme": "light",
+      "report_and_index": true
+    },
+    {
+      "mode": "staging",
+      "width": 1440,
+      "theme": "dark",
+      "report_and_index": true
+    },
+    {
+      "mode": "production",
+      "width": 390,
+      "theme": "light",
+      "report_and_index": true
+    },
+    {
+      "mode": "production",
+      "width": 390,
+      "theme": "dark",
+      "report_and_index": true
+    },
+    {
+      "mode": "production",
+      "width": 1440,
+      "theme": "light",
+      "report_and_index": true
+    },
+    {
+      "mode": "production",
+      "width": 1440,
+      "theme": "dark",
+      "report_and_index": true
+    }
+  ],
+  "all_passed": true,
+  "mode": "Local candidate response substitution, served QA pending"
+}

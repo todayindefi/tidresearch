@@ -1,0 +1,50 @@
+{
+  "scope": "USD1 Ethereum first publication only",
+  "public_baseline": {
+    "production_report": {
+      "http_status": 404,
+      "sha256": "277ddfc1c6f8df3fd60f9a34a727f565b5afd1f87f2ea52f6005eff7cba51e21",
+      "title": "Not Found | TID Research",
+      "usd1_index_entry": null
+    },
+    "production_index": {
+      "http_status": 200,
+      "sha256": "115f89bffd8436a86e42296105b20da11d3dcd70bc31866698664d73f9d3e015",
+      "title": "Risk Reports | TID Research",
+      "usd1_index_entry": false
+    },
+    "staging_report": {
+      "http_status": 200,
+      "sha256": "3723da4b953de10e2abc32d295bc5e95affa9f5fa5ca8e7b62dc567096823e80",
+      "title": "USD1 \u2014 Risk Assessment | TID Research",
+      "usd1_index_entry": null,
+      "axis_headings": [
+        "1 \u00b7 Stability \u2014 5.0",
+        "2 \u00b7 Backing \u2014 6.5",
+        "3 \u00b7 Liquidity & Exit \u2014 5.0",
+        "4 \u00b7 Dependencies \u2014 6.0",
+        "5 \u00b7 Contract & Admin \u2014 3.5",
+        "6 \u00b7 Issuer \u2014 5.0"
+      ],
+      "sidebar_scores": [
+        "5.0",
+        "5.0",
+        "6.5",
+        "5.0",
+        "6.0",
+        "3.5",
+        "5.0",
+        "Ethereum"
+      ]
+    },
+    "staging_index": {
+      "http_status": 200,
+      "sha256": "873f6c0158b0f72187657db58f2a50ba396b0ec6cdce86bcdfe5e507a0b14790",
+      "title": "Risk Reports | TID Research",
+      "usd1_index_entry": true
+    }
+  },
+  "assessment": "Pending new public packet",
+  "publisher": "Scoped Netlify file-manifest publisher documented; approved authenticated entry point not verified in this session. No Netlify CLI on PATH or installed in the project; no Netlify connector.",
+  "release": "Preflight only"
+}
