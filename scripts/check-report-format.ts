@@ -18,6 +18,8 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 const DIR = "src/content/reports";
+// Explicit release scope receives no historical count allowance.
+const strictFiles = new Set(process.argv.includes("--strict") ? process.argv.slice(process.argv.indexOf("--strict") + 1).map(p => p.split("/").pop()) : []);
 // Staged drafts created before the descriptive-first standard remain migration
 // work. New staged reports, and older staged reports whose `last_verified` date
 // shows a substantive refresh, enter the gate from this date forward.
@@ -156,13 +158,13 @@ for (const file of readdirSync(DIR).filter((f) => f.endsWith(".md"))) {
   const end = text.indexOf("\n---", 4);
   if (end === -1) continue;
   const fm = text.slice(0, end);
-  const created = fm.match(/^date:\s*"?(\d{4}-\d{2}-\d{2})/m)?.[1];
-  const verified = fm.match(/^last_verified:\s*"?(\d{4}-\d{2}-\d{2})/m)?.[1];
+  const created = fm.match(/^date:\s*['\"]?(\d{4}-\d{2}-\d{2})/m)?.[1];
+  const verified = fm.match(/^last_verified:\s*['\"]?(\d{4}-\d{2}-\d{2})/m)?.[1];
   const production = /^production:\s*true/m.test(fm);
   const stagedOnNewStandard =
     (created !== undefined && created >= STAGED_FORMAT_REQUIRED_FROM) ||
     (verified !== undefined && verified >= STAGED_FORMAT_REQUIRED_FROM);
-  if (!production && !stagedOnNewStandard) continue;
+  if (!production && !stagedOnNewStandard && !strictFiles.has(file)) continue;
   const body = text.slice(end);
   checked++;
 
@@ -193,7 +195,7 @@ for (const file of readdirSync(DIR).filter((f) => f.endsWith(".md"))) {
   // RECOUNT=1 npx tsx scripts/check-report-format.ts prints a fresh map instead of
   // failing — the only safe way to re-baseline after adding a pattern, since a
   // hand-maintained count drifts the moment the pattern list changes.
-  const allowed = process.env.RECOUNT ? Infinity : SELF_REF_BACKLOG[file] ?? 0;
+  const allowed = process.env.RECOUNT ? Infinity : (strictFiles.has(file) ? 0 : SELF_REF_BACKLOG[file] ?? 0);
   const found: string[] = [];
   for (const [re, label] of SELF_REF_RATCHET) {
     for (const m of main.matchAll(new RegExp(re.source, re.flags.replace("g", "") + "g"))) {

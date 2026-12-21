@@ -1,0 +1,1897 @@
+{
+  "deploys": {
+    "staging": "6b289ebb5d4ad5b5eb44520e",
+    "production": "6b289f636b1e4ee9988ead08"
+  },
+  "coverage": "served asset and vault routes; index and methodology excluded; keyword triage only",
+  "reports": [
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/aleth/",
+      "http": "200",
+      "response_sha256": "d5e460b660e37e4fade8a36b39063822ba29de06f0da3432176f078becd85847",
+      "title": "alETH \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "alETH is Alchemix\u2019s ETH-denominated debt token. Borrowers pledge WETH-denominated Mix-Yield Token (MYT) shares and mint alETH; strategy yield reduces their debt. A holder owns neither an ETH staking receipt nor an unconditional right to exchange every token immediately for 1 ETH. On October 23 at Ethereum block 26,255,429 , ERC-20 supply was 8,260.601 alETH , while the measured v3 Alchemist had issued 6,356.141 alETH . The difference remains unresolved. Deposited collateral marked at 10,592.592 WETH, 166.65% of v3 issuance ; the separate 7,064.342 WETH / 111.14% figure is the minimum required locked portion, not total deposits. Neither ratio establishes system-wide backing or stress withdrawal capacity. The v3 Transmuter offers a scheduled route to underlying value, subject to cap room, a roughly 152-day term, MYT withdrawal liquidity and possible pro-rata bad-debt reductions. Immediate market exits carry a discount: the October 23 mark was about 2.21% below ETH , and a direct Curve quote returned only 175.65 WETH for 200 alETH . The provisional overall score is 4.5/10 pending supply reconciliation, strategy allocation and full exit-depth checks. Scope: Ethereum only. Alchemix also has v3 alETH markets on Optimism and Arbitrum . Their contracts, terms, caps and liquidity have not been assessed here. This report remains staged.",
+      "early_yield_terms": [
+        "staking",
+        "yield"
+      ],
+      "early_source_terms": [
+        "borrowers"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/apxusd/",
+      "http": "200",
+      "response_sha256": "dc0596919ed4fea7fb11872369edb258bd7987c84bbc1cdc7812d7034e616caf",
+      "title": "apxUSD \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "apxUSD is Apyx\u2019s non-yield-bearing dollar token, supported by cash/equivalents and preferred-security exposure including raw or wrapped STRC. apyUSD is the separate yield-bearing wrapper. Reserve quality depends on the amount, valuation and custody of each sleeve. Reported corporate cash does not independently verify Apyx\u2019s reserve coverage.",
+      "early_yield_terms": [
+        "yield"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/apyusd/",
+      "http": "200",
+      "response_sha256": "51754e083dd6d259544c3830c30f8950512330b553290e1d825ca2546e1c4e3c",
+      "title": "apyUSD \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "apyUSD is Apyx\u2019s yield-bearing share over apxUSD. Its share value depends on apxUSD\u2019s backing and the wrapper\u2019s accounting and exit mechanics. Receipt claims, fees, payout in apxUSD and any final USDC settlement are distinct steps. The underlying corporate dividend calendar is not a promise of daily wrapper cash delivery.",
+      "early_yield_terms": [
+        "dividend",
+        "yield"
+      ],
+      "early_source_terms": [
+        "dividend"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/ausd/",
+      "http": "200",
+      "response_sha256": "875ebdbbe3fb12035d6c84b2fa5bf99c0f7d5dc67f6af45c861bef0d871f6f45",
+      "title": "AUSD \u2014 Risk Report",
+      "status": "no yield-language match; review if product pays yield",
+      "summary_excerpt": "AUSD is Agora\u2019s dollar token. A holder can sell it on a market, use an available reserve-linked swap or apply to redeem with the issuer. The reserve supports the dollar claim. What a holder receives also depends on the route, its available assets and account eligibility.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/aveth/",
+      "http": "200",
+      "response_sha256": "cd69f51a3bf4a6c217053c3703db94fafb5ebefd6a0b09dcac3f26c64329f592",
+      "title": "avETH \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "avETH is Avant Protocol\u2019s base ETH receipt. Users deposit ETH or WETH, receive avETH, and can either hold it as the non-yield leg or stake it into savETH for yield. It is marketed as 1:1 ETH-backed, but the real risk is not the same as a simple wrapped ETH token: Avant\u2019s docs describe the backing as an ETH-denominated active, market-neutral strategy book held through its Reserve Fund. A closer look at that book on 2026-07-04 (Avant\u2019s transparency page plus on-chain reads) shows something more specific and more important: avETH is not actually backed mostly by ETH. On Avant\u2019s own numbers the avETH suite is roughly 78% USD stablecoins (savUSD, avUSD and RLUSD) and only about 14% spot ETH (WETH plus wstETH). That means the \u201cETH-ness\u201d of avETH is largely reconstructed synthetically \u2014 the protocol holds mostly dollars and must manufacture the ETH price exposure through an off-chain hedge. It is the mirror image of a synthetic dollar like Ethena\u2019s USDe, only pointed at ETH instead of USD. The 4.5/10 score reflects a credible but early issuer with named audit and monitoring vendors, paired with thin liquidity, a backing mix that contradicts the \u201c1:1 ETH\u201d marketing, request-based redemption, and a token owner that reads on-chain as a single EOA with no timelock, even though Avant documents institutional MPC custody.",
+      "early_yield_terms": [
+        "yield"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/avusd/",
+      "http": "200",
+      "response_sha256": "65f45509723014beb7c537d973b37e830e75eecdfabf616eb1afe5d596fee787",
+      "title": "avUSD \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "avUSD is Avant Protocol\u2019s base USD token \u2014 the dollar-side analogue of avETH . It is the non-yield base receipt; yield accrues in the staked wrapper savUSD , with avUSDx as the junior tranche that absorbs losses first (after the Reserve Fund). Despite the \u201cstablecoin\u201d label, avUSD is not a fiat- or T-bill-backed dollar. Avant\u2019s docs describe the backing as a diversified basket of yield-generating, market-neutral assets \u2014 so avUSD is an active-strategy stablecoin in the same economic class as Ethena\u2019s USDe or Resolv\u2019s USR, not a cash-reserve coin. The peg has held tightly (about $1.001) at roughly $108M in supply, most of it staked into savUSD. The 4.5/10 score reflects a heavy concentration in Ethena USDe underneath, only marginal overcollateralization on a privately-computed NAV, a slice of backing that lives off-EVM and cannot be independently verified, and a single-EOA admin surface \u2014 offset by a genuinely strong audit and monitoring bench.",
+      "early_yield_terms": [
+        "accrues",
+        "yield"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/bmnr/",
+      "http": "200",
+      "response_sha256": "ecfea5ccdda83cef14f3765031aef2f054e0f5615c427033de1418f4c3d03dfa",
+      "title": "BMNR (BitMine Immersion Technologies) \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "Moderate risk \u00b7 5.0/10 | Listed: NYSE: BMNR | Issuer-entity / firepower analysis (NOT an equity buy/sell recommendation) BMNR is the common stock of BitMine Immersion Technologies, Inc. , the publicly listed treasury company holding 5,390,404 Ether (~$13.3B at spot) on its balance sheet. The legacy Bitcoin-mining (immersion-cooling) business is operationally immaterial; the entire investment thesis and risk profile is the ETH stack + the at-the-market (ATM) equity issuance program that funds further accumulation. This report is the issuer-level / firepower analysis for anyone considering BMNR as a vehicle for leveraged ETH exposure, or comparing it to MSTR as the ETH analog of the same playbook. It is NOT an equity-investment recommendation on BMNR \u2014 that would require a different analytical lens (peer comparison vs spot ETH ETFs, dividend-discount alternatives, fair-value estimates). Scope here is dependency / firepower analysis: how solvent is BitMine as an issuer, how much more ETH can they actually buy, and what stops them from buying it.",
+      "early_yield_terms": [
+        "dividend"
+      ],
+      "early_source_terms": [
+        "dividend",
+        "treasury"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/bold/",
+      "http": "200",
+      "response_sha256": "a402f015284f666860bbc0d14ebf68fd23fb014635b62f25f6af182804a57a4e",
+      "title": "BOLD \u2014 Risk Report",
+      "status": "no yield-language match; review if product pays yield",
+      "summary_excerpt": "BOLD is Liquity v2\u2019s stablecoin, issued when borrowers deposit WETH, wstETH or rETH into collateralized debt positions called troves. Holders can redeem against protocol collateral without an issuer\u2019s approval. This is a collateral exit with variable fees, not an unconditional cash-dollar repayment promise. The checked core is fixed and has little discretionary administrative reach. That reduces administrative-change risk but prevents in-place repair of faulty code. Correlated ETH backing, oracle-driven shutdown, unequal branch Stability Pool coverage and nonlinear cash exits remain material risks. The assessed Ethereum token is current BOLD , 0x6440f144b7e50d6a8439336510312d2f54beb01d . Legacy Bold at 0xb01dd87B29d187F3E3a4Bf6cdAebfb97F3D9aB98 is a different deployment. Resolve by exact address rather than symbol capitalization. sBOLD is a separately controlled wrapper and does not inherit this assessment.",
+      "early_yield_terms": [],
+      "early_source_terms": [
+        "borrowers",
+        "stability pool"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/crvusd/",
+      "http": "200",
+      "response_sha256": "73c4ff7bd99b28a894fcd4159308e19db2a1da6c7918df739527fd30336fe506",
+      "title": "crvUSD \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "crvUSD is a stablecoin that Curve aims to keep near one US dollar. Borrowers can create it by depositing crypto assets. Curve also supplies crvUSD to other markets, including YieldBasis, where traders take leveraged exposure to bitcoin and ether. The main risk is concentration. YieldBasis accounted for 73.13% of deployed crvUSD in the December 21 model. Falling crypto prices can weaken the assets supporting crvUSD just as holders want to sell. Holders normally depend on finding a buyer rather than redeeming coins for dollars at a bank.",
+      "early_yield_terms": [],
+      "early_source_terms": [
+        "borrowers"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/dola/",
+      "http": "200",
+      "response_sha256": "03400b97fa665c881e97055db9403151677b933e32f1d94685e07b6e8d4d45ee",
+      "title": "DOLA \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "DOLA is Inverse Finance\u2019s debt stablecoin. Borrower collateral and a peg-stability module support different parts of its value and exit mechanisms. Holders depend on lending-market recoveries and available liquidity rather than a general corporate promise to pay dollars. Historic Frontier losses remain relevant to the DAO\u2019s operating record. This targeted revision covers Ethereum DOLA at 0x865377367054516e17014ccded1e7d814edc9ce4 . Remote deployments below are historical context, not renewed observations or equivalent exit assurance.",
+      "early_yield_terms": [
+        "lending"
+      ],
+      "early_source_terms": [
+        "borrower"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/dusd-alto/",
+      "http": "200",
+      "response_sha256": "0e258a3807d70624983683ddd3cc2cdb7d6b793613cc77c380b0a5bc8e77dd18",
+      "title": "DUSD (Alto) \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "DUSD is the dollar-denominated unit of Alto, a Frax-aligned lending protocol that launched on Ethereum mainnet on 2025-12-10. It is issued in two ways. About 12% of supply is borrower debt from isolated \u201cmint markets\u201d, where a user posts WETH, wstETH, rETH, frxUSD or another approved collateral and mints DUSD against it, over-collateralized and liquidatable. The other 88% is protocol issuance from a Universal Stability Module \u2014 an adapted fork of Aave\u2019s GHO stability module \u2014 that holds frxUSD one-for-one against the DUSD it has minted. That stability module is permissioned. Its swap functions are open only to the Alto treasury Safe, which has been the sole counterparty since the module was initialised, so no DUSD holder has a redemption right against the reserve. A holder\u2019s only exit is the secondary market, and the secondary market is one Curve pool quoted in frxUSD; the onward step to dollars is cheap, but it runs through Frax\u2019s redemption inventory rather than anything Alto controls. Of 821,855 DUSD outstanding on 2026-09-20, 797,920 (97.09%) sat in that pool; genuine third-party holdings totalled roughly 1,000 DUSD across about 110 addresses. The protocol is better built than most of its size: the token contract is not upgradeable, ten external audit engagements are published, a bug bounty is live, and reserves can be verified by anyone with a single balance query. The 5.0/10 overall score reflects a well-constructed system wrapped around a stablecoin that no holder can ",
+      "early_yield_terms": [
+        "lending"
+      ],
+      "early_source_terms": [
+        "borrower",
+        "treasury"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/figure/",
+      "http": "200",
+      "response_sha256": "78a7badf72906a3a62db0be164a5a73b1ad4956effdedfeeacfa8bb68dd6eefb",
+      "title": "Figure \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "Figure\u2019s group businesses, Figure Certificate Company and the lending-platform entities have different obligations. FCC issues YLDS certificates; Figure infrastructure also supports credit facilities used in the Hastra chain. wYLDS and PRIME do not become guaranteed group liabilities through those connections. Material exposures include loan performance, debt funding, subsidiary support and the enforceability of the particular downstream claim. The group\u2019s financial condition and Hastra token rights require separate evidence.",
+      "early_yield_terms": [
+        "lending"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/frax/",
+      "http": "200",
+      "response_sha256": "9f7977075a67a65fdd563792032f18732fb157bfd906b11a7e4bce13eea61362",
+      "title": "Legacy Frax Dollar (FRAX) \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "High risk \u00b7 2.5/10 \u00b7 Wind-down asset, existing holders should exit This report covers Legacy Frax Dollar (FRAX, 0x853d955aCEf822Db058eb8505911ED77F175b99e ), NOT frxUSD. They are separate assets with separate balance sheets and separate contracts. The 1:1 FRAX\u2192frxUSD migration path was closed in April 2025 (FIP-430). frxUSD is Frax Finance\u2019s current flagship; L-FRAX is deprecated. Legacy FRAX is the original Frax stablecoin (launched Dec 2020), now in wind-down. Following the April 2025 \u201cNorth Star\u201d upgrade, Frax Finance separated the L-FRAX balance sheet from frxUSD and stopped offering the 1:1 swap that used to exit legacy holders into the successor. Today L-FRAX sits with ~$132M circulating supply, a 91% collateral ratio, a -$16M deficit, and only $24M of real (non-FRAX-denominated) backing \u2014 the rest of the \u201cbacking\u201d is the protocol holding its own token.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/frxusd/",
+      "http": "200",
+      "response_sha256": "1a5856a6eb0f1921c397a4542e6f0f1755428926397b6b5c78e8fe9aff06c938",
+      "title": "Frax USD (frxUSD) \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "frxUSD is Frax\u2019s dollar stablecoin, issued by Frax Inc and backed primarily by tokenized Treasury funds and bank cash. It is distinct from legacy FRAX; staking into sfrxUSD adds a separate vault and strategy exposure. The issuer\u2019s November 27 03:43:47 UTC balance sheet reports $94.843m in assets against $91.890m in global liabilities , or 103.2130% coverage . A later partial on-chain verifier observes $92.738m in modeled assets , equivalent to 100.9228% of that separately timed issuer liability figure. This is a cross-clock comparison, not independently established global coverage. Reserve concentration, access to custodians, immediate owner balance controls and incomplete remote liability reconstruction are the central risks. Available inventory and indicative market quotes do not establish settled redemption proceeds.",
+      "early_yield_terms": [
+        "staking"
+      ],
+      "early_source_terms": [
+        "treasury"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/fxsave/",
+      "http": "200",
+      "response_sha256": "33b1b0f0301cf1bc63b7929ccfae7a10b7d18493307391eef340fd7bed5ceee7",
+      "title": "fxSAVE \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "fxSAVE is a share in a vault that reinvests rewards from the f(x) Stability Pool. The pool helps keep fxUSD near one dollar. In return for earning income, holders take the risk that the assets the pool holds will lose value or become hard to sell. Withdrawing does not deliver a fixed amount of USDC. First you receive fxSP, a share of the pool. Then you exchange fxSP for a changing mix of fxUSD and USDC. At the December 20 check, the pool offered a choice between waiting an hour and paying 1% for immediate withdrawal. You may still have to sell the fxUSD.",
+      "early_yield_terms": [
+        "rewards"
+      ],
+      "early_source_terms": [
+        "stability pool"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/fxusd/",
+      "http": "200",
+      "response_sha256": "e3d21050101f84caa15448d9ca65bebf7c7a0174bfd469b3f011df5198d06002",
+      "title": "fxUSD \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "fxUSD is debt issued against collateralized positions. Marked collateral exceeds the enumerated pool debt, but recovery depends on collateral prices, liquidation execution and conditional redemption. At the November 27 observation the manager was unpaused while the primary redemption price-state gate was closed. Secondary quotes offer a separate, indicative exit.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/gho/",
+      "http": "200",
+      "response_sha256": "676a071074651625d9ebad695c2d71b18447fc2c7dfa3ee63fbdd17caa8e1f32",
+      "title": "GHO \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "GHO is Aave\u2019s dollar stablecoin. Borrowers can create it against collateral, and approved contracts can issue it through other routes. A holder who wants dollars usually needs a market buyer or a stability module with enough of the desired stablecoin.",
+      "early_yield_terms": [],
+      "early_source_terms": [
+        "borrowers"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/gusdc/",
+      "http": "200",
+      "response_sha256": "105166b390690933a02b46b45053741b6a264ff46ff6ffeb069da7f36ce513b5",
+      "title": "gUSDC \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "gUSDC is the USDC vault behind gTrade , Gains Network\u2019s perpetuals exchange. Depositors supply USDC that acts as the counterparty to every trade on the platform : when traders lose, the vault gains; when traders win, the vault pays. The share price rises with fees and trader losses and falls when traders win. That makes it a fundamentally different proposition from a lending vault or a staking wrapper. You are not lending to a borrower who owes you back \u2014 you are taking the other side of a book of leveraged positions. The return is real and so is the exposure, and the two cannot be separated. \u26a0\ufe0f The thing most worth understanding before depositing is not the yield. It is the exit. Redemption is gated by an epoch cycle whose length is set by the vault\u2019s own health, so the wait and the reason you want to leave move together. That mechanism is the subject of the Liquidity & Exit axis below and is the binding constraint on this asset.",
+      "early_yield_terms": [
+        "lending",
+        "staking",
+        "yield"
+      ],
+      "early_source_terms": [
+        "borrower"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/hastra-prime/",
+      "http": "200",
+      "response_sha256": "65f90c2e92b2cb349cbb659778f0e5647f492876062790f74fc4c4013ef84703",
+      "title": "Hastra PRIME \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "PRIME represents staked wYLDS participation. Current Hastra documents describe HELOC lending exposure through Figure. The pooled backing definition includes certificates, deployed lender interests, receivables and recoveries; the position depends on credit performance, legal rights and operational settlement as well as the FCC certificate layer. The November 26, 2026, 00:49:43.680081 UTC selected reconstruction reports 538.534M wYLDS supply against 542.647M YLDS and receipt claims , or 100.7639% . 393.846M PRIME supply is reported separately. This is wYLDS book-claim reconstruction, not PRIME coverage, FCC certificate assurance or available withdrawal cash. The pooled receipt mix includes 77.83% home-equity and 21.28% Automobile-labeled claims ; it does not establish PRIME\u2019s allocation or independent loan quality.",
+      "early_yield_terms": [
+        "lender",
+        "lending"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/jaaa/",
+      "http": "200",
+      "response_sha256": "0ea11f0659e41090384b451d1464ca04c26ac04e83b4a765ccc8fdf97a13f113",
+      "title": "JAAA (Janus Henderson Anemoy AAA CLO Fund) \u2014 Retail Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "JAAA is the tokenized Janus Henderson Anemoy AAA CLO Fund \u2014 a native-onchain fixed-income fund holding a managed portfolio of AAA-rated collateralized loan obligation (CLO) tranches . It is run by the same team behind Janus Henderson\u2019s roughly $21B AAA CLO ETF (Janus Henderson is sub-advisor; Anemoy is the manager, via a BVI fund for non-US professional investors ), and it is tokenized on Centrifuge V3 using the ERC-7540 asynchronous-vault standard. As of 2026-06-30: about $686M AUM , NAV \u2248 $1.04/token , about 656M tokens, 32 holders , \u22483.4% 30-day yield, 0.40% management fee and no performance fee. NAV has held a tight $1.01\u2013$1.04 band since launch (\u224814 months). The fund has attracted heavyweight institutional backing \u2014 a $1B allocation from Grove/Sky , a $200M Ethena allocation on Solana \u2014 and is now offered through Kraken Custody for institutions. The 6.0/10 reflects high-quality institutional RWA credit \u2014 above tokenized private credit, below tokenized T-bills \u2014 capped by four structural realities: it is structured credit, not Treasuries ; access is permissioned (no retail wallet can hold or redeem without KYC); there is no secondary market (exit is primary-redemption only); and the multichain footprint is abstracted entirely over the Wormhole bridge .",
+      "early_yield_terms": [
+        "yield"
+      ],
+      "early_source_terms": [
+        "treasuries"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/lbtc/",
+      "http": "200",
+      "response_sha256": "af28490d6785d2cd901d93b97f736babba397a5c82ee18792aecec74f247db02",
+      "title": "LBTC \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "LBTC is a changing-value Bitcoin covered-call strategy claim. Its BTC conversion can change with strategy performance; it is neither a passive guaranteed 1:1 BTC claim nor solely Babylon staking exposure. Published gross backing and strategy totals provide useful context, but independently reconciled net option value and holder recovery remain unresolved. The assessed Ethereum token is LBTC , 0x8236a87084f8b84306f72007f36f2618a5634494 .",
+      "early_yield_terms": [
+        "staking"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/mseth/",
+      "http": "200",
+      "response_sha256": "41ff2886cfbbec55798364bff0c1e295886a42c8adc126c907ee89e3f0594f96",
+      "title": "msETH \u2014 Risk Report",
+      "status": "no yield-language match; review if product pays yield",
+      "summary_excerpt": "msETH is Metronome\u2019s ETH-referencing synthetic liability. Holders can seek a market sale into WETH or a conditional synth swap into msUSD. Neither route provides an unconditional right to native ETH. The asset trades materially below its nominal ETH reference, while the net backing and recovery position remain unresolved. The bounded assessment covers Ethereum msETH . Other-chain asset deployments are unassessed. The four displayed scores are provisional judgments; no separate Backing, Dependencies or Issuer grades have been authored.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/mstr/",
+      "http": "200",
+      "response_sha256": "a84e73e931bbe414668c7af5de08511aeeed47aad31c1daca52dcf34cc0088dd",
+      "title": "MSTR \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "The December 7 filing reports $813.5m in general cash at December 6, up $2.9m. Common issuance funded the week\u2019s $292.7m STRC buybacks, replacing the prior week\u2019s general-cash funding. Continued support depends on financing access and discretionary allocation. Strategy is a Bitcoin treasury company financed through common equity, debt and preferred stock. Its large BTC asset base and demonstrated common-equity funding access sit alongside dollar liabilities and discretionary capital allocation exposed to the same market cycle. Overall: 3.5/10 , where higher means safer. The issuer-dependency judgment reflects the durability of that funding model. The December 7 filing reports $813.5m in general cash at December 6, up $2.9m. Common issuance funded the week\u2019s $292.7m STRC buybacks, replacing the prior week\u2019s general-cash funding. Continued support depends on financing access and discretionary allocation.",
+      "early_yield_terms": [],
+      "early_source_terms": [
+        "treasury"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/msusd-metronome/",
+      "http": "200",
+      "response_sha256": "6d6450296a7f25c3d7bc718ec95bd480ddca4632c29b011ad73d0633296f24df",
+      "title": "msUSD (Metronome) \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "Metronome msUSD is a synthetic stablecoin intended to track one dollar. Users can create it by borrowing against collateral in Metronome CDPs, while a protocol-controlled automated market operations contract, or AMO, can create msUSD and deploy it through Vesper strategies and decentralized-exchange pools. The AMO path dominates the asset. On 2026-09-17, only 1.64 million of 51.70 million msUSD , or 3.17% of supply , corresponded to msUSD debt in user CDPs. Those CDPs appeared overcollateralized in isolation. The much larger AMO position was a claim on a Vesper vault whose underlying token is msUSD itself, not an external dollar reserve. Ordinary holders cannot generally redeem msUSD for one dollar or for a fixed amount of USDC. Borrowers can repay their own debt and withdraw their own collateral, but tokens acquired in the market usually exit through decentralized exchanges. This combination of self-referential backing, limited primary redemption and a documented persistent depeg produces the 1.5/10 overall score. Critical identification and peg warning: this report covers Metronome Synth msUSD at Ethereum address 0xab5eb14c09d416f0ac63661e57edb7aecdb9befa . It is unrelated to Mainstreet Finance msUSD at 0x4ba01f22827018b4772cd326c7627fb4956a7c00 and to Mento USDm. Resolve it by chain and contract address, never ticker alone. Address-qualified CoinGecko data showed Metronome msUSD at approximately $0.945 on 2026-09-17 , after a $0.735\u2013$0.956 24-hour range. The rebound does n",
+      "early_yield_terms": [],
+      "early_source_terms": [
+        "borrowers"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/onyc/",
+      "http": "200",
+      "response_sha256": "bee57407c5f0baf531941026374dfb999607a8b92da578443131096b2b01b2ff",
+      "title": "ONyc \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "ONyc provides tokenized exposure to OnRe\u2019s reinsurance strategy and collateral float. Its accounting value depends on underwriting results, claims and investment returns. Open-access holders and institutional participants have different legal rights: insurer licensing and segregated-account descriptions do not establish ordinary tokenholders as insured participants.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/ousd/",
+      "http": "200",
+      "response_sha256": "e6e2d3568d912bbe9e9c4a409dc34a2cae30472ff5233e6bd253e91235ea545b",
+      "title": "OUSD \u2014 Asset Risk Assessment (Light)",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "Origin Dollar (OUSD) is a yield-bearing rebasing stablecoin launched in 2020 by Origin Protocol. It is backed 100% by USDC, which the protocol deploys into Morpho lending markets and Curve liquidity pools to generate yield. OUSD rebases daily \u2014 holder balances increase automatically without staking or compounding. The protocol uses an AMO (Algorithmic Market Operations) strategy that mints OUSD into Curve pools to amplify capital efficiency. As of July 13, 2026, total supply is \u2248$6.94M (of which \u2248$0.62M is protocol-owned POL, leaving \u2248$6.32M circulating/user supply) with backing of \u2248$6.35M \u2014 a 100.47% collateral ratio against circulating supply (\u2248$29.5K surplus) and \u22485% APY. Peg performance (740 hourly samples): avg \u22127 bps from $1.00, median \u22126 bps. Tight on average \u2014 primary redemption to USDC is open to any holder at NAV (10 min typical, 24h max under stress), which is what keeps secondary discounts arbed away. For comparison: crvUSD median \u22129 bps, thBILL median \u221232 bps. Composition drift since the March review: the strategy mix reshuffled materially. The Morpho leg migrated to a Morpho V2 vault, the Curve AMO shrank sharply (24.1% \u2192 6.2% of backing), the Base cross-chain leg grew (10.4% \u2192 21.3%), and a new unclassified contract holding \u2248$0.88M (13.9%) appeared (labelled \u201cUnknown\u201d by the backing monitor \u2014 see \u00a7Backing & Strategy Breakdown). Net collateralization is marginally healthier than March (surplus $10.8K \u2192 $29.5K; POL share 25.5% \u2192 \u22489%), but the strategy and Morpho-",
+      "early_yield_terms": [
+        "apy",
+        "lending",
+        "staking",
+        "yield"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/pst/",
+      "http": "200",
+      "response_sha256": "303b19970958c6b99739dc4174ba66de7e8704fe8aacfb9e10337ce45f41da22",
+      "title": "PST \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "PST is Huma Finance\u2019s yield-bearing claim on credit lines used by licensed cross-border payment institutions to pre-fund settlement. Its strongest features are very short asset tenors, an open redemption route that reportedly usually settles within one business day, mature Chainlink infrastructure, and a multi-year operating record. Its central weakness is not the token wrapper. It is the absence of an independent party between origination, valuation, and performance reporting. Huma Global Ltd. operates the product and publishes the exchange rate. Arf, the dominant originator, belongs to the same corporate group. Ultimate borrowers remain unnamed and uncounted; the loan tape, current concentrations, defaults, and valuations have no located independent audit, trustee, or rating. The result is a technically credible wrapper around a structurally circular private-credit business. The measured token supply on 2026-10-13 was 571,876,771.20 PST , worth about $651.1M at the prior day\u2019s exchange-rate reading. This is token supply, not verified AUM . It conflicts with third-party Huma TVL near $155M by roughly four times. The cause is unresolved, so this report does not silently turn one measure into the other. Axis Score What sets it Stability 5.0 Sound OCR delivery, but the underlying NAV appears issuer-calculated and lacks an independent history or meaningful circuit breaker Backing 4.0 Short-tenor receivables and a liquid sleeve, offset by weak independent verification and roughly",
+      "early_yield_terms": [
+        "yield"
+      ],
+      "early_source_terms": [
+        "borrowers"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/pufeth/",
+      "http": "200",
+      "response_sha256": "e93ca58447aa0fc198667e95bc632d320a1431ad16ded0403024cd0789d68a9b",
+      "title": "pufETH \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "pufETH is a non-rebasing share in Puffer\u2019s Ethereum staking and restaking vault. Rewards and losses affect its ETH conversion rate. Holders can seek liquidity-dependent instant WETH redemption, queued withdrawal or market sale. These routes have different fees and capacity; validator and operational delays make queue timing an estimate.",
+      "early_yield_terms": [
+        "rewards",
+        "staking"
+      ],
+      "early_source_terms": [
+        "validator"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/pyusd/",
+      "http": "200",
+      "response_sha256": "e2e65136dc0970054a886a176583c1295ab98c930147865ca019575ca05db37f",
+      "title": "PYUSD \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "PYUSD is a dollar token issued by Paxos Trust Company, N.A. PayPal offers a way to hold and use it. A holder can sell on a market or use a direct redemption route if the applicable service provider and account let them. The reserves support the dollar claim, while market depth and eligibility determine what an individual holder can receive.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/reusd-re/",
+      "http": "200",
+      "response_sha256": "e6743ffdf5819e3cc56550065c51d70feb5b888b3da9d2b26ccae39257d656a7",
+      "title": "reUSD \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "Re Protocol\u2019s reUSD is the senior share in a reinsurance structure. It can accrue in value as the business earns income. Its priority can reduce exposure to some losses, but holders still depend on other layers absorbing those losses and on the assets available when they exit.",
+      "early_yield_terms": [
+        "accrue"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/reusde-re/",
+      "http": "200",
+      "response_sha256": "09a92dabc2d8d91c57e32181dfd90e15ded751692b466dbee39d8ff86caed7b6",
+      "title": "reUSDe (Re Protocol) \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "reUSDe is Re Protocol\u2019s mezzanine reinsurance tranche. It absorbs underwriting losses after Re capital and before senior reUSD . Both tokens share an issuer, reinsurance book and much of their technical stack, but reUSDe accepts a more exposed loss position and conditional quarterly redemption. Re\u2019s later API NAV was $1.4303863564 , dated October 13 03:00:07.725 UTC. Ethereum supply at block 26,181,033 gives approximately $21.169M of claims , within about $1.43 of reported TVL. TVL is dated October 12 and its supply scope is uncertain, so numerical agreement does not establish a synchronised global reconciliation. Published seven-day simple APY was 11.81% , and issuer-reported reUSDe TVL was 6.59% of reUSD TVL . Exit is the binding constraint: primary redemption is conditional and pro-rata, the first measured window fulfilled 28.1% of requests, U.S. holders lack primary access, and the full secondary dollar route remains unmeasured. Re documents deployments and infrastructure on Ethereum and Berachain.",
+      "early_yield_terms": [
+        "apy"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/rlusd/",
+      "http": "200",
+      "response_sha256": "37fbfa45761c639602b0c78584996b173cde431a5bfad1630a05b45b4263b7e6",
+      "title": "RLUSD \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "RLUSD is a centralized dollar token supported by segregated reserve assets and issuer redemption arrangements. It launched in December 2024. Its reserve reporting, regulated issuer and market distribution support its use as a settlement token, while holders retain custody, market-access and administrative-control risks. The September signed examination includes an asset-class and Treasury maturity schedule. Ripple\u2019s newer November 19 balance disclosure is a separate issuer report. Neither provides a continuous reserve guarantee, a fresh security certification or proof that a particular holder can redeem immediately.",
+      "early_yield_terms": [],
+      "early_source_terms": [
+        "treasury"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/saveth/",
+      "http": "200",
+      "response_sha256": "1534d857846d9bcfadaa5dde81d06a667c76f75f0db6832a45a7decebf44cf80",
+      "title": "savETH \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "savETH is the yield-bearing senior staked tranche of Avant Protocol\u2019s avETH system. Users stake avETH into a clean ERC-4626 vault and receive savETH shares. The share exchange rate accrues from Avant\u2019s ETH-denominated strategy returns; on-chain verification showed asset() pointing to avETH and convertToAssets(1e18) accruing above 1.04 avETH. The key retail framing has sharpened since the June draft. savETH is not simply \u201cETH plus strategy risk plus a slow exit.\u201d On Avant\u2019s own transparency page the avETH suite is roughly 78% USD stablecoins and only about 14% spot ETH \u2014 so savETH is really a synthetic-ETH wrapper : mostly dollars, with the ETH price exposure manufactured through an off-chain hedge that Avant does not disclose and that contradicts its own \u201c1:1 backed by ETH\u201d documentation . That hedge cannot be seen or monitored on-chain, and the dollar collateral underneath is circular (Avant\u2019s own savUSD/avUSD, which is roughly 77% Ethena USDe). We have lowered savETH to 4.0/10 and set a reduce/exit view. Nothing is broken today \u2014 NAV is accruing, coverage is near par, there are no custody red flags \u2014 so this is an exit-while-calm call rather than a fire alarm. The reasoning is that the senior tranche is not paid enough (~5.65% APY) to compensate for a stacked, unverifiable risk tower when near-riskless wstETH pays about 3%, and the ~8-day two-stage exit is smallest exactly when stress would hit.",
+      "early_yield_terms": [
+        "accrues",
+        "accruing",
+        "apy",
+        "yield"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/savusd/",
+      "http": "200",
+      "response_sha256": "320ecf092f90003f51b1bc7c472c63ad6e526f197856de67f3b2efe39d6abeb4",
+      "title": "savUSD \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "savUSD is the yield-bearing senior staked tranche of Avant Protocol\u2019s avUSD stablecoin \u2014 the USD-side analogue of savETH . Holders stake avUSD and receive savUSD shares whose ERC-4626 exchange rate accrues from Avant\u2019s market-neutral strategy book. savUSD sits senior to the avUSDx junior tranche, which absorbs losses first (after the Reserve Fund). All backing, admin and peg-mechanism risk is inherited from avUSD \u2014 read that report for the canonical analysis ; this one covers the staking-tranche layer. The one distinction that matters versus its ETH sibling: savUSD has no currency mismatch. It is a USD claim backed by USD-denominated assets, so it does not carry savETH \u2019s synthetic-ETH problem, where mostly-dollar collateral has to manufacture ETH exposure through an undisclosed off-chain hedge. That single difference is why savUSD sits a notch above savETH and carries no reduce/exit flag \u2014 it is a normal, if opaque, active-strategy yield stablecoin rather than a synthetic wrapper. The 4.5/10 still reflects a heavy Ethena USDe concentration underneath, thin liquidity, off-EVM backing opacity, and a single-EOA admin.",
+      "early_yield_terms": [
+        "accrues",
+        "staking",
+        "yield"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/scrvusd/",
+      "http": "200",
+      "response_sha256": "ca64f7cf4ba862b675055adae163184a4be657d89af6ae874a02f53e611c2f21",
+      "title": "scrvUSD \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "scrvUSD is a savings share backed by crvUSD. Rewards can increase the crvUSD each share represents. Redeeming gives you crvUSD, which can still trade below one dollar. To spend the proceeds in another stablecoin you need a separate market exit.",
+      "early_yield_terms": [
+        "rewards"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/sdola/",
+      "http": "200",
+      "response_sha256": "3c2ce163d5bf96f069fa3c984d119144f45647af3972fe44a4bb89ae77ffca2d",
+      "title": "sDOLA \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "sDOLA is an ERC-4626 savings wrapper for DOLA. DBR auction proceeds are compounded into DOLA through the DOLA Savings Account and share exchange rate. Unwrapping produces DOLA, after which a holder still needs a dollar exit. Ordinary sDOLA differs from the separate first-loss product jrDOLA.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/sfrxusd/",
+      "http": "200",
+      "response_sha256": "69df67ff63bb4b0ee0af6f127614aabbc84e38765bb6156fc909cf952895822c",
+      "title": "sfrxUSD \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "sfrxUSD is a savings share whose claim accrues in frxUSD. A higher conversion rate means a share represents more frxUSD. It does not guarantee what those tokens are worth in dollars or when an Ethereum holder can receive them through a cross-chain withdrawal.",
+      "early_yield_terms": [
+        "accrues"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/sgho/",
+      "http": "200",
+      "response_sha256": "15bb3f9f1a8e455c9bd24fdec80d21666fb0d1e9df9b275b1a2499fb6809ba30",
+      "title": "sGHO \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "Moderate risk \u00b7 5.5/10 sGHO is Aave\u2019s ERC-4626 savings vault over GHO , at 0xE1753F2e00940cC31213dd92013cF019DFE4ca1d . You deposit GHO, you receive sGHO, and the share price accrues. \u26a0\ufe0f It holds 161,905,236.04 GHO against a GHO supply of 699,000,000.00 \u2014 23.16%. That makes it the largest single destination for the stablecoin , not a peripheral product, and it means a reader looking at GHO\u2019s supply is looking at a number that is nearly a quarter this one vault.",
+      "early_yield_terms": [
+        "accrues"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/steth/",
+      "http": "200",
+      "response_sha256": "968f1dd7725a4dab9b0ed68b11436a9e6a3667004e5ab72bf145dbc9ce32e9f9",
+      "title": "stETH \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "stETH represents a share of Lido\u2019s pooled staking system. Its rebasing balance reflects the protocol\u2019s accounting for validator rewards and losses. Holders can sell on a secondary market or request ETH through an asynchronous withdrawal queue. Both paths retain market, validator, oracle and governance dependencies. The accepted November 17 Lido observations update the underlying pool and queue picture: a 9.755M ETH pooled book , a 43,744.63 stETH unfinalized queue , and separately reserved finalized claims. They do not establish a fresh stETH market quote, completed holder exit or universal governance reaction window. The existing grades are preserved pending independent review of the full stETH score basis.",
+      "early_yield_terms": [
+        "rewards",
+        "staking"
+      ],
+      "early_source_terms": [
+        "validator"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/strc/",
+      "http": "200",
+      "response_sha256": "cd65b77e7d58d147aec7f04cbb3d0fa20da91a02905292f7357de0efba9b15db",
+      "title": "STRC \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "The December 7 filing reports $813.5m in general cash at December 6, up $2.9m. Common issuance funded the week\u2019s $292.7m STRC buybacks, replacing the prior week\u2019s general-cash funding. Continued support depends on financing access and discretionary allocation. Raw STRC is Strategy preferred equity with an exchange exit and declared distributions. It has no ordinary cash-redemption right or direct right to withdraw corporate BTC. Overall: 3.0/10 , where higher means safer. Issuer funding durability remains binding despite demonstrated common-equity access and a meaningful service reserve. The current declaration establishes December\u2019s daily record schedule and $1.00 per-share total. It does not establish future receipt, a permanent 12% rate, an unconditional $100 exit or wrapper pass-through. This report concerns the listed security; tokenized wrappers require separate analysis.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/strcx/",
+      "http": "200",
+      "response_sha256": "866e43bb6a543a41d871fd98828de544371b2f6d1b9d568c7c6ca1f0d5e5eb1b",
+      "title": "STRCx \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "STRCx is a tracker certificate on Strategy\u2019s STRC preferred stock. It adds a token issuer, custody and conversion rules between you and the security. You can lose money if STRC falls, if the wrapper cannot pass on proceeds, or if you cannot sell at the price or size you need.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/susdai/",
+      "http": "200",
+      "response_sha256": "baa068e962ced4777598a2d727d264631f6796d7cc15a2e1a924022a09a2432c",
+      "title": "sUSDai \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "December accounting is newer than the November 6 loan evidence. Current arrears, collections, funded queue capacity and executable primary withdrawals remain unverified. sUSDai is a vault position obtained through USDai , with exposure to an idle reserve and GPU/equipment loan-payment rights. It is not a fixed-dollar stablecoin or a direct ownership claim on hardware. Loan performance, valuation, agent enforcement, cash availability and administrative controls all affect what a share can realize. Current documents describe cash-limited global 30-day FIFO redemption epochs , with partial or unfilled requests carrying forward. Current loan-specific reserves and warranty capacity remain unknown, and live sCHIP first-loss protection is not established.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/susdat/",
+      "http": "200",
+      "response_sha256": "300d65e57efed2ee9d51d812fd88e4dfaaadb2448ab233dcac8ab58de04e4086",
+      "title": "sUSDat \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "sUSDat is a share in Saturn\u2019s Ethereum vault. You deposit USDat, a stablecoin, and receive shares whose value can rise or fall. The vault seeks income mainly from dividends on STRC, preferred stock issued by Strategy, a company that holds bitcoin. The main risk is how much you can get back and when. On December 16, about 94% of the vault\u2019s reported value depended on an off-chain investment whose holdings and valuation we could not independently verify. The vault held the remaining 6% in USDat. Withdrawals go through a queue, and Saturn charged a 3% redemption fee at the last check.",
+      "early_yield_terms": [
+        "dividends"
+      ],
+      "early_source_terms": [
+        "dividends"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/susde/",
+      "http": "200",
+      "response_sha256": "274ac1af1055efec8c86d2b0b620d277d5b6046635e672c367825f175b895d5b",
+      "title": "sUSDe \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "sUSDe is a share of Ethena\u2019s staking vault. You deposit USDe and earn a share of the income Ethena distributes. You can earn more USDe per share and still lose dollars if USDe falls in price.",
+      "early_yield_terms": [
+        "staking"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/susdp/",
+      "http": "200",
+      "response_sha256": "6b7ce8d7a147a0c865a63c69a6d44967f4381d71fc64406f866d3ecb2ecb37da",
+      "title": "sUSDp \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "sUSDp captures 70% of the fees the Parallel codebase generates across its Parallelizer (mint/redeem), bridging, and flash-loan modules. Deposits and withdrawals are fee-free and continuous, and the share price accrues over time rather than paying a rebasing balance. The yield rate is keeper-managed (Cooper Labs and Mimo Labs). This is a fee-revenue product, not a reserve-carry product \u2014 your yield depends on how much minting, bridging, and flash-loan activity the protocol actually does. At USDp\u2019s current size (about $3.25M), that fee throughput is small, so headline yields can compress quickly if activity slows.",
+      "early_yield_terms": [
+        "accrues",
+        "yield"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/susds/",
+      "http": "200",
+      "response_sha256": "e1a14cd77a007c189db037cf849aac988ccb300e42ca2166621cde252154245d",
+      "title": "sUSDS \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "sUSDS is an ERC-4626 savings share whose accounting value accrues in USDS at the governance-set Sky Savings Rate. It is a variable claim on the shared USDS system, not a separate Treasury reserve or bank deposit. The November 25 snapshot reports 1.735B shares , 1.939B USDS in accounting assets and 1.11752071 USDS per share . The observed headline savings rate was 3.80% . These are dated accounting and rate observations, not a promise of future yield or executable USDC proceeds. The 7.0 provisional overall incorporates the underlying USDS exposure and the wrapper\u2019s own authority and execution limits. Redemption into USDS is separate from converting that USDS to USDC. Contract & Admin remains 7.0 provisionally , with exact selected-file assurance and unresolved installed-build and authority coverage.",
+      "early_yield_terms": [
+        "accrues",
+        "yield"
+      ],
+      "early_source_terms": [
+        "treasury"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/susg/",
+      "http": "200",
+      "response_sha256": "8750cf6e1bdbcb1383f47de5a20bca27eac73c52a3e7cca94d7da40e7e44563e",
+      "title": "sUSG (Tangent) \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "sUSG is a Yearn V3 vault that currently holds USG directly. Its 1,246,382.72 USG balance matches total assets and idle assets, with zero strategy debt . A holder\u2019s full-balance redemption succeeded in a read-only simulation, returning USG without a current withdrawal fee or cooldown. Income comes from funded USG distributions. Historical share-price growth annualizes to approximately 9.54% over a 30-day observation window , measured in USG rather than dollars. Neither the wrapper nor its yield removes USG\u2019s collateral, peg or secondary-market risk. The main exit constraint follows unwrapping: USG has no direct redemption right into collateral or guaranteed dollars. Selling 100K USG through the tested two-pool route costs approximately 0.49% against face value; 1M USG costs approximately 12.47% . A 3-of-5 role-manager Safe can also change the vault\u2019s future allocation and withdrawal policy without an enforced execution delay. The overall 4.0 equals the underlying USG assessment and sits below the six-axis mean of 4.17 . Direct inventory and working local redemption support the wrapper, while final-asset liquidity and shared underlying controls constrain the overall judgment. Evidence basis. Core observations are from Ethereum block 26,196,257 on October 15, 2026 . Redemption, historical pricing and control checks use separately recorded blocks. The parent monitoring snapshot is October 15, 05:36:46 UTC ; its collateral figures are downstream evidence rather than a fresh loan-b",
+      "early_yield_terms": [
+        "yield"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/syrupusdc/",
+      "http": "200",
+      "response_sha256": "13fcc81c60daeba119c888d575cf5015b194240ced1963567fc6d2f564b6fc4b",
+      "title": "syrupUSDC \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "syrupUSDC is a share in a lending pool managed through Maple. Borrowers pay interest, which can increase the USDC value of each share. The biggest question for a withdrawing holder is how quickly the pool can turn its loans and other investments back into USDC.",
+      "early_yield_terms": [
+        "interest",
+        "lending"
+      ],
+      "early_source_terms": [
+        "borrowers"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/syrupusdt/",
+      "http": "200",
+      "response_sha256": "24a67fc302f340f0468ef8c473e09f95f6d1f42aef8c767b583773219057d3aa",
+      "title": "syrupUSDT \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "syrupUSDT represents a share of a Maple lending pool. Its reference value accrues in USDT as the pool earns income, and lenders bear credit and strategy losses. Withdrawals depend on available liquidity, processing and eligibility. The Ethereum pool\u2019s accounting assets grew 5.02% between November 19 and 26 while loan principal declined. Credit concentration increased and issuer-mark collateral coverage weakened. Much of the non-principal accounting balance was strategy claims rather than available USDT; withdrawals still depend on cash and processing.",
+      "early_yield_terms": [
+        "accrues",
+        "lenders",
+        "lending"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/syzusd/",
+      "http": "200",
+      "response_sha256": "7db62148c89b8491904dddc8782ccbbff9575677e786c85c310075659313c9d9",
+      "title": "syzUSD \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "High risk \u00b7 3.0/10 (2.0/10 on Monad) \u26a0\ufe0f What is current and what is not. The vault identification, NAV, supply and authority findings below were measured 2026-08-29 . The rest of the body dates from 2026-06-08 and has not been re-read. The card shows both dates. A real ERC-4626 vault on Plasma holding yzUSD, with its shares mirrored outward as a LayerZero OFT. It holds 99.1% of all yzUSD , so it is where nearly the whole system\u2019s value sits \u2014 and it is the layer that travels, while yzUSD itself stays on Plasma.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/tbtc/",
+      "http": "200",
+      "response_sha256": "a9751bc91a4ebed4459d37bcc7c0aee2de58bb9732fea9fce38144c339d9b250",
+      "title": "tBTC \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "tBTC is a Bitcoin representation whose minting and redemption use distributed Bitcoin signers and Ethereum bridge infrastructure. Ethereum market exits were quoted, but independent wallet-to-liability reconciliation and end-to-end BTC delivery remain unresolved. Its optimistic mint path was paused at the reviewed block; canonical minting and redemption have separate conditions. The assessed Ethereum token is tBTC , 0x18084fba666a33d37592fa2633fd49a74dd93a88 .",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/thbill/",
+      "http": "200",
+      "response_sha256": "3a6b9e770c311e296da5c1c8cb362aeafa5776f4674d1fd92056d743e6d943d8",
+      "title": "thBILL \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "thBILL is a Theo-issued token with a claim on assets and settlement arrangements administered through the protocol. It is also held as a reserve asset by thUSD . Holding thBILL does not itself establish direct ownership of Treasuries or an unconditional cash-redemption right. The bounded November 26 model identifies selected custody claims, predominantly Ethereum Aave and Base Morpho. A modeled Stage A receivable fills the remaining modeled gap. That arithmetic is not evidence that the receivable exists, is acknowledged or can settle.",
+      "early_yield_terms": [],
+      "early_source_terms": [
+        "treasuries"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/thusd/",
+      "http": "200",
+      "response_sha256": "ad33e4f0e82f0f7be5c4fc611a16c7fa9f394984a21aaaaab0fc6c194711e37c",
+      "title": "thUSD \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "Theo\u2019s thUSD targets one dollar. Its reserve combines Treasury-linked holdings with metal claims and futures. A separate staking token, sthUSD, receives the yield. For a thUSD holder, the main question is whether available buyers or Theo\u2019s redemption process can turn those claims into spendable stablecoins at the desired size.",
+      "early_yield_terms": [
+        "staking",
+        "yield"
+      ],
+      "early_source_terms": [
+        "treasury"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/tsm-adr/",
+      "http": "200",
+      "response_sha256": "1061bc74fd218120fa2963d936227a0836a4251eade25d8590c48a49623963a9",
+      "title": "TSM (Taiwan Semiconductor ADR) \u2014 Dependency Report",
+      "status": "no yield-language match; review if product pays yield",
+      "summary_excerpt": "Moderate risk \u00b7 5.5/10 \u26a0\ufe0f If you arrived here searching the ticker \u201cTSM\u201d, check which instrument you hold. This page is about the NYSE-listed American Depositary Receipt issued against Taiwan Semiconductor\u2019s ordinary shares. There is also a Robinhood stock token whose on-chain symbol is literally TSM \u2014 same three letters, entirely different instrument, and it is assessed separately at TSM (Robinhood Stock Token) , which scores 3.0 . The token is a Jersey debt security that references this ADR; holding it is not holding this. Never join these two on the ticker. This is a dependency report . It exists because the Robinhood TSM token is not a report about Taiwan Semiconductor \u2014 it is a report about a Jersey debt security whose reference asset is this ADR. The two fail in completely different ways and on completely different timescales , and collapsing them would let a sound underlying launder a weak wrapper. It is the same split as STRC and STRCx .",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/tsm-rh/",
+      "http": "200",
+      "response_sha256": "9d1cc8cf7a31e4bca99c96feccb8d4a142600ac28b0ebf53001839bdf43efaab",
+      "title": "TSM (Robinhood Stock Token) \u2014 Retail Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "The reference asset is excellent and almost none of that quality reaches the holder. TSMC is a $1.98T franchise and its ADR is among the most liquid listed instruments in the world. This token is a $1.47M float on a single young chain , whose code can be replaced by one key with no notice. The gap between those two sentences is the entire assessment. What you hold, in the issuer\u2019s own framing, is a tokenized debt security . It gives \u201ceconomic exposure to the price performance\u201d of the reference stock without \u201cconveying legal ownership or shareholder rights\u201d , and \u201cownership of a token does not give its holder legal or beneficial rights against the referenced company.\u201d \u26a0\ufe0f You do not own TSM stock, and you have no claim on TSMC. \u2705 But the structure underneath is genuinely solid, and it would be wrong to read this page as saying otherwise. Holders are secured creditors \u2014 \u201cThe Products are secured, limited recourse obligations of the Issuer\u201d \u2014 with a Security Agent holding security as their direct representative, per-Series ring-fencing , a named custodian ( Alpaca Securities LLC ), a Verification Agent contractually required to verify the products remain \u201c100% collateralised and ring-fenced\u201d , Swiss Registerwertrechte form, and a JPMorgan London paying account. This is a real securitisation programme, not a shell. The story is not that this is a scam. It is that a well-built instrument is not what its ticker implies , and that its recovery conditions bite hardest on exactly the h",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/usd3-3jane/",
+      "http": "200",
+      "response_sha256": "8c41c90e2492fe389ef728a0e54b78f21d4359a2d56145f7b5c8889eabd3c6d6",
+      "title": "USD3 (3Jane) \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "3Jane is a Paradigm-backed credit money market on Ethereum \u2014 a modified fork of Morpho Blue (the team calls it \u201cMorphoCredit\u201d) that funds uncollateralized USDC credit to cryptonatives and U.S. fintech lenders. You deposit USDC and mint USD3 , the senior tranche of a two-tranche waterfall; sUSD3 is the junior, first-loss tranche that absorbs losses before USD3 does. USD3 is not pegged to $1. It is a NAV-accruing vault share: as of 2026-06-25 the senior tranche holds \u2248$58.1M of assets against \u224850.1M shares, so NAV is \u2248$1.16 per share and rises with credit yield (\u22488.5% target). The flip side of \u201crises with yield\u201d is \u201c falls with defaults \u201d \u2014 if underlying loans go bad, an off-chain controller marks NAV down. The book is backed by two sleeves: Crypto Credit Lines (uncollateralized crypto credit underwritten on a \u201cJane Score\u201d + risk-adjusted LTV) and Fintech Credit Conduits (warehouse loans and forward-flow purchases of consumer/SMB receivables held in bankruptcy-remote SPVs). At launch \u2014 and still the only publicly-named originators despite the book roughly tripling since launch \u2014 that is a $10M warehouse line to LendSwift (\u224815,000 short-duration consumer-installment loans) and \u2248$8.5M forward-flow from Slope (SMB/BNPL), inside a stated $50M forward-flow program. The 3.5/10 is sized to what an on-chain holder actually bears: brand-new unsecured credit, originator concentration, a thin-ish (\u224813%) first-loss buffer, and an exit that gates exactly when you\u2019d want it. The tranching an",
+      "early_yield_terms": [
+        "accruing",
+        "lenders",
+        "lendswift",
+        "yield"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/usd3/",
+      "http": "200",
+      "response_sha256": "f6627fedcbc1f1c8cc48561d6592b440254b6374f8fb9847f4411e7ab6b4c611",
+      "title": "USD3 \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "Reserve\u2019s Ethereum USD3 represents a basket of dollar-denominated savings and lending shares. Its claim can grow over time. To obtain cash, a holder must sell USD3 or redeem it for the basket and then realize each claim. This report covers Reserve\u2019s Ethereum token . The separately named 3Jane USD3 has a different design.",
+      "early_yield_terms": [
+        "lending"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/usdai/",
+      "http": "200",
+      "response_sha256": "9f0b21d80e8d32e594247c5aef1e008470ba88738b4f5d10ec253179585690c9",
+      "title": "USDai \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "USDai is USD.AI\u2019s base dollar token. Current product documentation describes 1:1 PYUSD backing , while staking into sUSDai creates a separate credit-bearing vault position. The two products have different loss and exit risks; the base-token design does not allocate USDai holders directly to GPU loans. The main constraints are administrative issuance powers, the unmeasured present operation of conversion routes and unresolved holder-level legal claims. Current documents describe permissionless conversion with AML controls. They do not establish that every holder can execute an immediate redemption at any size.",
+      "early_yield_terms": [
+        "staking"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/usdat/",
+      "http": "200",
+      "response_sha256": "ad9480f0701e1b150abeb0e55d44b9421a3fc045e53d5c5a4ca5d605360703a4",
+      "title": "USDat \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "USDat is Saturn\u2019s dollar stablecoin for settlement and liquidity. Its Ethereum contract holds PYUSDx, a reserve token issued by MoonPay on M0 infrastructure and backed by PYUSD by design. PYUSD is the separate Paxos-issued stablecoin. USDat holders receive no reserve yield; sUSDat is Saturn\u2019s yield-bearing product with a predominantly STRC reserve. The selected November 27 Ethereum cut reports matched PYUSDx inventory and primary required units. That nominal coverage does not establish segregated reserves or a complete USDat \u2192 PYUSDx \u2192 PYUSD/USDC cash exit. Primary eligibility and settlement remain separate from secondary sale liquidity.",
+      "early_yield_terms": [
+        "yield"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/usdc/",
+      "http": "200",
+      "response_sha256": "d3b5dfb5dbe19263ea81ed4e32a9f774931bebdcfc6be0544707a8ec5cc74360",
+      "title": "USDC \u2014 Risk Report",
+      "status": "no yield-language match; review if product pays yield",
+      "summary_excerpt": "USDC is Circle\u2019s dollar token. You can sell it to another trader or, if eligible for Circle Mint, redeem it through Circle. The price can move away from one dollar when buyers or redemption channels are unavailable. Reserve quality, access to the banking system and control of the token contract all matter.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/usdd/",
+      "http": "200",
+      "response_sha256": "4b4ae9867ca6a1410f04418ed64b9dd43a834ede8778be222791eed061d62657",
+      "title": "USDD \u2014 Asset Risk Assessment (Full)",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "USDD 2.0 is an overcollateralized stablecoin on TRON, forking MakerDAO\u2019s smart contract architecture. Users deposit TRX, sTRX, or USDT into vaults to mint USDD. On Ethereum and BNB Chain, a Peg Stability Module (PSM) allows 1:1 swaps against USDT/USDC. Total circulating supply is $1.558B across all chains (Tron: $1.328B, Ethereum: $124M, BNB: $111M), with total backing of $1.578B ( 101.3% headline CR ). On-chain analysis shows \u224870.8% of collateral originates from HTX (Justin Sun\u2019s exchange) via the Smart Allocator (\u2248$985M) and PSM (\u2248$132M). Independent user vaults contribute \u2248$461M ( 29.6% independent CR ). On-chain overlap verification confirmed no double-counting \u2014 the SA uses Spark on Ethereum (not Aave), and JustLend positions are separate from HTX\u2019s. However, the admin multisig can access all user funds instantly (zero timelock) per the protocol\u2019s own ChainSecurity audit \u2014 contradicting marketing claims of \u201cno admin keys.\u201d Trajectory since the last review (Apr 1 \u2192 Jul 13, 2026): supply grew \u224816% ($1.344B \u2192 $1.558B), but the growth was funded by HTX Smart Allocator expansion, not independent user collateral (user vaults roughly flat at \u2248$461M). As a result the headline surplus thinned from +14.8pp to +1.3pp (headline CR 114.8% \u2192 101.3%), the independent/ex-HTX CR fell from 34.7% \u2192 29.6%, and HTX\u2019s share of backing rose from 69.8% \u2192 70.8%. The \u201cimproving, HTX-share-declining\u201d trend noted in the April review has reversed \u2014 USDD is now marginally more HTX-dependent with a th",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/usde/",
+      "http": "200",
+      "response_sha256": "9a19ec7895621e50dad13c7b73958614ec3571fe359362989cb58f99e23c8c08",
+      "title": "USDe \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "USDe targets one dollar through managed reserves, hedging and eligible primary issuance/redemption. Its business includes crypto/noncrypto basis trades, stablecoins, lending and RWAs; it is not a simple segregated bank-dollar token or only an ETH/perpetual hedge. The selected issuer marks put coverage below par before the reported reserve fund and above par including it. Independent current custody, hedge effectiveness and loan-level recovery remain unverified. Primary redemption is conditional and restricted to eligible Mint Users. Concentrated execution/control paths and off-chain settlement remain material. The selected evidence does not establish a new material realized loss. The grade covers Ethereum ; remote representations require their own scoped assessments; Base retains its separate November18 assessment.",
+      "early_yield_terms": [
+        "lending"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/usdg/",
+      "http": "200",
+      "response_sha256": "b29c29a635e6c2a8d790d337dc4105f5d5d24fe3604d884b8413746c46643a5a",
+      "title": "USDG \u2014 Risk Report",
+      "status": "no yield-language match; review if product pays yield",
+      "summary_excerpt": "USDG is Paxos Global Dollar, issued against dollar-denominated reserves. A holder can sell it on an available market or seek direct redemption if eligible. Access to that redemption, the network it uses and administrative controls all matter independently of the reserve balance.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/usdm/",
+      "http": "200",
+      "response_sha256": "a5eaa45232d2e5a7115c5a2b6c7566d6809c3cb15d79f159230223266b50e9c4",
+      "title": "USDm \u2014 Risk Report",
+      "status": "no yield-language match; review if product pays yield",
+      "summary_excerpt": "USDm is Mento\u2019s dollar stablecoin. It uses a shared reserve and oracle-priced exchange pools. A holder\u2019s ability to exit depends on the pool\u2019s available assets and the route\u2019s trading limits. A reserve asset can count toward an accounting estimate even when converting it to cash would take several steps.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/usdp-parallel/",
+      "http": "200",
+      "response_sha256": "a640593a051f3d168bbcde92173a4209277343527c4c91b435c0e83319368f2c",
+      "title": "USDp (Parallel) \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "USDp keeps its $1 peg through a module called the Parallelizer \u2014 a swapper that mints USDp against approved collateral and lets you redeem USDp back into any reserve asset at oracle value, backstopped by a protocol insurance fund. Because redemption is into the underlying collateral (not a market sell), the redemption path \u2014 not the small secondary market \u2014 is the real exit. The peg has held tightly in practice: it currently trades around $0.9995 , and its lowest-ever close was $0.9837. One data note: some price trackers show a \u201c$2.25 all-time high\u201d dated 4 November 2025. That is a thin-pool junk print from the day of the broader Stream Finance crisis, not a real premium \u2014 ignore it. The whole stack is audited by Certora (formal verification) and Bail Security , with live Hypernative monitoring \u2014 a stronger security posture than most assets this size.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/usds/",
+      "http": "200",
+      "response_sha256": "12c7fab639d5c175ea80c9996f6c1e3c1d4d1c4540528b7315226788ec1c9208",
+      "title": "USDS \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "USDS is Sky Protocol\u2019s dollar-targeting stablecoin and converts at par with DAI through the protocol\u2019s conversion mechanism. Both tokens draw on the same collateral and accounting system. The USDC LitePSM provides another exchange route, subject to inventory, configuration and execution conditions. The November 25 snapshot reports $7.527B combined DAI/USDS supply and $7.634B reported book backing . The resulting 101.42% book-backing ratio differs from the 99.48% Vow-buffer indicator . Neither establishes independently realizable collateral or unlimited holder exits. The 7.0 provisional overall reflects the established mechanism and scoped code assurance alongside collateral, allocator and governance dependencies. Contract & Admin remains 7.0 provisionally : selected audited files match deployed source, while a mutable governance delay and incomplete authority/build coverage constrain assurance.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/usdt/",
+      "http": "200",
+      "response_sha256": "99b37bc06b6ef6272dc86bb68041993b329600480969d5fa541b8fc25d92bb12",
+      "title": "USDT \u2014 Risk Report",
+      "status": "no yield-language match; review if product pays yield",
+      "summary_excerpt": "USDT is Tether\u2019s dollar stablecoin. Most holders sell it on an exchange or through an on-chain market. Direct issuer redemption has separate account requirements. The depth of those markets helps holders trade, while reserve valuation, issuer access and contract controls determine what happens in a disruption.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/usg/",
+      "http": "200",
+      "response_sha256": "a64b22f151e8a4aae0054a0397f4ec8af36abd5a2f1001cff336dbfd008db370",
+      "title": "USG \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "USG is Tangent Finance\u2019s Ethereum stablecoin, borrowed against productive collateral in isolated markets. PegKeepers and borrower incentives support its dollar peg. Holders have no direct redemption into borrower collateral; practical exits depend on secondary liquidity. Correlated LP collateral, persistent historical discounts and concentrated administration drive risk.",
+      "early_yield_terms": [],
+      "early_source_terms": [
+        "borrower"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/uspc/",
+      "http": "200",
+      "response_sha256": "df8f2ff1eeb1359de674676de5f82a52f176bc7fc0353f6d263875b6b26ab4e7",
+      "title": "USPC (Coinshift) \u2014 Retail Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "USPC is Coinshift\u2019s new institutional-credit product (distinct from its csUSDL/csUSDC line). It tokenizes access to a discretionary portfolio of two AAA money-market funds (BlackRock ICS USD Liquidity, Fidelity ILF USD) plus Apollo\u2019s tokenized credit fund (ACRED), wrapped as a transferable BVI structured note (\u201ciUSPC\u201d) and an ERC-4626 share (\u201cUSPC\u201d) that DeFi protocols can compose. It is live on Curve paired with Frax\u2019s frxUSD and on Spectra as a fixed-rate market maturing 02 Jul 2026. The collateral quality and regulatory wrapper (FINMA manager, FCA custodian) are materially stronger than typical on-chain \u201csynthetic dollars.\u201d The risk for an on-chain holder is everything around the assets: a \u2248$18.5M product about five months old whose supply roughly tripled since late May while secondary depth shrank, a single \u2248$434K Curve pool with negligible trading as the only retail exit (now ~2.3% of supply), primary redemption that is institutional/gated and 20%-quarterly-liquid, and both token contracts being upgradeable proxies whose admin keys ultimately resolve to one EOA behind a 36-hour timelock. The 4.0/10 score is sized to the on-chain exit path, not to the backing quality. An eligible institution that can KYC and redeem at NAV through the primary path sees a fundamentally different risk profile than an on-chain holder relying on the secondary pool \u2014 for that institution, the 8.5/10 Underlying axis is the dominant one. This report is written for the latter. Frame check: USPC is",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/wbtc/",
+      "http": "200",
+      "response_sha256": "603c7e25876f998f208592d196ba511640e95d305aadfcbaffa82cdaee3b58bf",
+      "title": "WBTC \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "WBTC represents Bitcoin held through a custody and approved-merchant system. Published reserve addresses independently match indexed Bitcoin balances, while ordinary holders generally rely on secondary markets or merchant access for exit. Custody accountability, complete liabilities and enforceable holder rights remain material uncertainties. The assessed Ethereum token is WBTC , 0x2260fac5e5542a773aa44fbcfedf7c193bc2c599 .",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/weeth/",
+      "http": "200",
+      "response_sha256": "05373db1b39bf93dd6cbeca8478b6614e4327d2d59cb9e5cf2afb0577e8465e3",
+      "title": "weETH \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "weETH wraps a share in ether.fi\u2019s pooled staked ETH. Your weETH balance stays fixed while the amount of eETH it represents can change. To get native ETH, you still need a buyer or a funded withdrawal route. The wrapper\u2019s accounting can reconcile even when a large ETH payout is unavailable.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/wsteth/",
+      "http": "200",
+      "response_sha256": "ad3c54af217f62518105c5f889642114de7172a4c698a6533fd40780587706f2",
+      "title": "wstETH \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "wstETH lets you hold Lido\u2019s staked ether without your token balance changing each day. Staking rewards generally increase the amount of stETH each token represents. To spend the proceeds as ether, you still need to sell or go through Lido\u2019s withdrawal process.",
+      "early_yield_terms": [
+        "rewards",
+        "staking"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/wylds/",
+      "http": "200",
+      "response_sha256": "986def0b6cb8e7a5f12f74f9153e1817f2d9598f50b7825a884fcd2f492ba6d0",
+      "title": "wYLDS \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "wYLDS is a Hastra token linked to pooled Backing Assets under the platform terms. The documented backing can include direct YLDS certificates, deployed lender interests, receivables, agent/collateral rights and recoveries . It is not documented as an exclusively idle portfolio of Treasury-backed FCC certificates. PRIME is the related staked position described as HELOC lending participation. The legal definitions do not establish today\u2019s funded mix or reclassify older pooled Automobile/other receipt measurements. Both the asset chain and enforceable holder rights require their own evidence.",
+      "early_yield_terms": [
+        "lender",
+        "lending"
+      ],
+      "early_source_terms": [
+        "treasury"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/yzpp/",
+      "http": "200",
+      "response_sha256": "72a73d19d283720d6c3fb367cc3bc5156bd7a3f8e225961be098526328472c3d",
+      "title": "yzPP \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "High risk \u00b7 2.5/10 yzPP \u2014 the Yuzu Protection Pool \u2014 is a first-loss junior tranche. An ERC-4626 vault on Plasma, denominated in USDT0 , whose function is to absorb losses before the collateral pool behind Yuzu\u2019s stablecoin does. \u26a0\ufe0f It is designed to lose money before anyone else does. That is not a flaw in the product; it is the product. Losses hit yzPP first, and that is what allows yzUSD to hold a collateralization ratio above 100%.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/yzusd/",
+      "http": "200",
+      "response_sha256": "cb981320d55a3f8c6baff88fe2c49ac6c51d1b798f12cd92632ac655ee385b21",
+      "title": "yzUSD \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "Significant risk \u00b7 4.0/10 (3.0/10 on Monad) The 4.0 sits above its own six-axis mean \u2014 4.0 against 3.92 \u2014 by a rounding margin; the axes are current and the headline is the judgement call. \u26a0\ufe0f What is current and what is not. The on-chain figures below \u2014 supply, the vault relationship, the authority split and the reserve address \u2014 were measured 2026-08-29 . The rest of the body, including the strategy description and the redemption mechanics, dates from 2026-06-08 and has not been re-read. The card shows both dates.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/zchf/",
+      "http": "200",
+      "response_sha256": "816ec777787194dbd75f5575be702113f99ea34987824cd92390eea3c1044ea4",
+      "title": "ZCHF \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "ZCHF is borrowed against collateral through Frankencoin. Borrowers declare liquidation prices, while challengers and auctions provide price discovery instead of a conventional price feed. Tokenholders seek liquidity through markets; holding ZCHF does not give a fixed CHF repayment right against an issuer or the participation rights of FCS/FPS. The publisher\u2019s November 25, 2026, 12:10 UTC transparency snapshot reports 32.66M ZCHF circulating , CHF 43.00M marked collateral , about 1.32 CHF per ZCHF , and 3.68M ZCHF protocol equity . These are aggregate publisher figures, not independently established liquidation proceeds, cash reserves or contemporaneous per-position solvency. Private-company collateral, its administrative controls and market liquidity remain important to recoverability.",
+      "early_yield_terms": [],
+      "early_source_terms": [
+        "borrowers"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/vaults/superweth/",
+      "http": "200",
+      "response_sha256": "ea3c13d41b3cb490e2d849a06ddef603d8bd87155dbe5c9b7099bee6132ac304",
+      "title": "superweth",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "Concentrated ETH lending strategy; withdrawals require manager execution. Initial review, with no numeric rating assigned. This is the Ethereum superWETH vault, also called superETH, not its Pendle PT and not Superform\u2019s governance token. At block 26,280,873 , October 27, 2026 01:52:23 UTC , it reported 904.604262 WETH . Roughly 77.08% was in Gauntlet WETH Prime and 94.75% in three Morpho Vault V2 sources. Three curator brands provide limited economic diversification: 73.01% of the outer vault traces to wstETH-backed loans, including two markets using the same oracle. All five funded Morpho markets and 205 borrower positions were examined. Their reread balances reconcile to 100% of each market\u2019s borrow shares . No position was oracle-liquidatable or unsecured after modeled interest accrual at this block. That is a snapshot result, not a guarantee: the smallest health factor is approximately 1.00028 , and substantial debt sits within 5% of the liquidation line. Secondary collateral-sale execution, oracle construction and complete control paths remain incomplete; a numeric rating would overstate review completeness. The current strategy pointer was read from the vault; it was not assumed from the old watch wallet. Nineteen sources are approved, but only three had nonzero share balances. All reported funded sources use WETH as their asset.",
+      "early_yield_terms": [
+        "accrual",
+        "interest",
+        "lending"
+      ],
+      "early_source_terms": [
+        "borrower"
+      ]
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/cbeth/",
+      "http": "200",
+      "response_sha256": "973bf74ef402bd400028a710199d4f96b304878dac4e6691c4b1c18f5489b8b8",
+      "title": "cbETH \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "cbETH represents ether staked through Coinbase. Rewards can increase the ETH each token represents, while staking penalties can lower it. A market buyer may pay a different amount. Using Coinbase to unwrap or redeem requires an eligible account and may deliver staked ETH before spendable ETH.",
+      "early_yield_terms": [
+        "rewards",
+        "staking"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/vaults/ipor-reth-liquity-lp-carry-ethereum/",
+      "http": "200",
+      "response_sha256": "7f6cbdf285a77dc8013a55ad4d10b164336ebf5994bbfac69c1f701fa7bf860f",
+      "title": "rETH Liquity LP Carry \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "rETH Liquity LP Carry is an IPOR Fusion vault on Ethereum . Its registered accounting and deposit asset is WETH , not rETH. Depositors hold a managed-vault claim; the rETH/Liquity name describes a mandate and does not establish the present composition of the portfolio. A carry strategy can depend on several assets and venues even when its accounting is denominated in WETH. Current funded rETH, Liquity, LP and borrowing exposures require a position-level reconciliation.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/vaults/ipor-tau-cbeth-dynamic-looping-base/",
+      "http": "200",
+      "response_sha256": "a2cec4eb680be4a398527babed2e9babf11897196c8f9b7ad3b4762604d31341",
+      "title": "TAU cbETH Dynamic Looping \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "TAU cbETH Dynamic Looping is an IPOR Fusion vault on Base . Depositors hold a claim on a managed strategy whose registered accounting asset is cbETH . The strategy combines staked-ETH exposure and borrowing; its selected book is concentrated in an Aave account. Account-level leverage and liquidation sensitivity are separate from the vault-wide result for depositors. cbETH itself adds Coinbase staking, conversion-rate and account-based redemption dependencies. A vault withdrawal and a later exit from cbETH are separate steps. The tested pinned vault redemption reverted; an underlying cbETH swap simulation does not establish a paid vault exit.",
+      "early_yield_terms": [
+        "staking"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/siusd/",
+      "http": "200",
+      "response_sha256": "c567f37e20eb8b14ce82d94b3431bc0ee8200972fda248c5acf3c8c333c5ace6",
+      "title": "siUSD \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "siUSD earns yield through iUSD held by InfiniFi\u2019s StakedToken. Its value depends on the underlying investment portfolio and protocol accounting. Converting siUSD to iUSD and receiving final USDC are separate steps; limited liquid funding can create FIFO redemption claims. The ordinary coded loss branch places locked and unwinding claims before siUSD-held receipts, providing a conditional junior layer. It is not immutable protection, legal insolvency priority or independently verified dollar recovery. Underlying credit valuation, remote claims and actual holder cash access remain material uncertainties. The assessed Ethereum token is siUSD , 0xdbdc1ef57537e34680b898e1febd3d68c7389bcb . Direct underlying: iUSD. Other chains, separate PT/SY routes and lending-vault positions are outside the grade.",
+      "early_yield_terms": [
+        "lending",
+        "yield"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/susn/",
+      "http": "200",
+      "response_sha256": "62424925dadab0d4d6dbd8c9d2cfc6d5e8ae102ac90e4f130804efae74616fd8",
+      "title": "sUSN \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "sUSN accrues yield through USN and is not fixed-dollar principal. Unstaking to USN, selling the shares and redeeming eligible USN for supported stablecoins are separate exit paths. The staking and issuer terms permit restrictions and losses that matter alongside the reported reserve portfolio. The reserve portal reports concentrated FTAC credit exposure and a thin excess of gross reserves over circulation. Those disclosures improve visibility without independently establishing net asset value, unencumbered equity or holder-accessible cash. Primary settlement remains unverified. The assessed Ethereum token is sUSN , 0xe24a3dc889621612422a64e6388927901608b91d . Direct underlying: USN. Base sUSN, other remote receipts, PT/SY products and lending-vault positions do not inherit this grade.",
+      "early_yield_terms": [
+        "accrues",
+        "lending",
+        "staking",
+        "yield"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/xaut/",
+      "http": "200",
+      "response_sha256": "07ea48860d50dabe31b81413b47957ef1fe8b1ba5979c4980b262a5cb0f50e2f",
+      "title": "XAUt \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "Ethereum XAUt is an issuer-controlled token representing a documented allocated-gold interest. Dated BDO reserve assurance and finite secondary quotes support its backing and tradability. Physical redemption requires approved customers and whole bars; title/enforcement, current custody and complete stressed recovery are not independently established. A source-bound 3-of-6 controller can mint, block, burn blocked balances and upgrade without an established on-chain notice delay. These are current assessed risks, not a finding of missing gold.",
+      "early_yield_terms": [
+        "interest"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/cusd/",
+      "http": "200",
+      "response_sha256": "322d09352767df42375c3c864925eb577063761a8921217b0c83335c803ef733",
+      "title": "cUSD \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "Cap\u2019s cUSD targets one dollar. Cap holds reserves in USDC, lends part of them to approved operators and invests much of the remainder. A holder who wants USDC depends on the reserve\u2019s ability to recall those investments or find enough other liquidity.",
+      "early_yield_terms": [
+        "lends"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/stcusd/",
+      "http": "200",
+      "response_sha256": "8fb972270ab379ceb6226d179a17efe9cfcb856948985c2a08d44ed693f4e66f",
+      "title": "stcUSD \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "stcUSD is a share claim denominated in cUSD . Its accounting conversion can accrue while cUSD\u2019s credit risk, reserve liquidity and accessible cash exits remain separate questions. One share is not a promise of one dollar, and a preview is not a successful holder withdrawal. The public November 26 01:47:35 UTC book records 53.881985M cUSD in assets and 49.321211M shares , or 1.092470853 cUSD per share . A separate later Ethereum preview quoted cUSD proceeds; it did not test the subsequent cash conversion.",
+      "early_yield_terms": [
+        "accrue"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/vaults/stcusd/",
+      "http": "200",
+      "response_sha256": "04990d03d7e34c68a4db81212c810e27c1da13eb15f000ad26148e02841f0998",
+      "title": "stcUSD",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "Cap savings vault An ERC-4626 share denominated in cUSD. Native conversion history in cUSD per share. Total return remains unmeasured. Native NAV is not a stcUSD market price or dollar cash quote.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/stusds/",
+      "http": "200",
+      "response_sha256": "65831b5aa010a9d3ec105d0212dee4b2b3dbb0ac2b08d6844160172adee5cc69",
+      "title": "stUSDS \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "stUSDS is loss-bearing capital supporting borrowing against SKY. Its holders can suffer principal cuts and withdrawal restrictions. It is economically different from sUSDS savings. Sky product definition stUSDS can protect the core system by surrendering USDS to cover liquidation shortfalls. That protection has limits: capital can be exhausted, auctions can be unavailable, and the share yield itself creates debt against Vow. A stUSDS loss does not automatically impose an equal loss on sUSDS or USDS. Core exposure depends on actual debt settlement, recovery and available system resources. At the November 27 Ethereum recheck, native withdrawal headroom still rounded to zero and the reviewed auction remained stopped. Physical USDS and an indicative share discount do not establish available redemption proceeds or restored recovery. The separate proposal for a 25M USDS transfer had not passed when checked. These are dated observations, not a new full verification.",
+      "early_yield_terms": [
+        "yield"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/ethplus/",
+      "http": "200",
+      "response_sha256": "6c0ccfaa6a2a5165bc38284b183a802343a583985673052d52f340963489c127",
+      "title": "ETH+ \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "ETH+ is a token backed by a basket of ether staking receipts. It targets exposure that accrues in ETH. You can sell it on a market or redeem it for the basket receipts, then convert those receipts separately. The basket and the markets that serve exits can come under pressure together.",
+      "early_yield_terms": [
+        "accrues",
+        "staking"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/usdtb/",
+      "http": "200",
+      "response_sha256": "3bc5d34c09ce0307bc88c43530f8d56327220b015e895809b138239ae52e5f7b",
+      "title": "USDtb \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "Ethereum USDtb is a reserve-backed dollar token whose sole issuer/obligor is Anchorage Digital Bank, N.A. Dated Deloitte reserve examination supports high-quality BUIDL/cash backing, and finite Ethereum quotes show near-dollar secondary realization at the measured sizes. Primary redemption is restricted to bank Clients. Concentrated token/upgrade authority without a verified on-chain multisig/timelock, concentrated fund dependencies and unmeasured current global coverage limit the grade. No new material reserve shortfall is established.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/vaults/gmx-glv-usdg/",
+      "http": "200",
+      "response_sha256": "ad01289566cb53c3e415a5827be4db17ade54f151c0eeb475f2e56d4bdf9794e",
+      "title": "gmx-glv-usdg",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "The GMX Dollar Vault holds GM market shares on Arbitrum. LP returns depend on fees and trader PnL across markets that share USDG, pricing and execution dependencies. The assessment covers the USDG GLV share at 0x4cd5a94a30876320ac65f2e192493ee476f13866 . Withdrawals depend on available inventory in the chosen market and subsequent keeper execution.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/usd1/",
+      "http": "200",
+      "response_sha256": "83eee3eb10347e808301fa6fa094f5f19b4b0c4438f1d738830cfa2d85fdb7dc",
+      "title": "USD1 \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "USD1 traded close to par on Binance during the seven days through December 17. The November 28 dislocation remains relevant because primary redemption requires eligible access and large market exits depend on the route. The latest listed reserve examination covers October 31. Its adjusted excess was just 0.012% of the broader token count. Current reserve coverage and cash settlement remain unverified. Immediate upgrade authority also limits the score.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/reports/oeth/",
+      "http": "200",
+      "response_sha256": "86412bbc7d02cf22617b9944366b5441e81d7e475d58447d7b285950e79365a7",
+      "title": "OETH \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "OETH is an ETH-denominated rebasing token. This assessment covers native Ethereum OETH at 0x856c4efb76c1d1ae02e20ceb03a2a6a08b0b8dc3 . The wOETH wrapper and Base superOETHb have separate risk scopes. Current reported vault accounting reconciles, and the observed small withdrawal queue was funded. The accounting includes a substantial mint-enabled AMO whose external backing and self-issued liability treatment were not independently reconciled. Immediate strategist powers, four unresolved Safe modules and conditional exits limit confidence. The checked evidence does not establish an unconditional ARM exit at par.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "staging",
+      "route": "https://staging.tidresearch.com/vaults/srusdat/",
+      "http": "200",
+      "response_sha256": "f2a55298a49c84140d8bc2cbbf50ee3cfd17f0655a90cd2634f6703a4474e431",
+      "title": "srUSDat \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "srUSDat is Strata\u2019s senior claim in a Senior/Junior structure. Recognized losses follow the protocol\u2019s accounting waterfall before reaching Senior. The Monad share adds transport and destination dependencies to that claim; a matched balance is not proof that an exit has settled in cash. This is distinct from Saturn sUSDat and USDat itself. Those asset reports explain related exposures; they do not grade the Strata senior tranche or its bridge. Ethereum\u2019s 4.0 judgment does not extend to Monad.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/usdc/",
+      "http": "200",
+      "response_sha256": "cd2b56efb2c4a7912beda53a0efd2bb757a8fbdf5cd76d575359ce0032b5198e",
+      "title": "USDC \u2014 Risk Report",
+      "status": "no yield-language match; review if product pays yield",
+      "summary_excerpt": "USDC is Circle\u2019s dollar token. You can sell it to another trader or, if eligible for Circle Mint, redeem it through Circle. The price can move away from one dollar when buyers or redemption channels are unavailable. Reserve quality, access to the banking system and control of the token contract all matter.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/strcx/",
+      "http": "200",
+      "response_sha256": "aa8170011a2b08f8e31b0bb45e7196118e90b5dc5c7c58785a5a8e8234b8fd92",
+      "title": "STRCx \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "STRCx is a tracker certificate on Strategy\u2019s STRC preferred stock. It adds a token issuer, custody and conversion rules between you and the security. You can lose money if STRC falls, if the wrapper cannot pass on proceeds, or if you cannot sell at the price or size you need.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/sfrxusd/",
+      "http": "200",
+      "response_sha256": "6640fa81802d62046be073faa1da4704b421c42eec13bf8c3db25cc1c4cebf10",
+      "title": "sfrxUSD \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "sfrxUSD is a savings share whose claim accrues in frxUSD. A higher conversion rate means a share represents more frxUSD. It does not guarantee what those tokens are worth in dollars or when an Ethereum holder can receive them through a cross-chain withdrawal.",
+      "early_yield_terms": [
+        "accrues"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/strc/",
+      "http": "200",
+      "response_sha256": "7e5bab5ee6c397cfdf4c397267c8b429a3981602e87b3d62fedb349dfd722ea0",
+      "title": "STRC \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "Raw STRC is Strategy preferred equity with an exchange exit and declared distributions. It has no ordinary cash-redemption right or direct right to withdraw corporate BTC. Overall: 3.0/10 , where higher means safer. Issuer funding durability remains binding despite demonstrated common-equity access and a meaningful service reserve. The current declaration establishes December\u2019s daily record schedule and $1.00 per-share total. It does not establish future receipt, a permanent 12% rate, an unconditional $100 exit or wrapper pass-through. This report concerns the listed security; tokenized wrappers require separate analysis.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/gho/",
+      "http": "200",
+      "response_sha256": "be6f08380d624ddb41db0c5b37a2c0219e4c79896351b075f5b75d0a20d2d1d6",
+      "title": "GHO \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "GHO is Aave\u2019s dollar stablecoin. Borrowers can create it against collateral, and approved contracts can issue it through other routes. A holder who wants dollars usually needs a market buyer or a stability module with enough of the desired stablecoin.",
+      "early_yield_terms": [],
+      "early_source_terms": [
+        "borrowers"
+      ]
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/ausd/",
+      "http": "200",
+      "response_sha256": "3d2f2277fd2a8f73a3a78a81a5acea744d67843e77283776380140bf745be5f0",
+      "title": "AUSD \u2014 Risk Report",
+      "status": "no yield-language match; review if product pays yield",
+      "summary_excerpt": "AUSD is Agora\u2019s dollar token. A holder can sell it on a market, use an available reserve-linked swap or apply to redeem with the issuer. The reserve supports the dollar claim. What a holder receives also depends on the route, its available assets and account eligibility.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/siusd/",
+      "http": "200",
+      "response_sha256": "df511728ed6da7f910fc9d81f3369f1b0ef113a727e436376a383bea4c337571",
+      "title": "siUSD \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "siUSD earns yield through iUSD held by InfiniFi\u2019s StakedToken. Its value depends on the underlying investment portfolio and protocol accounting. Converting siUSD to iUSD and receiving final USDC are separate steps; limited liquid funding can create FIFO redemption claims. The ordinary coded loss branch places locked and unwinding claims before siUSD-held receipts, providing a conditional junior layer. It is not immutable protection, legal insolvency priority or independently verified dollar recovery. Underlying credit valuation, remote claims and actual holder cash access remain material uncertainties. The assessed Ethereum token is siUSD , 0xdbdc1ef57537e34680b898e1febd3d68c7389bcb . Direct underlying: iUSD. Other chains, separate PT/SY routes and lending-vault positions are outside the grade.",
+      "early_yield_terms": [
+        "lending",
+        "yield"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/usde/",
+      "http": "200",
+      "response_sha256": "d944647db030b4abde59e31eb5bbb51b06f77a3acde841b82c959cc7510bbaf7",
+      "title": "USDe \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "USDe targets one dollar through managed reserves, hedging and eligible primary issuance/redemption. Its business includes crypto/noncrypto basis trades, stablecoins, lending and RWAs; it is not a simple segregated bank-dollar token or only an ETH/perpetual hedge. The selected issuer marks put coverage below par before the reported reserve fund and above par including it. Independent current custody, hedge effectiveness and loan-level recovery remain unverified. Primary redemption is conditional and restricted to eligible Mint Users. Concentrated execution/control paths and off-chain settlement remain material. The selected evidence does not establish a new material realized loss. The grade covers Ethereum ; remote representations require their own scoped assessments; Base retains its separate November18 assessment.",
+      "early_yield_terms": [
+        "lending"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/apxusd/",
+      "http": "200",
+      "response_sha256": "c2c684efe00ce2719426f9ea7e62d196a4f9884693b812faba30942637a8fce8",
+      "title": "apxUSD \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "apxUSD is Apyx\u2019s non-yield-bearing dollar token, supported by cash/equivalents and preferred-security exposure including raw or wrapped STRC. apyUSD is the separate yield-bearing wrapper. Reserve quality depends on the amount, valuation and custody of each sleeve. Reported corporate cash does not independently verify Apyx\u2019s reserve coverage.",
+      "early_yield_terms": [
+        "yield"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/usds/",
+      "http": "200",
+      "response_sha256": "0a6fc8295a4613d14dedfd36a768ee6ea72165d9ebc6394f2853ce6358c1bf9b",
+      "title": "USDS \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "USDS is Sky Protocol\u2019s dollar-targeting stablecoin and converts at par with DAI through the protocol\u2019s conversion mechanism. Both tokens draw on the same collateral and accounting system. The USDC LitePSM provides another exchange route, subject to inventory, configuration and execution conditions. The November 25 snapshot reports $7.527B combined DAI/USDS supply and $7.634B reported book backing . The resulting 101.42% book-backing ratio differs from the 99.48% Vow-buffer indicator . Neither establishes independently realizable collateral or unlimited holder exits. The 7.0 provisional overall reflects the established mechanism and scoped code assurance alongside collateral, allocator and governance dependencies. Contract & Admin remains 7.0 provisionally : selected audited files match deployed source, while a mutable governance delay and incomplete authority/build coverage constrain assurance.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/susdai/",
+      "http": "200",
+      "response_sha256": "7d4fd527ac3f309626be6b51dc97e03f76e84d692d21cd78e1ea3ab67aa11858",
+      "title": "sUSDai \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "December accounting is newer than the November 6 loan evidence. Current arrears, collections, funded queue capacity and executable primary withdrawals remain unverified. sUSDai is a vault position obtained through USDai , with exposure to an idle reserve and GPU/equipment loan-payment rights. It is not a fixed-dollar stablecoin or a direct ownership claim on hardware. Loan performance, valuation, agent enforcement, cash availability and administrative controls all affect what a share can realize. Current documents describe cash-limited global 30-day FIFO redemption epochs , with partial or unfilled requests carrying forward. Current loan-specific reserves and warranty capacity remain unknown, and live sCHIP first-loss protection is not established.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/usdg/",
+      "http": "200",
+      "response_sha256": "1f9cc97de97e05e4a2421bb70a406e2de7e84547841c3aa1d1a06734984e6d59",
+      "title": "USDG \u2014 Risk Report",
+      "status": "no yield-language match; review if product pays yield",
+      "summary_excerpt": "USDG is Paxos Global Dollar, issued against dollar-denominated reserves. A holder can sell it on an available market or seek direct redemption if eligible. Access to that redemption, the network it uses and administrative controls all matter independently of the reserve balance.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/susde/",
+      "http": "200",
+      "response_sha256": "a5c8133d7590f916ebbf24f6f238a67bf149033a7e7a3ad42dba10a3bc375165",
+      "title": "sUSDe \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "sUSDe is a share of Ethena\u2019s staking vault. You deposit USDe and earn a share of the income Ethena distributes. You can earn more USDe per share and still lose dollars if USDe falls in price.",
+      "early_yield_terms": [
+        "staking"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/pyusd/",
+      "http": "200",
+      "response_sha256": "5772bfaf5da61a1de8dbf6ea26a349059e68f1cfd3e36f646ab72b2c59510b99",
+      "title": "PYUSD \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "PYUSD is a dollar token issued by Paxos Trust Company, N.A. PayPal offers a way to hold and use it. A holder can sell on a market or use a direct redemption route if the applicable service provider and account let them. The reserves support the dollar claim, while market depth and eligibility determine what an individual holder can receive.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/zchf/",
+      "http": "200",
+      "response_sha256": "c9a4ef677bb639babedd5bf6f33b7530877df4a62bed2353e1c8912c48ce36e4",
+      "title": "ZCHF \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "ZCHF is borrowed against collateral through Frankencoin. Borrowers declare liquidation prices, while challengers and auctions provide price discovery instead of a conventional price feed. Tokenholders seek liquidity through markets; holding ZCHF does not give a fixed CHF repayment right against an issuer or the participation rights of FCS/FPS. The publisher\u2019s November 25, 2026, 12:10 UTC transparency snapshot reports 32.66M ZCHF circulating , CHF 43.00M marked collateral , about 1.32 CHF per ZCHF , and 3.68M ZCHF protocol equity . These are aggregate publisher figures, not independently established liquidation proceeds, cash reserves or contemporaneous per-position solvency. Private-company collateral, its administrative controls and market liquidity remain important to recoverability.",
+      "early_yield_terms": [],
+      "early_source_terms": [
+        "borrowers"
+      ]
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/frxusd/",
+      "http": "200",
+      "response_sha256": "030fd7e8ccf92ef598d7be1dbbc57a574efef416061725ce7909953ae986a02f",
+      "title": "Frax USD (frxUSD) \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "frxUSD is Frax\u2019s dollar stablecoin, issued by Frax Inc and backed primarily by tokenized Treasury funds and bank cash. It is distinct from legacy FRAX; staking into sfrxUSD adds a separate vault and strategy exposure. The issuer\u2019s November 27 03:43:47 UTC balance sheet reports $94.843m in assets against $91.890m in global liabilities , or 103.2130% coverage . A later partial on-chain verifier observes $92.738m in modeled assets , equivalent to 100.9228% of that separately timed issuer liability figure. This is a cross-clock comparison, not independently established global coverage. Reserve concentration, access to custodians, immediate owner balance controls and incomplete remote liability reconstruction are the central risks. Available inventory and indicative market quotes do not establish settled redemption proceeds.",
+      "early_yield_terms": [
+        "staking"
+      ],
+      "early_source_terms": [
+        "treasury"
+      ]
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/fxusd/",
+      "http": "200",
+      "response_sha256": "c2cbb7658c236720a754dc0e11ce5c9d29c0af12375bd3ed39b715a0615e4919",
+      "title": "fxUSD \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "fxUSD is debt issued against collateralized positions. Marked collateral exceeds the enumerated pool debt, but recovery depends on collateral prices, liquidation execution and conditional redemption. At the November 27 observation the manager was unpaused while the primary redemption price-state gate was closed. Secondary quotes offer a separate, indicative exit.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/susds/",
+      "http": "200",
+      "response_sha256": "9626ef0b85c400dac53b706728d8fb2cf68c75798df47c324a7151284dfd973a",
+      "title": "sUSDS \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "sUSDS is an ERC-4626 savings share whose accounting value accrues in USDS at the governance-set Sky Savings Rate. It is a variable claim on the shared USDS system, not a separate Treasury reserve or bank deposit. The November 25 snapshot reports 1.735B shares , 1.939B USDS in accounting assets and 1.11752071 USDS per share . The observed headline savings rate was 3.80% . These are dated accounting and rate observations, not a promise of future yield or executable USDC proceeds. The 7.0 provisional overall incorporates the underlying USDS exposure and the wrapper\u2019s own authority and execution limits. Redemption into USDS is separate from converting that USDS to USDC. Contract & Admin remains 7.0 provisionally , with exact selected-file assurance and unresolved installed-build and authority coverage.",
+      "early_yield_terms": [
+        "accrues",
+        "yield"
+      ],
+      "early_source_terms": [
+        "treasury"
+      ]
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/crvusd/",
+      "http": "200",
+      "response_sha256": "3494c0d6d4992097816e1131959f1cea01808287ad8a77fc6f9d59e1181c85c3",
+      "title": "crvUSD \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "crvUSD is a stablecoin that Curve aims to keep near one US dollar. Borrowers can create it by depositing crypto assets. Curve also supplies crvUSD to other markets, including YieldBasis, where traders take leveraged exposure to bitcoin and ether. The main risk is concentration. YieldBasis accounted for 73.13% of deployed crvUSD in the December 21 model. Falling crypto prices can weaken the assets supporting crvUSD just as holders want to sell. Holders normally depend on finding a buyer rather than redeeming coins for dollars at a bank.",
+      "early_yield_terms": [],
+      "early_source_terms": [
+        "borrowers"
+      ]
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/syrupusdt/",
+      "http": "200",
+      "response_sha256": "8ca61aab6d468019220d04c7ceb2c076e78927239e3e25f1801bc569fcf211a2",
+      "title": "syrupUSDT \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "syrupUSDT represents a share of a Maple lending pool. Its reference value accrues in USDT as the pool earns income, and lenders bear credit and strategy losses. Withdrawals depend on available liquidity, processing and eligibility. The Ethereum pool\u2019s accounting assets grew 5.02% between November 19 and 26 while loan principal declined. Credit concentration increased and issuer-mark collateral coverage weakened. Much of the non-principal accounting balance was strategy claims rather than available USDT; withdrawals still depend on cash and processing.",
+      "early_yield_terms": [
+        "accrues",
+        "lenders",
+        "lending"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/susdat/",
+      "http": "200",
+      "response_sha256": "2d1fb8edb06dc2c2b2e08c7a45f32da42f2181be1c907838e0fcb3f59ca314b5",
+      "title": "sUSDat \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "sUSDat is a share in Saturn\u2019s Ethereum vault. You deposit USDat, a stablecoin, and receive shares whose value can rise or fall. The vault seeks income mainly from dividends on STRC, preferred stock issued by Strategy, a company that holds bitcoin. The main risk is how much you can get back and when. On December 16, about 94% of the vault\u2019s reported value depended on an off-chain investment whose holdings and valuation we could not independently verify. The vault held the remaining 6% in USDat. Withdrawals go through a queue, and Saturn charged a 3% redemption fee at the last check.",
+      "early_yield_terms": [
+        "dividends"
+      ],
+      "early_source_terms": [
+        "dividends"
+      ]
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/onyc/",
+      "http": "200",
+      "response_sha256": "406dc4e42c22d836b89fc18ad8521d7524364cbd592a91d807a9783431a876e5",
+      "title": "ONyc \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "ONyc provides tokenized exposure to OnRe\u2019s reinsurance strategy and collateral float. Its accounting value depends on underwriting results, claims and investment returns. Open-access holders and institutional participants have different legal rights: insurer licensing and segregated-account descriptions do not establish ordinary tokenholders as insured participants.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/wsteth/",
+      "http": "200",
+      "response_sha256": "4e4ef2c41fa5df02eb29af579e94436fcf7fc21181561e6781ac1924341a8979",
+      "title": "wstETH \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "wstETH lets you hold Lido\u2019s staked ether without your token balance changing each day. Staking rewards generally increase the amount of stETH each token represents. To spend the proceeds as ether, you still need to sell or go through Lido\u2019s withdrawal process.",
+      "early_yield_terms": [
+        "rewards",
+        "staking"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/scrvusd/",
+      "http": "200",
+      "response_sha256": "e51916c5d283b182ee4e9e5113690cc9306383f34b4e96a9bf2924c11a3d44e8",
+      "title": "scrvUSD \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "scrvUSD is a savings share backed by crvUSD. Rewards can increase the crvUSD each share represents. Redeeming gives you crvUSD, which can still trade below one dollar. To spend the proceeds in another stablecoin you need a separate market exit.",
+      "early_yield_terms": [
+        "rewards"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/xaut/",
+      "http": "200",
+      "response_sha256": "ad32868bc99e31201c9f09b77a95042ac8bb9d8143475f29b9842e90327bce00",
+      "title": "XAUt \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "Ethereum XAUt is an issuer-controlled token representing a documented allocated-gold interest. Dated BDO reserve assurance and finite secondary quotes support its backing and tradability. Physical redemption requires approved customers and whole bars; title/enforcement, current custody and complete stressed recovery are not independently established. A source-bound 3-of-6 controller can mint, block, burn blocked balances and upgrade without an established on-chain notice delay. These are current assessed risks, not a finding of missing gold.",
+      "early_yield_terms": [
+        "interest"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/usg/",
+      "http": "200",
+      "response_sha256": "1c03a7b03c44721b24752d20f6c7f88c954f5cc197d576f21bea052e00bb331b",
+      "title": "USG \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "USG is Tangent Finance\u2019s Ethereum stablecoin, borrowed against productive collateral in isolated markets. PegKeepers and borrower incentives support its dollar peg. Holders have no direct redemption into borrower collateral; practical exits depend on secondary liquidity. Correlated LP collateral, persistent historical discounts and concentrated administration drive risk.",
+      "early_yield_terms": [],
+      "early_source_terms": [
+        "borrower"
+      ]
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/sdola/",
+      "http": "200",
+      "response_sha256": "0590c6cb0f1ed0dc3763a7d3affa20685d04f423ac48ad5a8ba7bc84cd011b61",
+      "title": "sDOLA \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "sDOLA is an ERC-4626 savings wrapper for DOLA. DBR auction proceeds are compounded into DOLA through the DOLA Savings Account and share exchange rate. Unwrapping produces DOLA, after which a holder still needs a dollar exit. Ordinary sDOLA differs from the separate first-loss product jrDOLA.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/dola/",
+      "http": "200",
+      "response_sha256": "360a8ee440c37c0c684785fc43077399c00defe610a340539c66d0a34b2450b1",
+      "title": "DOLA \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "DOLA is Inverse Finance\u2019s debt stablecoin. Borrower collateral and a peg-stability module support different parts of its value and exit mechanisms. Holders depend on lending-market recoveries and available liquidity rather than a general corporate promise to pay dollars. Historic Frontier losses remain relevant to the DAO\u2019s operating record. This targeted revision covers Ethereum DOLA at 0x865377367054516e17014ccded1e7d814edc9ce4 . Remote deployments below are historical context, not renewed observations or equivalent exit assurance.",
+      "early_yield_terms": [
+        "lending"
+      ],
+      "early_source_terms": [
+        "borrower"
+      ]
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/hastra-prime/",
+      "http": "200",
+      "response_sha256": "1cb44632b83346383c3a22c666f0589b2a4181d5207296ea759be48a42371ef7",
+      "title": "Hastra PRIME \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "PRIME represents staked wYLDS participation. Current Hastra documents describe HELOC lending exposure through Figure. The pooled backing definition includes certificates, deployed lender interests, receivables and recoveries; the position depends on credit performance, legal rights and operational settlement as well as the FCC certificate layer. The November 26, 2026, 00:49:43.680081 UTC selected reconstruction reports 538.534M wYLDS supply against 542.647M YLDS and receipt claims , or 100.7639% . 393.846M PRIME supply is reported separately. This is wYLDS book-claim reconstruction, not PRIME coverage, FCC certificate assurance or available withdrawal cash. The pooled receipt mix includes 77.83% home-equity and 21.28% Automobile-labeled claims ; it does not establish PRIME\u2019s allocation or independent loan quality.",
+      "early_yield_terms": [
+        "lender",
+        "lending"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/usdtb/",
+      "http": "200",
+      "response_sha256": "50ff1effe52a0231f417b776790a4eb95d0ab3c777844acb5780fcf4169f9a86",
+      "title": "USDtb \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "Ethereum USDtb is a reserve-backed dollar token whose sole issuer/obligor is Anchorage Digital Bank, N.A. Dated Deloitte reserve examination supports high-quality BUIDL/cash backing, and finite Ethereum quotes show near-dollar secondary realization at the measured sizes. Primary redemption is restricted to bank Clients. Concentrated token/upgrade authority without a verified on-chain multisig/timelock, concentrated fund dependencies and unmeasured current global coverage limit the grade. No new material reserve shortfall is established.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/thbill/",
+      "http": "200",
+      "response_sha256": "103d14390ae69d76f68dad27baf11fb540f78e49c3672908c52e8dd0b82927ac",
+      "title": "thBILL \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "thBILL is a Theo-issued token with a claim on assets and settlement arrangements administered through the protocol. It is also held as a reserve asset by thUSD . Holding thBILL does not itself establish direct ownership of Treasuries or an unconditional cash-redemption right. The bounded November 26 model identifies selected custody claims, predominantly Ethereum Aave and Base Morpho. A modeled Stage A receivable fills the remaining modeled gap. That arithmetic is not evidence that the receivable exists, is acknowledged or can settle.",
+      "early_yield_terms": [],
+      "early_source_terms": [
+        "treasuries"
+      ]
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/bold/",
+      "http": "200",
+      "response_sha256": "9453a52e5fd4ab48615553f069fee600b246a7025b7a732951c91063b460157d",
+      "title": "BOLD \u2014 Risk Report",
+      "status": "no yield-language match; review if product pays yield",
+      "summary_excerpt": "BOLD is Liquity v2\u2019s stablecoin, issued when borrowers deposit WETH, wstETH or rETH into collateralized debt positions called troves. Holders can redeem against protocol collateral without an issuer\u2019s approval. This is a collateral exit with variable fees, not an unconditional cash-dollar repayment promise. The checked core is fixed and has little discretionary administrative reach. That reduces administrative-change risk but prevents in-place repair of faulty code. Correlated ETH backing, oracle-driven shutdown, unequal branch Stability Pool coverage and nonlinear cash exits remain material risks. The assessed Ethereum token is current BOLD , 0x6440f144b7e50d6a8439336510312d2f54beb01d . Legacy Bold at 0xb01dd87B29d187F3E3a4Bf6cdAebfb97F3D9aB98 is a different deployment. Resolve by exact address rather than symbol capitalization. sBOLD is a separately controlled wrapper and does not inherit this assessment.",
+      "early_yield_terms": [],
+      "early_source_terms": [
+        "borrowers",
+        "stability pool"
+      ]
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/apyusd/",
+      "http": "200",
+      "response_sha256": "ec93ee16a38d3b1be4593c8a83763f3bd460a87269aae773df86b4271093fa71",
+      "title": "apyUSD \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "apyUSD is Apyx\u2019s yield-bearing share over apxUSD. Its share value depends on apxUSD\u2019s backing and the wrapper\u2019s accounting and exit mechanics. Receipt claims, fees, payout in apxUSD and any final USDC settlement are distinct steps. The underlying corporate dividend calendar is not a promise of daily wrapper cash delivery.",
+      "early_yield_terms": [
+        "dividend",
+        "yield"
+      ],
+      "early_source_terms": [
+        "dividend"
+      ]
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/thusd/",
+      "http": "200",
+      "response_sha256": "0a8c42c33311c3c5fac4b2624fe82724f09d5538ad0a091b54e343b0e6450568",
+      "title": "thUSD \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "Theo\u2019s thUSD targets one dollar. Its reserve combines Treasury-linked holdings with metal claims and futures. A separate staking token, sthUSD, receives the yield. For a thUSD holder, the main question is whether available buyers or Theo\u2019s redemption process can turn those claims into spendable stablecoins at the desired size.",
+      "early_yield_terms": [
+        "staking",
+        "yield"
+      ],
+      "early_source_terms": [
+        "treasury"
+      ]
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/usdt/",
+      "http": "200",
+      "response_sha256": "c10158f32dc6218122a9e083cdadec2b92e9d4047289ac80794c4345dafe98ef",
+      "title": "USDT \u2014 Risk Report",
+      "status": "no yield-language match; review if product pays yield",
+      "summary_excerpt": "USDT is Tether\u2019s dollar stablecoin. Most holders sell it on an exchange or through an on-chain market. Direct issuer redemption has separate account requirements. The depth of those markets helps holders trade, while reserve valuation, issuer access and contract controls determine what happens in a disruption.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/susn/",
+      "http": "200",
+      "response_sha256": "befce49a9e4e2e488941d7352255a4b1d83da461f0ff5ebc0121bd65552dea15",
+      "title": "sUSN \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "sUSN accrues yield through USN and is not fixed-dollar principal. Unstaking to USN, selling the shares and redeeming eligible USN for supported stablecoins are separate exit paths. The staking and issuer terms permit restrictions and losses that matter alongside the reported reserve portfolio. The reserve portal reports concentrated FTAC credit exposure and a thin excess of gross reserves over circulation. Those disclosures improve visibility without independently establishing net asset value, unencumbered equity or holder-accessible cash. Primary settlement remains unverified. The assessed Ethereum token is sUSN , 0xe24a3dc889621612422a64e6388927901608b91d . Direct underlying: USN. Base sUSN, other remote receipts, PT/SY products and lending-vault positions do not inherit this grade.",
+      "early_yield_terms": [
+        "accrues",
+        "lending",
+        "staking",
+        "yield"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/rlusd/",
+      "http": "200",
+      "response_sha256": "26d82854adc4df580932d20058a8655bf5cd158a95ef2d94b222bc9eeebfbb71",
+      "title": "RLUSD \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "RLUSD is a centralized dollar token supported by segregated reserve assets and issuer redemption arrangements. It launched in December 2024. Its reserve reporting, regulated issuer and market distribution support its use as a settlement token, while holders retain custody, market-access and administrative-control risks. The September signed examination includes an asset-class and Treasury maturity schedule. Ripple\u2019s newer November 19 balance disclosure is a separate issuer report. Neither provides a continuous reserve guarantee, a fresh security certification or proof that a particular holder can redeem immediately.",
+      "early_yield_terms": [],
+      "early_source_terms": [
+        "treasury"
+      ]
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/wylds/",
+      "http": "200",
+      "response_sha256": "7e886cc60552082f0eef6eafcf34d1b457388498ac41b2c8b74f9314d78ec482",
+      "title": "wYLDS \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "wYLDS is a Hastra token linked to pooled Backing Assets under the platform terms. The documented backing can include direct YLDS certificates, deployed lender interests, receivables, agent/collateral rights and recoveries . It is not documented as an exclusively idle portfolio of Treasury-backed FCC certificates. PRIME is the related staked position described as HELOC lending participation. The legal definitions do not establish today\u2019s funded mix or reclassify older pooled Automobile/other receipt measurements. Both the asset chain and enforceable holder rights require their own evidence.",
+      "early_yield_terms": [
+        "lender",
+        "lending"
+      ],
+      "early_source_terms": [
+        "treasury"
+      ]
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/usdm/",
+      "http": "200",
+      "response_sha256": "4090a25f09ad7e04c61db8b837f0cc9e5f3a6dd65bfd1cc1a2d892400500f8ba",
+      "title": "USDm \u2014 Risk Report",
+      "status": "no yield-language match; review if product pays yield",
+      "summary_excerpt": "USDm is Mento\u2019s dollar stablecoin. It uses a shared reserve and oracle-priced exchange pools. A holder\u2019s ability to exit depends on the pool\u2019s available assets and the route\u2019s trading limits. A reserve asset can count toward an accounting estimate even when converting it to cash would take several steps.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/syrupusdc/",
+      "http": "200",
+      "response_sha256": "66699a58b47d431ddfe2af3042fb2126a866d8b7f0ef17f3ab820e8469df15bf",
+      "title": "syrupUSDC \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "syrupUSDC is a share in a lending pool managed through Maple. Borrowers pay interest, which can increase the USDC value of each share. The biggest question for a withdrawing holder is how quickly the pool can turn its loans and other investments back into USDC.",
+      "early_yield_terms": [
+        "interest",
+        "lending"
+      ],
+      "early_source_terms": [
+        "borrowers"
+      ]
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/usdai/",
+      "http": "200",
+      "response_sha256": "a3c64cb0b36a4f3c333cb193f77fc8ee10371c14710891cf5c944590ed872740",
+      "title": "USDai \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "USDai is USD.AI\u2019s base dollar token. Current product documentation describes 1:1 PYUSD backing , while staking into sUSDai creates a separate credit-bearing vault position. The two products have different loss and exit risks; the base-token design does not allocate USDai holders directly to GPU loans. The main constraints are administrative issuance powers, the unmeasured present operation of conversion routes and unresolved holder-level legal claims. Current documents describe permissionless conversion with AML controls. They do not establish that every holder can execute an immediate redemption at any size.",
+      "early_yield_terms": [
+        "staking"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/steth/",
+      "http": "200",
+      "response_sha256": "9a0ac8744261b970a503cca60016b8265d43e38b451b9d2f7a171ad8d2dae9c1",
+      "title": "stETH \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "stETH represents a share of Lido\u2019s pooled staking system. Its rebasing balance reflects the protocol\u2019s accounting for validator rewards and losses. Holders can sell on a secondary market or request ETH through an asynchronous withdrawal queue. Both paths retain market, validator, oracle and governance dependencies. The accepted November 17 Lido observations update the underlying pool and queue picture: a 9.755M ETH pooled book , a 43,744.63 stETH unfinalized queue , and separately reserved finalized claims. They do not establish a fresh stETH market quote, completed holder exit or universal governance reaction window. The existing grades are preserved pending independent review of the full stETH score basis.",
+      "early_yield_terms": [
+        "rewards",
+        "staking"
+      ],
+      "early_source_terms": [
+        "validator"
+      ]
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/usdat/",
+      "http": "200",
+      "response_sha256": "89b14df0b66d3d5bcff868d27301fd27594133495fac3d22ed40bf2ab13668cd",
+      "title": "USDat \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "USDat is Saturn\u2019s dollar stablecoin for settlement and liquidity. Its Ethereum contract holds PYUSDx, a reserve token issued by MoonPay on M0 infrastructure and backed by PYUSD by design. PYUSD is the separate Paxos-issued stablecoin. USDat holders receive no reserve yield; sUSDat is Saturn\u2019s yield-bearing product with a predominantly STRC reserve. The selected November 27 Ethereum cut reports matched PYUSDx inventory and primary required units. That nominal coverage does not establish segregated reserves or a complete USDat \u2192 PYUSDx \u2192 PYUSD/USDC cash exit. Primary eligibility and settlement remain separate from secondary sale liquidity.",
+      "early_yield_terms": [
+        "yield"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/weeth/",
+      "http": "200",
+      "response_sha256": "96a1dfc4207cba8b2eea832d1fdb4115d2d50c647e4daad598b9d744d7098e76",
+      "title": "weETH \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "weETH wraps a share in ether.fi\u2019s pooled staked ETH. Your weETH balance stays fixed while the amount of eETH it represents can change. To get native ETH, you still need a buyer or a funded withdrawal route. The wrapper\u2019s accounting can reconcile even when a large ETH payout is unavailable.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/figure/",
+      "http": "200",
+      "response_sha256": "ac1783233d8c6c8388af75968e867bbea80b8918b1b16c01568f9fba247cc1ff",
+      "title": "Figure \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "Figure\u2019s group businesses, Figure Certificate Company and the lending-platform entities have different obligations. FCC issues YLDS certificates; Figure infrastructure also supports credit facilities used in the Hastra chain. wYLDS and PRIME do not become guaranteed group liabilities through those connections. Material exposures include loan performance, debt funding, subsidiary support and the enforceability of the particular downstream claim. The group\u2019s financial condition and Hastra token rights require separate evidence.",
+      "early_yield_terms": [
+        "lending"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/pufeth/",
+      "http": "200",
+      "response_sha256": "3acb2acb00cc04f18de8456788fb3b4bf2d18ffbcdcd7ecb5fb2b142fb7a4e2d",
+      "title": "pufETH \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "pufETH is a non-rebasing share in Puffer\u2019s Ethereum staking and restaking vault. Rewards and losses affect its ETH conversion rate. Holders can seek liquidity-dependent instant WETH redemption, queued withdrawal or market sale. These routes have different fees and capacity; validator and operational delays make queue timing an estimate.",
+      "early_yield_terms": [
+        "rewards",
+        "staking"
+      ],
+      "early_source_terms": [
+        "validator"
+      ]
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/fxsave/",
+      "http": "200",
+      "response_sha256": "13b71df0afaaf0bf9f02876cb60c549a358bc3674cbe9d27234784c4308d9515",
+      "title": "fxSAVE \u2014 Risk Report",
+      "status": "early source language present; manual check required",
+      "summary_excerpt": "fxSAVE is a share in a vault that reinvests rewards from the f(x) Stability Pool. The pool helps keep fxUSD near one dollar. In return for earning income, holders take the risk that the assets the pool holds will lose value or become hard to sell. Withdrawing does not deliver a fixed amount of USDC. First you receive fxSP, a share of the pool. Then you exchange fxSP for a changing mix of fxUSD and USDC. At the December 20 check, the pool offered a choice between waiting an hour and paying 1% for immediate withdrawal. You may still have to sell the fxUSD.",
+      "early_yield_terms": [
+        "rewards"
+      ],
+      "early_source_terms": [
+        "stability pool"
+      ]
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/mstr/",
+      "http": "200",
+      "response_sha256": "4a243f3cf1484211c162bf6ec7bbbd2964d2ab96095f5f31c244eda25e61f568",
+      "title": "MSTR \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "Strategy is a Bitcoin treasury company financed through common equity, debt and preferred stock. Its large BTC asset base and demonstrated common-equity funding access sit alongside dollar liabilities and discretionary capital allocation exposed to the same market cycle. Overall: 3.5/10 , where higher means safer. The issuer-dependency judgment reflects the durability of that funding model.",
+      "early_yield_terms": [],
+      "early_source_terms": [
+        "treasury"
+      ]
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/ethplus/",
+      "http": "200",
+      "response_sha256": "d489301bcc11e796ff71789335af007c34bcd2aa43f1dc1f3c062ea1a8950f3e",
+      "title": "ETH+ \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "ETH+ is a token backed by a basket of ether staking receipts. It targets exposure that accrues in ETH. You can sell it on a market or redeem it for the basket receipts, then convert those receipts separately. The basket and the markets that serve exits can come under pressure together.",
+      "early_yield_terms": [
+        "accrues",
+        "staking"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/cbeth/",
+      "http": "200",
+      "response_sha256": "ca5764dd5b85ac2958523e50fdaba1d627b7c234fdeb58dd1de9d26eab115994",
+      "title": "cbETH \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "cbETH represents ether staked through Coinbase. Rewards can increase the ETH each token represents, while staking penalties can lower it. A market buyer may pay a different amount. Using Coinbase to unwrap or redeem requires an eligible account and may deliver staked ETH before spendable ETH.",
+      "early_yield_terms": [
+        "rewards",
+        "staking"
+      ],
+      "early_source_terms": []
+    },
+    {
+      "environment": "production",
+      "route": "https://tidresearch.com/reports/usd1/",
+      "http": "200",
+      "response_sha256": "5422b5300b9d919791cf0b46e6904a8a84fc320826e5187616e3e64a8ac1b09a",
+      "title": "USD1 \u2014 Risk Report",
+      "status": "review yield explanation near opening",
+      "summary_excerpt": "USD1 traded close to par on Binance during the seven days through December 17. The November 28 dislocation remains relevant because primary redemption requires eligible access and large market exits depend on the route. The latest listed reserve examination covers October 31. Its adjusted excess was just 0.012% of the broader token count. Current reserve coverage and cash settlement remain unverified. Immediate upgrade authority also limits the score.",
+      "early_yield_terms": [],
+      "early_source_terms": []
+    }
+  ]
+}

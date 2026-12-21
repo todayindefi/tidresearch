@@ -1,0 +1,23 @@
+{
+  "accepted": true,
+  "reviewer": "TIDR",
+  "summary_first": true,
+  "descriptive_axes": true,
+  "scores_and_dates_preserved": true,
+  "substantive_limits_preserved": true,
+  "yield_explanation_reviewed": true,
+  "sha256": {
+    "reports/scrvusd/index.html": "96e262b6612ae4d2b93c3a30caa7f8e993112c02c7a3bc3ae57502dd096cd3d3",
+    "reports/fxsave/index.html": "c875b999163fdb5e62a49c1eecdf6fed2208a0c812a172b56f0737708dcb7350",
+    "reports/susde/index.html": "c0231fe6a3e9de4006b2bdc3b705381066a5e87f0ce854d409234e2fe6191517",
+    "reports/sfrxusd/index.html": "35d41b09904844cc05b4e720556a0b9beea861ad76722f544960da457f2a3f11",
+    "reports/ethplus/index.html": "0f5d0bb9bc171f91efab258a488f4916c106284523a0207b6519a32e6b35bafa",
+    "reports/reusd-re/index.html": "50d3d973a51a338796eed2c0468a12d5c6fd59bda65de8c6c77fef335e2f2e1c",
+    "reports/usd3/index.html": "6607eaf49c54281dd1a363a36d9d258eae60d0f6df1f9cc81be62eb16544443b",
+    "reports/strcx/index.html": "2cc353392b24cd982890254e720d17b32c19f13e599057275888ce5b067e2824",
+    "reports/weeth/index.html": "cb7e30a83277ea7124b2ae8baebde275fbf82c1a9d53e3c5579a9f2da18c01d0",
+    "reports/cbeth/index.html": "9896357354d33e238bdc3db6fbe8eb0c007b2b7a8970a8c2f3b7cefe01218b74",
+    "reports/wsteth/index.html": "218d2a66244b76dd97b371b9e5345de9cd8527e3407e64c4a8037902d2070597",
+    "reports/syrupusdc/index.html": "d3f5dd8ab3d300711e911deb7987775b561239cff0a4b657478fdce0c3393772"
+  }
+}

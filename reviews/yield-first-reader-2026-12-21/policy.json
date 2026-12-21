@@ -1,0 +1,84 @@
+{
+  "policy_version": "public-report-policy-v3",
+  "all_passed": true,
+  "target": "staging",
+  "checked_artifacts": [
+    {
+      "path": "/reports/cbeth/index.html",
+      "sha1": "41f150dad5bf17acea931e4bcd43baee962267aa",
+      "sha256": "9896357354d33e238bdc3db6fbe8eb0c007b2b7a8970a8c2f3b7cefe01218b74",
+      "strict_report_policy": true
+    },
+    {
+      "path": "/reports/ethplus/index.html",
+      "sha1": "7de13b0d0e7a147199a1e78f328a956d161e944a",
+      "sha256": "0f5d0bb9bc171f91efab258a488f4916c106284523a0207b6519a32e6b35bafa",
+      "strict_report_policy": true
+    },
+    {
+      "path": "/reports/fxsave/index.html",
+      "sha1": "0c2296be7973e885d5fb44c50bae1fbbd9559e65",
+      "sha256": "c875b999163fdb5e62a49c1eecdf6fed2208a0c812a172b56f0737708dcb7350",
+      "strict_report_policy": true
+    },
+    {
+      "path": "/reports/reusd-re/index.html",
+      "sha1": "b3a448debab372ec587d2631aca9eb8042ca60c0",
+      "sha256": "50d3d973a51a338796eed2c0468a12d5c6fd59bda65de8c6c77fef335e2f2e1c",
+      "strict_report_policy": true
+    },
+    {
+      "path": "/reports/scrvusd/index.html",
+      "sha1": "749af180e3321a2bc4cc3e0cd531ccc7de0f9db3",
+      "sha256": "96e262b6612ae4d2b93c3a30caa7f8e993112c02c7a3bc3ae57502dd096cd3d3",
+      "strict_report_policy": true
+    },
+    {
+      "path": "/reports/sfrxusd/index.html",
+      "sha1": "8b5117169a1955c3c9d55677fbd7f9c2823213ac",
+      "sha256": "35d41b09904844cc05b4e720556a0b9beea861ad76722f544960da457f2a3f11",
+      "strict_report_policy": true
+    },
+    {
+      "path": "/reports/strcx/index.html",
+      "sha1": "93874c61d4a35545f0661fc88b1da576e535de72",
+      "sha256": "2cc353392b24cd982890254e720d17b32c19f13e599057275888ce5b067e2824",
+      "strict_report_policy": true
+    },
+    {
+      "path": "/reports/susde/index.html",
+      "sha1": "dd021eca7f9160eceb35f2676e4112eb19c6d411",
+      "sha256": "c0231fe6a3e9de4006b2bdc3b705381066a5e87f0ce854d409234e2fe6191517",
+      "strict_report_policy": true
+    },
+    {
+      "path": "/reports/syrupusdc/index.html",
+      "sha1": "3a54378e224ca37cbb6dd661784999bebcb5df8a",
+      "sha256": "d3f5dd8ab3d300711e911deb7987775b561239cff0a4b657478fdce0c3393772",
+      "strict_report_policy": true
+    },
+    {
+      "path": "/reports/usd3/index.html",
+      "sha1": "04010dd5799c8f046f722d229f11e80d461996c6",
+      "sha256": "6607eaf49c54281dd1a363a36d9d258eae60d0f6df1f9cc81be62eb16544443b",
+      "strict_report_policy": true
+    },
+    {
+      "path": "/reports/weeth/index.html",
+      "sha1": "b21de3cf903290bb3da8ad26accf6803b1f5b6d1",
+      "sha256": "cb7e30a83277ea7124b2ae8baebde275fbf82c1a9d53e3c5579a9f2da18c01d0",
+      "strict_report_policy": true
+    },
+    {
+      "path": "/reports/wsteth/index.html",
+      "sha1": "4fab255f62877abf11d247ec63bee3741fcc09f2",
+      "sha256": "218d2a66244b76dd97b371b9e5345de9cd8527e3407e64c4a8037902d2070597",
+      "strict_report_policy": true
+    }
+  ],
+  "editorial_reviewer": "TIDR",
+  "editorial_receipt_sha256": "69fa0fdb1c4327e532296b354aa23de940c34d0a08361951231cc16f3aede070",
+  "failures": [],
+  "migration_exemptions": false,
+  "no_deployment_performed": true
+}

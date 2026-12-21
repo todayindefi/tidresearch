@@ -204,6 +204,11 @@ Before accepting a new report or update, confirm:
 
 - The opening explains the asset and its main risk profile without structural-review
   dates, assessment-basis boilerplate or a change log.
+- For a yield-bearing product, explain early who pays or generates the income,
+  how it reaches holders (share conversion, rebase, or distribution), and what
+  changes or interrupts it. Distinguish the asset’s own yield from income earned
+  through an external wrapper, lending market, or incentive program. Date any
+  quoted APY and distinguish it from earned results.
 - Each axis explains how that part works, what drives risk and what evidence limits
   the conclusion. The main text is not a measurement ledger, score defence,
   collection log or narration of how the report was revised.
@@ -221,3 +226,9 @@ Before accepting a new report or update, confirm:
 
 This applies to all future report creation and updates, including revisions of
 older reports. Mechanical checks supplement editorial review; they do not replace it.
+
+For scoped releases, run `scripts/verify-report-release.py` before uploading
+rendered artifacts to either environment. Set `yield_explanation_reviewed: true`
+in the hash-bound editorial receipt only after reviewing the early explanation
+or confirming yield is irrelevant to the report. Keyword screening does not
+substitute for review.
