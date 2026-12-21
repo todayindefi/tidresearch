@@ -1,129 +1,101 @@
 ---
-asset: "wstETH"
-slug: "wsteth"
-aliases: ["wstETH", "Wrapped stETH", "Lido wstETH", "Wrapped liquid staked Ether 2.0"]
-chains: ["eth", "base", "monad"]
-category: "wrapped-token"
-underlying_assets: ["ETH"]
-assessment_type: "full"
-date: "2026-10-03"
-last_verified: "2026-10-10"
-last_revised: "2026-10-11"
-featured: false
-production: false
-issuer: "Lido DAO"
+asset: wstETH
+slug: wsteth
+aliases:
+- wstETH
+- Wrapped stETH
+- Wrapped liquid staked Ether
+chains:
+- eth
+category: wrapped-token
+underlying_assets:
+- stETH
+- ETH
+date: '2026-05-26'
 yield_bearing: true
-axis_frame: six
-volatility_score: 9.0
-backing_score: 9.0
-liquidity_score: 9.0
+assessment_type: full
+last_verified: '2026-11-17'
+last_revised: '2026-12-10'
+score_status: final
+score_assessed: '2026-11-17'
+issuer: Lido protocol/DAO; universal corporate repayment guarantor not established
+volatility_score: 8.5
+backing_score: 8.5
+liquidity_score: 8.0
 underlying_score: 6.0
-structural_score: 8.0
+structural_score: 7.5
 issuer_score: 7.0
-# Legacy supplemental field; its substance is folded into Liquidity & Exit.
-redemption_score: 8.5
-overall_score: 8.0
-chain_overrides:
-  monad:
-    backing_score: 6.5
-    underlying_score: 4.0
-    structural_score: 6.5
-    issuer_score: 6.0
-    overall_score: 7.0
+overall_score: 7.5
+axis_frame: six
+production: true
+trust_disclaimer: false
+assessment_version: wsteth-six-axis-2026-11-17-v1
+evidence_version: BM:bm-phase1-staking-selected-six-axis-v1;DA:staking-operating-delta-v2;TokenAnalyst:staking-token-rights-v1;Security:staking-assets-security-v1
+token_address: '0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0'
+assessment_scope: Exact native Ethereum wstETH only. Remote representations and their
+  independently dated assessments are outside this report.
 ---
 
 # wstETH — Risk Report
 
-**Low risk · 8.0/10 on Ethereum · 7.0/10 on Monad**
-
-| Backing | What it earns | Exit methods | Age | Chains |
-|---|---|---|---|---|
-| stETH, representing ETH staked through Lido | Ethereum staking rewards through a rising exchange rate | Unwrap to stETH, withdraw through Lido, sell, or bridge back from supported chains | Live since 2021 | Ethereum, Base and Monad |
-
 ## Summary
 
-wstETH is the fixed-balance form of [stETH](/reports/steth/). Rewards accrue through a rising `stEthPerToken()` exchange rate rather than an increasing token balance, making wstETH easier to use as collateral and in automated markets.
+<p>wstETH lets you hold Lido’s staked ether without your token balance changing each day. Staking rewards generally increase the amount of stETH each token represents. To spend the proceeds as ether, you still need to sell or go through Lido’s withdrawal process.</p>
 
-Canonical Ethereum wstETH is an immutable wrapper around stETH. Base and Monad are bridged deployments with separate administrative and backing arrangements, so the same ticker does not imply the same control surface. Ethereum scores **8.0 overall**. Monad scores **7.0**, principally because its backing is held in a shared unsiloed bridge pool and its privileged paths terminate at Chainlink-controlled CCIP administration rather than Lido governance. Base is covered as a distinct authority surface but does not yet have a complete separate six-axis score.
+## 1 · Stability — 8.5
 
-## 1 · Stability — 9.0
+<p>The token tracks a staking claim measured in stETH. Its market value in ETH can still diverge from that claim.</p>
 
-wstETH has no fixed peg: one token represents a growing amount of stETH. The exchange rate is expected to rise as staking rewards accrue, while its market price can temporarily detach from underlying value during forced selling or withdrawal congestion.
+<p>The reference is <strong>stETH per wstETH and the ETH value of that staking claim</strong>, not USD 1. At the November 17 native pin, the rate was approximately <strong>1.249382748367544 stETH/wstETH</strong>. Underlying stETH/ETH basis, losses and redemption timing affect economic value. ETH/USD investment movement is unscored here.</p>
 
-Ethereum and bridged wstETH inherit the same underlying value mechanism. The 9.0 score reflects a mature, transparent exchange-rate design with deep canonical liquidity, while retaining market-discount and staking-loss risk.
+## 2 · Backing — 8.5
 
-## 2 · Backing — 9.0
+<p>The wrapper should hold the same amount of stETH that its shares represent. This checks the asset inside the wrapper. Losses or delays in Lido’s underlying staking and withdrawal process can still affect holders.</p>
 
-**Ethereum: 9.0.** At block **26,155,944**, the wrapper held **4,579,032.9408 stETH** against a represented claim of **4,579,032.9397 stETH**, equal to **100.0000000245% wrapper coverage**. This confirms that issued wstETH reconciles to the wrapper's credited stETH shares. The [stETH report](/reports/steth/) separately assesses the pooled ETH beneath those shares.
+<p>At <a href="https://etherscan.io/block/26672630">Ethereum block 26,672,630</a> on December 20 at 15:57:23 UTC, one wstETH represented 1.252589 stETH. The wrapper held 4,713,407.529 stETH against claims of 4,713,407.528 stETH, essentially matched.</p>
 
-**Monad: 6.5.** Monad wstETH is backed through an Ethereum CCIP lock pool shared with other chains rather than a reserve ring-fenced for Monad. On 2026-10-03, the unsiloed pool held **21,305.268 wstETH** against **21,305.145 wstETH** of shared minted claims, leaving **0.1227 wstETH** of excess collateral. Monad represented **99.45%** of those claims. Coverage was complete at the measurement point, but holders depend on a shared pool whose collateral can serve multiple connected chains.
+## 3 · Liquidity & Exit — 8.0
 
-## 3 · Liquidity & Exit — 9.0
+<p>Unwrapping gives you stETH. To receive ETH, you can sell or enter Lido’s withdrawal process. A market quote depends on the size, route and prevailing prices.</p>
 
-**Ethereum: 9.0.** Holders can unwrap wstETH to stETH without issuer approval, then use Lido's withdrawal queue, or sell directly into secondary markets. A simulated unwrap call reached the balance check rather than an access-control check, supporting the absence of a holder whitelist or investor-status gate.
+<p>The largest <a href="/dashboards/?asset=wsteth">Ethereum market test</a> in the December 20 report quoted 6,531.49 WETH for about 5,220.27 wstETH. The $10 million input size used the earlier ETH/USD mark at 15:17:47 UTC. The <a href="https://etherscan.io/block/26672631">market reference block</a> is separate from the wrapper balance pin. The quote has no separate timestamp and was not executed. The December 20 Pyth reference was 1.251289 ETH per wstETH at 15:25:40 UTC. This is distinct from the on-chain stETH-per-wstETH conversion.</p>
 
-The measured Ethereum WETH-exit venue set held at least **$116.8M**, and every tested trade from $1,000 through $1,000,000 returned more than **99.95% fill**. The primary withdrawal route has typically taken 1–5 days, depending on available ETH and Ethereum's validator-exit queue. A **3-of-6 CircuitBreaker Committee** can pause new requests and finalization for up to **21 days**; it cannot seize balances or alter code, and finalized claims remain claimable.
-
-**Monad.** The local DEX book reached its 2% crossing at roughly **$1,000** and is not suitable for material exits. The practical route is CCIP back to Ethereum. Its outbound bucket holds **2,000 wstETH** and refills at **0.023148 wstETH per second**, reaching full capacity in 24 hours. Liquidity and Redemption do not yet carry separate Monad scores, but both exit paths are measured.
-
-### Redemption — 8.5 (supplemental, folded into Liquidity & Exit)
-
-The supplemental score reflects permissionless unwrap and withdrawal eligibility, balanced against variable queue settlement and the bounded CircuitBreaker pause. Bridged holders must first return through their bridge route before using Lido's withdrawal queue.
+<p>A Lido withdrawal creates an NFT. The oracle must finalize the request before the NFT holder can claim ETH. Queued assets stop earning holder rewards and remain exposed to losses until finalization. Neither the wrapper balance nor a quote establishes the amount or timing of a stressed payout.</p>
 
 ## 4 · Dependencies — 6.0
 
-**Ethereum: 6.0.** The wrapper depends entirely on stETH, Lido's oracle and staking stack, its node operators and Ethereum. Lido's Curated Module is distributed across 39 operators, but a wstETH holder cannot replace Lido while retaining the same claim. Protocol concentration, rather than operator concentration, sets the score.
+<p>The Monad route limit check could not identify the expected backing leg. Current bridge capacity remains unknown, and the separate Monad assessment retains its own scope.</p>
 
-**Monad: 4.0.** Monad adds Chainlink CCIP, its rate limits and its administrator to the canonical dependency chain. Redemption therefore requires both the bridge system and Lido to remain available.
+<p>The native path is wstETH→stETH shares→pooled validator/reward accounting→buffer or validator withdrawals→queue finalization/claim. Validator operators, clients, reporting committees, oracle correctness and governance can affect value and liveness. The operator’s infrastructure independence and complete concentration were not newly reconstructed in this finite pass.</p>
 
-## 5 · Contract & Admin — 8.0
+<p>Native wstETH has no separate restaking yield promise, but DeFi use can add leverage, receipt and liquidation dependencies outside the token itself. A price feed following the accounting conversion can differ from executable stressed bids. Remote bridges, and the ether.fi-dependent selected market route, add separate failure paths rather than independent reserves. EarnETH/EarnUSD or Firelight cover does not insure ordinary stETH/wstETH or a leveraged lending position merely using it.</p>
 
-**Ethereum: 8.0.** The canonical wrapper is immutable direct-deployed code with a fixed stETH dependency and no local upgrade, pause, freeze, confiscation, arbitrary-mint or rescue authority. The mutable risk sits upstream in Lido.
+## 5 · Contract & Admin — 7.5
 
-Full-reach Lido changes follow a measured ordinary route of at least eight days: a five-day Aragon vote followed by a three-day timelock minimum. A **5-of-9 Accounting HashConsensus** can approve constrained reports immediately, and the **3-of-6 CircuitBreaker Committee** can impose the bounded queue pause. Conditional emergency execution has not been reduced to a complete enforceable delay bound. The immutable wrapper and delayed ordinary governance support 8.0; upstream upgradeability and the unresolved emergency route cap the score.
+<p>The wrapper code is fixed. Downstream governance, reporting and withdrawal controls can still change how quickly you receive ETH.</p>
 
-**Base.** Base wstETH is an upgradeable proxy. Its token admin and L2 bridge admin resolve to the same `OptimismBridgeExecutor`, whose measured delay is zero and maximum configurable delay is one second; no guardian was configured. Base therefore does not inherit Ethereum wrapper immutability.
+<p>The Ethereum wrapper is immutable, while the stETH pool, oracle and withdrawal queue depend on mutable governance and emergency controls. At <strong>Ethereum 26,434,079 / November 17 10:10:35 UTC</strong>, native wstETH was source/runtime-bound direct WstETH with the canonical fixed stETH pointer and no wrapper-local owner, upgrade or pause entrypoint in inspected source. Underlying stETH, its reporting and withdrawal queue remain mutable dependencies. Source/runtime records are not independent audited-build/remediation or complete role-history assurance.</p>
 
-**Monad: 6.5.** The proxy admin, token owner, default administrator, CCIP administrator and the sole minter's owner all terminate at one Chainlink `RBACTimelock`. That contract also administers CCIP's Router on Monad. Lido DAO has no on-chain authority over this deployment, so control rests with the bridge administrator rather than the canonical issuer.
+<p>The queue proxy/current logic, Lido Agent, AccountingOracle, DualGovernance and EmergencyProtectedTimelock were bound. Current queue PAUSE roles point to <strong>ResealManager and CircuitBreaker</strong>, not solely a direct committee address. The registered CircuitBreaker pauser was live; its configured finite pause was <strong>21 days</strong>, within the source-defined policy. Its complete current committee Safe quorum was not captured, so historical signer counts are not presented as new measurements. Resealing can extend pauses under specific governance/state conditions.</p>
+
+<p>DualGovernance was in Normal state and emergency mode was inactive, with emergency protection enabled. Selected normal timers include <strong>three days minimum execution</strong>, <strong>three days after submission</strong> and <strong>one day after scheduling</strong>. They must not be added into a blanket guaranteed exit window: current Voting timing, Agent/Kernel/ACL reach, emergency committee thresholds, pending proposals and every conditional bypass were not fully walked. Holder veto/exit-dependent governance is meaningful protection, but no universal old eight-day total is credited. <a href="https://docs.lido.fi/guides/dg-guide/">Governance guide</a>.</p>
 
 ## 6 · Issuer — 7.0
 
-**Ethereum: 7.0.** Lido has operated the largest liquid-staking protocol since 2020 without a principal loss from the core staking or wrapper contracts. Governance and operator disclosures are public, but holders rely on a token-governed protocol rather than a licensed issuer with a conventional legal claim.
+<p>Lido’s withdrawal mechanism determines the holder’s claim. It leaves recovery dependent on protocol operation and validator performance.</p>
 
-**Monad: 6.0.** Holders depend on both Lido's underlying system and Chainlink's CCIP administration. The additional operational counterparty lowers the score even though no misuse of that authority was observed.
+<p>Lido's interface terms still display <strong>September 23, 2026</strong>. The maintainers disclaim owning, operating or controlling the middleware; no new corporate ETH repayment guarantee is established. Interface dispute terms and protocol withdrawal claims are separate, and current insolvency priority or enforceability is not independently established. <a href="https://lido.fi/terms-of-use">Interface terms</a>.</p>
 
-## Who it's for
+<p>The exact MetaMask Staking operator-exit thread still has five posts, with its last update <strong>October 23</strong> reporting Proposal 15 enacted and target limits zero. No later final penalties, foregone rewards, compensation or complete withdrawal/re-entry tally was found in that thread. Absence of a tally is not zero loss or a holder withdrawal SLA. <strong>Issuer 7.0 and Overall 7.5 are retained</strong>, without a new financial, control or all-incident clearance. The original terms/event and whole-review dates remain separate from this reread. <a href="https://research.lido.fi/t/security-disclosure-metamask-staking-precautionary-out-of-order-exits/11961">Operator disclosure</a>.</p>
 
-- ETH holders seeking staking exposure in a fixed-balance token widely used by DeFi.
-- Ethereum users who value deep secondary liquidity and permissionless unwrap.
-- Bridged holders who understand that Base and Monad add separate bridge and administrator risks.
+## Sources and review scope
 
-## Who should avoid
+<p>The full Ethereum review dates to November 17. Later wrapper, quote and authority observations have separate clocks. The Monad bridge check does not reassess Ethereum or transfer its grade.</p>
 
-- Anyone requiring guaranteed same-day conversion to ETH at full underlying value.
-- Anyone unwilling to depend on Lido's governance, oracle and validator infrastructure.
-- Monad holders who require a chain-specific reserve or expect Lido DAO to control the local token.
-- Base holders who require the canonical wrapper's immutable control surface.
-
-## What to watch
-
-- **Lido's withdrawal queue and CircuitBreaker state.** Congestion or a pause changes time-to-cash.
-- **Canonical wrapper coverage.** The stETH held should continue to reconcile with represented claims.
-- **Monad's shared pool and CCIP bucket.** Track collateral coverage, `isSiloed` status and outbound capacity.
-- **Base administration.** Changes to the bridge executor, proxy implementation or delay configuration alter its control profile.
-- **Conditional emergency governance.** A complete authority walk could establish a different minimum delay under emergency conditions.
-
-## Related
-
-- [stETH](/reports/steth/) — pooled-ETH composition, withdrawal-queue state and node-operator distribution
-
----
-
-*Based on direct Ethereum wrapper and Lido reads through 2026-10-10, the Base authority walk, and Monad authority, backing, liquidity and CCIP measurements from 2026-10-03. Corrections or additional primary evidence are welcome at [info@tidresearch.com](mailto:info@tidresearch.com).*
+<p><a href="/dashboards/?asset=wsteth">Live dashboard</a> · <a href="https://docs.lido.fi/contracts/withdrawal-queue-erc721/">Lido withdrawal documentation</a></p>
 
 ## Revision history
 
-- **2026-10-11 — canonical and multichain update.** Added wrapper reconciliation, Ethereum depth, permissionless unwrap evidence, current Lido authority paths, Base administration and measured Monad exits.
-- **2026-10-10 — underlying reconciliation.** Linked the stETH assessment and removed an unverified claim that 6,750 stETH was a designated disruption reserve.
-- **2026-10-04 — Monad backing and exit update.** Reconciled the shared pool, measured the local DEX ladder and CCIP capacity, and incorporated the disclosed node-operator incident.
-- **2026-10-03 — first staged publication.** Published Ethereum and Monad assessments with chain-specific Backing, Dependencies, Contract & Admin and Issuer scores.
+<p>December 21, 2026 · Reorganized the explanation around the holder’s claim and incorporated separately dated observations.</p>
+
+<p>2026-11-26: aligned the existing Ethereum report with the November 17 six-axis assessment. Source observations retain their original dates. Remote representations are excluded from this release.</p>

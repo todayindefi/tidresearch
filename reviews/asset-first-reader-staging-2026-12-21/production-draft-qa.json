@@ -1,0 +1,102 @@
+{
+  "deploy": "6b287adeed79830cccdaa694",
+  "all_passed": true,
+  "cases": [
+    {
+      "slug": "wsteth",
+      "width": 390,
+      "theme_preference": "light",
+      "passed": true
+    },
+    {
+      "slug": "wsteth",
+      "width": 390,
+      "theme_preference": "dark",
+      "passed": true
+    },
+    {
+      "slug": "wsteth",
+      "width": 1440,
+      "theme_preference": "light",
+      "passed": true
+    },
+    {
+      "slug": "wsteth",
+      "width": 1440,
+      "theme_preference": "dark",
+      "passed": true
+    },
+    {
+      "slug": "susde",
+      "width": 390,
+      "theme_preference": "light",
+      "passed": true
+    },
+    {
+      "slug": "susde",
+      "width": 390,
+      "theme_preference": "dark",
+      "passed": true
+    },
+    {
+      "slug": "susde",
+      "width": 1440,
+      "theme_preference": "light",
+      "passed": true
+    },
+    {
+      "slug": "susde",
+      "width": 1440,
+      "theme_preference": "dark",
+      "passed": true
+    },
+    {
+      "slug": "gho",
+      "width": 390,
+      "theme_preference": "light",
+      "passed": true
+    },
+    {
+      "slug": "gho",
+      "width": 390,
+      "theme_preference": "dark",
+      "passed": true
+    },
+    {
+      "slug": "gho",
+      "width": 1440,
+      "theme_preference": "light",
+      "passed": true
+    },
+    {
+      "slug": "gho",
+      "width": 1440,
+      "theme_preference": "dark",
+      "passed": true
+    },
+    {
+      "slug": "syrupusdc",
+      "width": 390,
+      "theme_preference": "light",
+      "passed": true
+    },
+    {
+      "slug": "syrupusdc",
+      "width": 390,
+      "theme_preference": "dark",
+      "passed": true
+    },
+    {
+      "slug": "syrupusdc",
+      "width": 1440,
+      "theme_preference": "light",
+      "passed": true
+    },
+    {
+      "slug": "syrupusdc",
+      "width": 1440,
+      "theme_preference": "dark",
+      "passed": true
+    }
+  ]
+}

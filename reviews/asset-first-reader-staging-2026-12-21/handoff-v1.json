@@ -1,0 +1,59 @@
+{
+  "deploy": "6b28030ca24bd62c993af360",
+  "baseline": "6b27ffdf652cb37f74dbcda5",
+  "production_unchanged": "6b27fe127bbac2cc7ebd49b2",
+  "changed": {
+    "/reports/wsteth/index.html": "ad3c54af217f62518105c5f889642114de7172a4c698a6533fd40780587706f2",
+    "/reports/susde/index.html": "274ac1af1055efec8c86d2b0b620d277d5b6046635e672c367825f175b895d5b",
+    "/reports/gho/index.html": "676a071074651625d9ebad695c2d71b18447fc2c7dfa3ee63fbdd17caa8e1f32",
+    "/reports/syrupusdc/index.html": "13fcc81c60daeba119c888d575cf5015b194240ced1963567fc6d2f564b6fc4b"
+  },
+  "unrelated_files_preserved": 290,
+  "all_passed": true,
+  "reports": {
+    "wsteth": {
+      "url": "https://staging.tidresearch.com/reports/wsteth/",
+      "baseline_words": 1920,
+      "candidate_words": 963,
+      "dashboard_http": 200,
+      "source_links_http_200": 6
+    },
+    "susde": {
+      "url": "https://staging.tidresearch.com/reports/susde/",
+      "baseline_words": 4182,
+      "candidate_words": 935,
+      "dashboard_http": 200,
+      "source_links_http_200": 11
+    },
+    "gho": {
+      "url": "https://staging.tidresearch.com/reports/gho/",
+      "baseline_words": 3185,
+      "candidate_words": 1325,
+      "dashboard_http": 200,
+      "source_links_http_200": 6
+    },
+    "syrupusdc": {
+      "url": "https://staging.tidresearch.com/reports/syrupusdc/",
+      "baseline_words": 6396,
+      "candidate_words": 932,
+      "dashboard_http": 200,
+      "source_links_http_200": 5
+    }
+  },
+  "verified_source_sha256": {
+    "wsteth.json": "3a7f8a513438fc4922a025abb62bff76ff2f2c5f914afab347cb638f31fb91ff",
+    "susde.json": "da26cf3cd0b99eae22cd7da3abd0710307cd84b1ad081e650e435682f11adc7e",
+    "brief.md": "c3fd9d60647dbe02d899baef50db33a9e8a283cfaa0a5149d2b63a5a8ca12018",
+    "usde.json": "7c6107ba0e79dc09500b3cb16c4e2e9927834e5627079fcdb05924631c0b7615",
+    "syrupusdc.json": "7df021a9c3daccbbaaced4935d28d88ec2e8108ed7a437ff48975d4c97e54f05",
+    "gho.json": "657ffc7101d0bfa59e7739dc319821d522de6a82a11cdfdffb7be32163395d54"
+  },
+  "pinned_and_live_browser": "16/16 each with exact report bytes and score sidebar parity",
+  "build": "Normal staging build passed; rebuilt report prose matches served staging for all four",
+  "qa": [
+    "draft-policy.json",
+    "draft-qa.json",
+    "live-qa.json",
+    "links.json"
+  ]
+}
