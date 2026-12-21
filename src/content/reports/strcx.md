@@ -74,6 +74,8 @@ Tokenized Strategy preferred stock · Backed xStock wrapper
 
 STRCx represents exposure to Strategy's raw STRC preferred shares through Backed's custody and token structure. The underlying security is perpetual preferred equity, rather than a stablecoin or a claim on segregated BTC. The token adds issuer-controlled accrual, custody and restricted primary access to the underlying issuer risk.
 
+Strategy’s board decides whether to declare STRC dividends. The wrapper passes through declared dividends via the token multiplier, increasing STRC exposure per token. The board can reduce dividends, and wrapper fees can reduce what holders receive.
+
 Strategy's renewed common issuance shows access to funding, but general cash still fell after STRC buybacks. A better funding route does not independently verify STRCx reserves, dividend receipt or holder exits.
 
 ## 1 · Stability — 4.5

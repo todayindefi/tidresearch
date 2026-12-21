@@ -1,0 +1,18 @@
+{
+  "deploy": "6b28a7fb809b7b8e9cd07934",
+  "baseline": "6b289f636b1e4ee9988ead08",
+  "staging_unchanged": "6b28a16bb52752ff12997234",
+  "changed": {
+    "/reports/scrvusd/index.html": "d686e4992f56aef710a46f342c755e0c594b92e958eef3ea864864d3d124f8f2",
+    "/reports/fxsave/index.html": "0e5ae090d29169a89a9b0cf630b93e6611d8a012ab8692e8f7e828a08be4cca1",
+    "/reports/susde/index.html": "0243310cfb7c910a5c2d02e189cf4da36906f42e75c8cd6cc86ef8de8dff39c2",
+    "/reports/sfrxusd/index.html": "35d41b09904844cc05b4e720556a0b9beea861ad76722f544960da457f2a3f11",
+    "/reports/ethplus/index.html": "bc5b066f43a9c51ac92cc9465717346a959ada0ba7a478054eb6e45fec3814ee",
+    "/reports/strcx/index.html": "4087497ee65b569436572abdd6b6a2fe507114c4ef498958315501b1cfa37578",
+    "/reports/weeth/index.html": "165583f1dcef681623a2ae39b3cd9558da7e9edce240d9b3fc096cee2d23e1a1",
+    "/reports/cbeth/index.html": "afe5733066c95ceef0e51b66e4d7b4b5f963362ed4ad132cc2164ae849f8dfcb",
+    "/reports/wsteth/index.html": "f1075f4fbb7e82ac73c8446fe4ca4cbb1ac9578c93769422b30574f638ac23c9",
+    "/reports/syrupusdc/index.html": "e40b515ba4c5f3de7a6f311235316b4587d00a98dc898907adfb9753794dc9ba"
+  },
+  "unrelated_files_preserved": 189
+}

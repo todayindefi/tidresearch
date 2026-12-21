@@ -49,6 +49,8 @@ Coinbase wrapped staked ETH · Ethereum canonical token and Base bridged token
 
 cbETH represents ETH staked through Coinbase. Its conversion rate reflects staking rewards and penalties, while its market price depends on available buyers and sellers. Holding cbETH provides exposure to staked ETH without requiring the holder to run a validator.
 
+Ethereum validators earn protocol rewards on the ETH Coinbase stakes. Net rewards accrue through the ETH-per-cbETH conversion rate. Coinbase fees and validator penalties reduce what holders receive.
+
 Realizing the underlying through Coinbase requires an eligible account and region. Retail unwrapping returns staked ETH; unstaking is a separate step. An exchange sale provides a different exit, with costs that depend on size and venue. Coinbase also controls the token's upgrade, minting and reported conversion-rate machinery.
 
 **Ethereum and Base each have a provisional overall score of 6.0.** Base adds canonical-bridge exposure, and its Contract & Admin score is **5.0**, compared with **5.5** on Ethereum. No other deployment or dependent vault is graded here.

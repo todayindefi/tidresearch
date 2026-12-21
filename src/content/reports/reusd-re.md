@@ -113,6 +113,8 @@ Senior NAV-accruing reinsurance tranche issued by Resilience BVI Ltd.
 
 reUSD is Re Protocol's senior reinsurance tranche. Re capital and the [reUSDe mezzanine tranche](/reports/reusde-re/) absorb underwriting losses before reUSD. Capital supports fully collateralised reinsurance contracts through licensed insurers and a U.S. §114 Reinsurance Trust Account. Yield accrues through NAV appreciation.
 
+The reinsurance book earns investment income on collateral and premiums from cedents, then pays claims and expenses. Senior reUSD accrues using benchmarks including SOFR and trailing sUSDe yield, plus a variable spread. Benchmark accrual and reported share value do not establish cash available to withdraw.
+
 At Ethereum block **26,181,031**, October 13 03:58:23 UTC, measured NAV was **$1.1067874545** and Ethereum claims were **$299.720M**. Re's issuer TVL was **$321.291M**, dated October 12 00:00 UTC. The approximately $21.571M difference mixes timestamps and Ethereum claims with issuer TVL whose supply scope is uncertain. It does not establish a reserve deficit or a confirmed API error. Published seven-day simple APY was **7.01%**.
 
 Re declares deployments on **14 chains, including Sei**. The principal constraints are incomplete contractual cushion evidence, primary-redemption exclusion for U.S. holders, and administrative paths beyond the token-upgrade timelock.

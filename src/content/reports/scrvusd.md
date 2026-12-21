@@ -35,6 +35,8 @@ Curve's Ethereum savings vault: an ERC-4626 share that earns rewards in crvUSD.
 
 scrvUSD is a savings share backed by [crvUSD](/reports/crvusd/). Depositors receive shares whose redemption value grows as rewards accrue. It is a NAV-accruing vault share, rather than a separate dollar-pegged stablecoin: one share currently redeems for **1.109939538 crvUSD**, and its dollar value also depends on crvUSD's market price.
 
+Curve directs a variable share of the fees paid by crvUSD borrowers through its FeeSplitter and [RewardsHandler](https://github.com/curvefi/scrvusd/blob/main/contracts/RewardsHandler.vy) into the vault. Donations can supplement those rewards. The vault gradually adds them to the crvUSD each share represents. Borrowing demand, interest rates, the share of fees Curve allocates and how much crvUSD is deposited affect what each holder earns. There is no fixed APY.
+
 At Ethereum block **26,211,046**, measured October 17, the vault held **14.824M crvUSD**, all idle, with no allocated strategy debt. Read-only redemption simulations succeeded through **100K crvUSD-equivalent**; separate indicative routes quoted approximately **99,871 USDC for 100K crvUSD**. The vault currently adds little exit friction, but it cannot protect holders from impairment of crvUSD.
 
 The assessed contract is **`0x0655977FEb2f289A4aB78af67BAB0d17aAb84367`** on Ethereum. This assessment covers the savings share itself; holding it through an LP or another vault adds separate withdrawal and counterparty risks.

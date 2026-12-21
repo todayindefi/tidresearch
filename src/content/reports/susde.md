@@ -144,6 +144,8 @@ live_dashboard_url: https://tidresearch.com/dashboards/?asset=susde
 
 <p>sUSDe is a share of Ethena’s staking vault. You deposit USDe and earn a share of the income Ethena distributes. You can earn more USDe per share and still lose dollars if USDe falls in price.</p>
 
+Ethena can allocate income from derivatives funding, differences between futures and spot prices, staking and lending to the vault. Distributions increase the USDe each share represents. Funding rates can turn negative and reduce what Ethena distributes, and a larger USDe claim does not guarantee a gain in dollars.
+
 ## 1 · Stability — 6.5
 
 <p>A rising USDe-per-share rate can coexist with a falling dollar value. The vault inherits the dollar risk of USDe.</p>

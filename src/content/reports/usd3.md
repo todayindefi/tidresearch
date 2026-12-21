@@ -35,6 +35,8 @@ An appreciating basket-backed RToken from Reserve Protocol on Ethereum.
 
 USD3, or Web 3 Dollar, holds a basket of yield-bearing dollar assets. Yield increases the basket claim per token rather than the number of tokens held. Its Ethereum address is [`0x0d86883FAf4FfD7aEb116390af37746F45b6f378`](https://etherscan.io/token/0x0d86883FAf4FfD7aEb116390af37746F45b6f378).
 
+In the October basket snapshot, borrowers paid interest through Aave, Compound and Morpho, and Sky savings positions earned distributions. Income increases the underlying assets that the basket shares represent. Changing rates or impairment in those positions can reduce the return.
+
 ⚠️ **Confirm the issuer and address:** [3Jane's USD3](/reports/usd3-3jane/) is an unrelated credit product with the same symbol.
 
 At the October 17 snapshot, the basket is SOUND and fully collateralized, supply is **1,570,684.89 USD3**, and the basket-unit NAV proxy is **$1.118011 per token**, implying approximately **$1.756 million** of capitalization. One watched Safe holds **66.37%** of supply. Current quotes support ordinary exits, while concentrated ownership and layered lending exposures constrain resilience under stress.

@@ -64,6 +64,8 @@ chain_overrides:
 
 <p>syrupUSDC is a share in a lending pool managed through Maple. Borrowers pay interest, which can increase the USDC value of each share. The biggest question for a withdrawing holder is how quickly the pool can turn its loans and other investments back into USDC.</p>
 
+Fees reduce the interest passed through to holders, and borrower defaults can reduce the USDC value of each share.
+
 ## 1 · Stability — 8.5
 
 <p>The share’s reference is its accrued USDC NAV, rather than a fixed $1. Secondary-market prices can trade above or below that reference, and a sale price can differ from the pool’s accounting value.</p>

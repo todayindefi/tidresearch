@@ -36,6 +36,8 @@ A strategy-backed savings token from Frax, with an administered share price deno
 
 sfrxUSD earns through lending and liquidity strategies while its quoted frxUSD value accrues at a configured rate. Holding it combines frxUSD's reserve exposure with the performance, liquidity and administration of those strategies. The displayed share price is not an independently calculated liquidation value.
 
+The protocol applies an administered savings rate that increases the frxUSD each share represents. Treasury interest, DeFi loan interest and hedged carry can contribute to income. The rate can change, and its benchmark does not establish how the assets were allocated or how much the strategies actually earned.
+
 Ethereum holders can use a cross-chain primary route through Fraxtal or sell on a secondary market. Direct Ethereum `deposit`, `mint`, `withdraw` and `redeem` entrypoints are disabled. At the measured block, a Curve sale returned frxUSD close to the administered price through $5M; continuing into USDT became materially more expensive around $1M.
 
 The October 15 issuer balance sheet reports **$38.026M assets against $37.969M net circulating claims**, leaving **$57,119**, or **15.04 basis points**, of surplus. Most assets are deployed rather than held as readily available redemption cash. Three signatures can exercise several important pricing, minting, upgrade and asset-recovery powers without an intervening execution delay.

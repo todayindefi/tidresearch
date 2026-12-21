@@ -1,0 +1,72 @@
+{
+  "policy_version": "public-report-policy-v3",
+  "all_passed": true,
+  "target": "production",
+  "checked_artifacts": [
+    {
+      "path": "/reports/cbeth/index.html",
+      "sha1": "a4a0930f022bd1ba41d6de13993c5daff90549b9",
+      "sha256": "afe5733066c95ceef0e51b66e4d7b4b5f963362ed4ad132cc2164ae849f8dfcb",
+      "strict_report_policy": true
+    },
+    {
+      "path": "/reports/ethplus/index.html",
+      "sha1": "455bc0ef8979ec0ccdd726206bb18bd9bb680953",
+      "sha256": "bc5b066f43a9c51ac92cc9465717346a959ada0ba7a478054eb6e45fec3814ee",
+      "strict_report_policy": true
+    },
+    {
+      "path": "/reports/fxsave/index.html",
+      "sha1": "d784f4d6bf1dcbdc25c4a6f96c43660ed6d96567",
+      "sha256": "0e5ae090d29169a89a9b0cf630b93e6611d8a012ab8692e8f7e828a08be4cca1",
+      "strict_report_policy": true
+    },
+    {
+      "path": "/reports/scrvusd/index.html",
+      "sha1": "58eae61538ed63b00c72c8f8ed0ccd46ad59855f",
+      "sha256": "d686e4992f56aef710a46f342c755e0c594b92e958eef3ea864864d3d124f8f2",
+      "strict_report_policy": true
+    },
+    {
+      "path": "/reports/sfrxusd/index.html",
+      "sha1": "8b5117169a1955c3c9d55677fbd7f9c2823213ac",
+      "sha256": "35d41b09904844cc05b4e720556a0b9beea861ad76722f544960da457f2a3f11",
+      "strict_report_policy": true
+    },
+    {
+      "path": "/reports/strcx/index.html",
+      "sha1": "8109e7e81765134d53892114f622122f92ba55ac",
+      "sha256": "4087497ee65b569436572abdd6b6a2fe507114c4ef498958315501b1cfa37578",
+      "strict_report_policy": true
+    },
+    {
+      "path": "/reports/susde/index.html",
+      "sha1": "b8e0e99804e3909fc19cc222fcc5b17084a27291",
+      "sha256": "0243310cfb7c910a5c2d02e189cf4da36906f42e75c8cd6cc86ef8de8dff39c2",
+      "strict_report_policy": true
+    },
+    {
+      "path": "/reports/syrupusdc/index.html",
+      "sha1": "3556a03fd591a7e2d3a6c0ef5fc28edb0aaa8d72",
+      "sha256": "e40b515ba4c5f3de7a6f311235316b4587d00a98dc898907adfb9753794dc9ba",
+      "strict_report_policy": true
+    },
+    {
+      "path": "/reports/weeth/index.html",
+      "sha1": "22834da1f0b4708a5629756bbf5b2bc940f4cb33",
+      "sha256": "165583f1dcef681623a2ae39b3cd9558da7e9edce240d9b3fc096cee2d23e1a1",
+      "strict_report_policy": true
+    },
+    {
+      "path": "/reports/wsteth/index.html",
+      "sha1": "5c4b59a8301a17e0c056f1e6e25d8c2c38f19b49",
+      "sha256": "f1075f4fbb7e82ac73c8446fe4ca4cbb1ac9578c93769422b30574f638ac23c9",
+      "strict_report_policy": true
+    }
+  ],
+  "editorial_reviewer": "TIDR",
+  "editorial_receipt_sha256": "aee339e916de6fd55f968f8a05a321911e7acd0ebb25e988046ed2a6e49e5bac",
+  "failures": [],
+  "migration_exemptions": false,
+  "no_deployment_performed": true
+}

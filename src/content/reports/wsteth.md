@@ -42,6 +42,8 @@ assessment_scope: Exact native Ethereum wstETH only. Remote representations and 
 
 <p>wstETH lets you hold Lido’s staked ether without your token balance changing each day. Staking rewards generally increase the amount of stETH each token represents. To spend the proceeds as ether, you still need to sell or go through Lido’s withdrawal process.</p>
 
+Ethereum validator rewards accrue to Lido’s pooled stake and flow through the stETH accounting underlying wstETH. Net rewards can increase the stETH each wstETH represents. Protocol fees and validator penalties reduce what holders earn.
+
 ## 1 · Stability — 8.5
 
 <p>The token tracks a staking claim measured in stETH. Its market value in ETH can still diverge from that claim.</p>
