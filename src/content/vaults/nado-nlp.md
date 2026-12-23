@@ -25,14 +25,14 @@ profile_component: nlp-nado
 product_id: 11
 quote_product_id: 0
 snapshot_block: null
-snapshot_at: '2026-12-23T01:46:01.986360+00:00'
-total_assets: 7559620.246118906
+snapshot_at: '2026-12-23T02:46:01.911342+00:00'
+total_assets: 7564502.364213834
 idle_assets: null
-largest_allocation_pct: 74.9989754301866
-gross_open_perp_notional: 43814.66361087464
+largest_allocation_pct: 75.00030169595703
+gross_open_perp_notional: 25789.084467649985
 overall_score: 4.0
-assessment_version: nado-nlp-vault-2026-12-23-v3
-evidence_version: sha256:52c89d637c7752cf526974fb8269952b30c74411d96df8ea0d0569cff070b2a3
+assessment_version: nado-nlp-vault-2026-12-23-v4
+evidence_version: sha256:d662ba2a53cbadc33818cc7dc22ef326c8132664caa37c3ebdf2e712f789d11c
 risk_areas:
   strategy_loss_allocation: 4.5
   controls_operation: 4.0
@@ -52,23 +52,30 @@ NLP is a USDT0-denominated position on Nado’s ledger, product 11. The three st
 
 ## NAV & stability
 
-**Recent returns were steady, but the longer record includes a much deeper drawdown.** Over the 30 days ending December 23 at 01:46 UTC, component NAV rose 1.96% in USDT0. The largest observed peak-to-trough decline was 0.047% across 716 readings. The longest gap was nearly 11 hours. These observations can miss intraday losses.
+**Recent returns were steady, but the longer record includes a much deeper drawdown.** Over the 30 days ending December 23 at 02:46 UTC, component NAV rose 1.96% in USDT0. The largest observed peak-to-trough decline was 0.047% across 716 readings. The longest gap was nearly 11 hours. These observations can miss intraday losses.
 
 A separate series of 352 published daily closes from November 17, 2025 through November 3, 2026 showed a 4.22% drawdown near inception. Differences in sampling and valuation make a direct comparison imprecise. Neither series includes an individual investor’s burn and transfer costs.
 
-At the December 23 observation, 7,559,620 USDT0 of net equity divided by 6,669,159 shares gave **1.133519 USDT0 per NLP**. This is the pool’s accounting value before exit costs. USDT0’s market price also affects the dollar return. [Pool data](https://api.prod.nado.xyz/gateway/v1/query?type=nlp_pool_info)
+At 02:46 UTC on December 23, 7,564,502 USDT0 of net equity divided by 6,673,569 shares gave **1.133502 USDT0 per NLP**. This is the pool’s accounting value before exit costs. USDT0’s market price also affects the dollar return. [Pool data](https://api.prod.nado.xyz/gateway/v1/query?type=nlp_pool_info)
 
 ## Backing & strategy
 
 The pool makes markets and can take priority in selected perpetual liquidations. The discount on acquired inventory can contribute to returns, but adverse price moves and funding costs can erase that margin. The exchange’s liquidation rules describe throttles that can pass further liquidations to external participants. They do not specify a maximum portfolio loss. [Liquidation rules](https://docs.nado.xyz/core/liquidations.md)
 
-| Strategy account | Equity share, December 23 at 01:46 UTC | Open perpetual notional |
+| Strategy account | Equity share, December 23 at 02:46 UTC | Open perpetual notional |
 | --- | ---: | ---: |
 | Pool 0 | 20.00% | 0 USDT0 |
-| Pool 1 | 75.00% | 43,815 USDT0 |
+| Pool 1 | 75.00% | 25,789 USDT0 |
 | Pool 2 | 5.00% | 0 USDT0 |
 
-Across 123 samples from December 18–23, gross open perpetual notional ranged from 0.15% to 0.80% of equity. The latest 15 positions represented 0.58%. This measures open perps only. It excludes spot borrowing, unfilled orders and inventory accumulated between observations.
+Across 124 samples from December 18–23, gross open perpetual notional ranged from 0.15% to 0.80% of equity. The latest reading was **0.34%**, down from 0.58% an hour earlier. The number of positions stayed at 15.
+
+| Open perpetual exposure, December 23 UTC | 01:46 | 02:46 |
+| --- | ---: | ---: |
+| Gross notional, USDT0 | 43,815 | 25,789 |
+| Net long notional, USDT0 | 35,435 | 9,923 |
+
+At 02:46 the pool held 17,856 USDT0 of longs against 7,933 USDT0 of shorts. The smaller net position reflects partial offset across markets. Different assets can move independently, so the net figure understates the inventory exposed to individual market moves. These readings exclude spot borrowing, unfilled orders and positions opened and closed between samples.
 
 Resting orders can change exposure quickly. A November 14 sample showed 33,911 USDT0 of open positions alongside 321 unfilled orders totaling 12.95 million USDT0 at their limit prices. Orders on opposite sides need not fill together. That historical figure measures quoted inventory, not actual leverage.
 
@@ -115,5 +122,5 @@ The area average is 4.5. We retain a half-point adjustment because a surge in li
 
 ## Revision history
 
-- December 23, 2026 · Reconciled native NAV, strategy weights and deployed controls. Separated exchange payments from NLP redemptions.
+- December 23, 2026 · Reconciled native NAV and deployed controls, and separated gross from net perpetual exposure. Separated exchange payments from NLP redemptions.
 - November 15, 2026 · Added dated order and portfolio evidence.

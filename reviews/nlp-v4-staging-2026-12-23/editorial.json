@@ -1,0 +1,16 @@
+{
+  "accepted": true,
+  "reviewer": "TIDR",
+  "summary_first": true,
+  "descriptive_axes": true,
+  "scores_and_dates_preserved": true,
+  "substantive_limits_preserved": true,
+  "yield_explanation_reviewed": true,
+  "sha256": {
+    "vaults/nado-nlp/index.html": "6603aa64ef9e62b1fe241279e09eb15f8dae53360b44091ac54506b9714c7a7f",
+    "vaults/index.html": "88384615ee44f7bf1d5dd54360bdfa34e6befdc1c472553279911b15aba5b18d"
+  },
+  "support_files": [
+    "vaults/index.html"
+  ]
+}

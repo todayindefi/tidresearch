@@ -1,0 +1,42 @@
+{
+  "all_passed": true,
+  "deploy": "6b2b3a7d251abd2b23c6000c",
+  "cases": [
+    {
+      "width": 390,
+      "theme": "light",
+      "hashes": {
+        "/vaults/nado-nlp/": "6603aa64ef9e62b1fe241279e09eb15f8dae53360b44091ac54506b9714c7a7f",
+        "/vaults/": "88384615ee44f7bf1d5dd54360bdfa34e6befdc1c472553279911b15aba5b18d"
+      },
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "hashes": {
+        "/vaults/nado-nlp/": "6603aa64ef9e62b1fe241279e09eb15f8dae53360b44091ac54506b9714c7a7f",
+        "/vaults/": "88384615ee44f7bf1d5dd54360bdfa34e6befdc1c472553279911b15aba5b18d"
+      },
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "hashes": {
+        "/vaults/nado-nlp/": "6603aa64ef9e62b1fe241279e09eb15f8dae53360b44091ac54506b9714c7a7f",
+        "/vaults/": "88384615ee44f7bf1d5dd54360bdfa34e6befdc1c472553279911b15aba5b18d"
+      },
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "hashes": {
+        "/vaults/nado-nlp/": "6603aa64ef9e62b1fe241279e09eb15f8dae53360b44091ac54506b9714c7a7f",
+        "/vaults/": "88384615ee44f7bf1d5dd54360bdfa34e6befdc1c472553279911b15aba5b18d"
+      },
+      "passed": true
+    }
+  ]
+}

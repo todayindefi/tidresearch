@@ -1,0 +1,57 @@
+[
+  {
+    "url": "https://api.prod.nado.xyz/gateway/v1/query?type=nlp_pool_info",
+    "http": "403",
+    "exit": 0
+  },
+  {
+    "url": "https://docs.nado.xyz/core/liquidations.md",
+    "http": "200",
+    "exit": 0
+  },
+  {
+    "url": "https://docs.nado.xyz/core/nlp.md",
+    "http": "200",
+    "exit": 0
+  },
+  {
+    "url": "https://docs.nado.xyz/developer-resources/api/archive-indexer/events.md",
+    "http": "200",
+    "exit": 0
+  },
+  {
+    "url": "https://docs.nado.xyz/developer-resources/api/withdrawing-on-chain.md",
+    "http": "200",
+    "exit": 0
+  },
+  {
+    "url": "https://explorer.inkonchain.com/block/64494040",
+    "http": "200",
+    "exit": 0
+  },
+  {
+    "url": "https://explorer.inkonchain.com/tx/0x1ef60e870df74751262bf3541c1bb7314a6e9a0bd7dbe55003fa33d06945ca61",
+    "http": "200",
+    "exit": 0
+  },
+  {
+    "url": "https://explorer.inkonchain.com/tx/0xed9d3abcdae60f1b42b23b8c2ac26d121833b1124da4956b2693bfd719f8d26d",
+    "http": "200",
+    "exit": 0
+  },
+  {
+    "url": "https://github.com/nadohq/nado-contracts/tree/3351aed926c58d295a7e1022fe9e30d23c879d4c/core/contracts",
+    "http": "200",
+    "exit": 0
+  },
+  {
+    "url": "https://hackenproof.com/programs/nado-smart-contracts",
+    "http": "200",
+    "exit": 0
+  },
+  {
+    "url": "https://www.nado.xyz/legal-docs/terms-of-use",
+    "http": "200",
+    "exit": 0
+  }
+]
