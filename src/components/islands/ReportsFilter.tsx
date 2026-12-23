@@ -9,7 +9,7 @@ export interface ReportRow {
   audience?: "retail" | "institutional";
   chains: string[];
   chain_labels: string[];
-  overall_score: number;
+  overall_score?: number;
   chain_scores?: Record<string, number | null>;
   assessment_version?: string;
   score_scope_label?: string;
@@ -51,7 +51,7 @@ function tone(s: number) {
 
 function scopedScore(r: ReportRow, chain: string): number | null {
   return chain !== "all" && r.chain_scores && Object.prototype.hasOwnProperty.call(r.chain_scores, chain)
-    ? r.chain_scores[chain] : r.overall_score;
+    ? r.chain_scores[chain] : (r.overall_score ?? null);
 }
 
 export default function ReportsFilter({

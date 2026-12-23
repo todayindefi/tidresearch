@@ -1,0 +1,46 @@
+{
+  "deploy": "6b2b36f8f75a70a8e73beccb",
+  "baseline": "6b2b318d7d390ec9dc0a128a",
+  "production_unchanged": "6b29f7ba3a900c1ff9c89610",
+  "changed": {
+    "/protocols/nado/index.html": "411f79d3cb2a654b05889476817d9b03781569b862cae6f176b6718a145a1cea",
+    "/vaults/nado-nlp/index.html": "cf4230d2acc2cdae41d2e8a1729753ea02b543fc9e24d5bf76723ce8156165ec",
+    "/vaults/index.html": "cfb732270cc10882068c4987c77d5fb055cc668b81e6b38aa298869e643ef166"
+  },
+  "unrelated_files_preserved": 293,
+  "all_passed": true,
+  "sources": {
+    "src/content/protocols/nado.md": "71e87e6979db4452ca6ea12d4af29346676d2417aa92e06cfc14861d7d9ee741",
+    "src/content/vaults/nado-nlp.md": "1f2b915e07a656971e748280711ac1c69e85bc741cdda1495f8976bd6871eb94"
+  },
+  "browser_cases": {
+    "pinned": 4,
+    "canonical": 4
+  },
+  "urls": [
+    "https://staging.tidresearch.com/protocols/nado/",
+    "https://staging.tidresearch.com/vaults/nado-nlp/"
+  ],
+  "source_http200": 25,
+  "source_exceptions": [
+    {
+      "url": "https://api.prod.nado.xyz/gateway/v1/query?type=all_products",
+      "http": "403",
+      "exit": 0
+    },
+    {
+      "url": "https://api.prod.nado.xyz/gateway/v1/query?type=insurance",
+      "http": "403",
+      "exit": 0
+    },
+    {
+      "url": "https://api.prod.nado.xyz/gateway/v1/query?type=nlp_pool_info",
+      "http": "403",
+      "exit": 0
+    }
+  ],
+  "protocol": "Six qualitative axes, unscored",
+  "nlp": "Assessed within scope, overall 4.0, four vault areas",
+  "protocol_index_unchanged": true,
+  "no_push": true
+}

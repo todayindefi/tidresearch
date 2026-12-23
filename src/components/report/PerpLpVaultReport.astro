@@ -1,0 +1,40 @@
+---
+import RiskBadge from "./RiskBadge.astro";
+const { data: v } = Astro.props;
+const areas = [
+  { key: "strategy_loss_allocation", label: "Strategy & Loss Allocation" },
+  { key: "controls_operation", label: "Controls & Operation" },
+  { key: "withdrawal_settlement", label: "Withdrawal & Settlement" },
+  { key: "external_dependencies", label: "External Dependencies" },
+];
+const amount = (n: number) => n.toLocaleString("en-US", { maximumFractionDigits: 3 });
+---
+<article class="container-page py-12" data-vault-report={v.slug} data-assessment-version={v.assessment_version} data-identity-kind={v.identity_kind} data-pool-id={v.pool_id} data-score-status={v.score_status} data-category="perp-lp">
+  <nav aria-label="Vault navigation" class="mb-6"><a class="text-sm text-primary" href="/vaults/">← Vault reports</a></nav>
+  <p class="text-sm text-muted-foreground mb-5">Perp LP · {v.protocol} / {v.slug === "nado-nlp" ? "Ink" : v.chain === "hypercore" ? "HyperCore" : "Arbitrum"}</p>
+  <div class="grid lg:grid-cols-[minmax(0,1fr)_300px] gap-10">
+    <div class="prose-report min-w-0"><slot /></div>
+    <aside class="bg-card border border-border p-6 space-y-6 lg:sticky lg:top-28 lg:self-start" aria-label="Vault score and identity">
+      <div><div class="eyebrow mb-2">Overall score</div><RiskBadge score={v.overall_score} size="lg" /><p class="text-sm text-muted-foreground mt-2">{v.score_status === "assessed" ? "Assessed within stated scope" : "Provisional scoped assessment"} · higher is safer</p></div>
+      <section aria-label="Four vault risk areas"><h2 class="eyebrow mb-3">Four vault risk areas</h2><div class="space-y-3">{areas.map((a) => <div class="flex justify-between items-center gap-3" data-vault-area={a.key} data-area-score={v.risk_areas[a.key]}><span class="text-sm text-muted-foreground">{a.label}</span><RiskBadge score={v.risk_areas[a.key]} size="sm" /></div>)}</div></section>
+      <dl class="text-sm space-y-4 [overflow-wrap:anywhere]">
+        <div><dt class="eyebrow mb-1">Category</dt><dd>Perp LP</dd></div>
+        <div><dt class="eyebrow mb-1">Identity</dt><dd>{v.slug === "nado-nlp" ? <>{v.pool_id} · Ink {v.chain_id}<br />Exchange-ledger product {v.product_id}</> : v.slug === "hlp" ? <>Native HyperCore system vault<br /><code>{v.system_vault_id}</code></> : <>Arbitrum {v.chain_id} · collateral book 3<br /><a class="text-primary" href={`https://arbiscan.io/address/${v.vault_address}`}>{v.vault_address}</a></>}</dd></div>
+        {v.identity_kind === "exchange-ledger" && <div><dt class="eyebrow mb-1">External share-token address</dt><dd>Not established</dd></div>}
+        {v.slug === "gusdc" && <div><dt class="eyebrow mb-1">Supporting settlement diamond</dt><dd><a class="text-primary" href={`https://arbiscan.io/address/${v.strategy_address}`}>{v.strategy_address}</a><br />Not an independent strategy fund</dd></div>}
+        <div><dt class="eyebrow mb-1">{v.slug === "hlp" ? "Reported portfolio value" : v.slug === "gusdc" ? "totalAssets accounting getter" : "Accounting NAV"}</dt><dd>{amount(v.total_assets)} {v.denomination}</dd></div>
+        <div><dt class="eyebrow mb-1">Idle execution-ready cash</dt><dd>Unmeasured · not zero</dd></div>
+        {v.slug === "nado-nlp" && v.gross_open_perp_notional !== undefined && <>
+          <div><dt class="eyebrow mb-1">Gross open perps · dated snapshot</dt><dd>{amount(v.gross_open_perp_notional)} USDT0<br />{(v.gross_open_perp_notional / v.total_assets).toFixed(6)}× accounting equity</dd></div>
+          {v.unfilled_quote_count !== undefined && v.unfilled_quote_limit_notional !== undefined && <div><dt class="eyebrow mb-1">Unfilled quote limits · dated snapshot</dt><dd>{v.unfilled_quote_count} quotes · {amount(v.unfilled_quote_limit_notional)} USDT0<br />{(v.unfilled_quote_limit_notional / v.total_assets).toFixed(3)}× accounting equity<br />Limit-price notional; not positions or debt</dd></div>}
+        </>}
+        <div><dt class="eyebrow mb-1">{v.slug === "gusdc" ? "Largest strategy allocation" : v.slug === "nado-nlp" ? "Future exposure ceiling" : "Gross leverage"}</dt><dd>Unmeasured</dd></div>
+        <div><dt class="eyebrow mb-1">Executable wallet payout</dt><dd>Unmeasured</dd></div>
+        <div><dt class="eyebrow mb-1">Observation</dt><dd>{v.slug === "nado-nlp" ? "Producer sequencer/API" : v.slug === "hlp" ? "Public API · local receive clock" : "Public producer snapshot"}<br />{v.snapshot_at.toISOString().replace("T", " ")}<br />{v.snapshot_block === null ? "Not chain-pinned" : <a class="text-primary" href={`https://arbiscan.io/block/${v.snapshot_block}`}>Block {v.snapshot_block}</a>}</dd></div>
+        <div><dt class="eyebrow mb-1">Assessment date</dt><dd>{v.last_verified.toISOString().slice(0,10)}</dd></div>
+        {v.last_revised && <div><dt class="eyebrow mb-1">Targeted evidence revision</dt><dd>{v.last_revised.toISOString().slice(0,10)}{v.score_status === "provisional_scoped" ? " · observation and scores unchanged" : ""}</dd></div>}
+      </dl>
+      <a class="block text-primary text-sm" href="/vaults/methodology/">Vault methodology →</a>
+    </aside>
+  </div>
+</article>

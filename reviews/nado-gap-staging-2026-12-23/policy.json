@@ -1,0 +1,30 @@
+{
+  "policy_version": "public-report-policy-v3",
+  "all_passed": true,
+  "target": "staging",
+  "checked_artifacts": [
+    {
+      "path": "/protocols/nado/index.html",
+      "sha1": "f2ef5df39ec1ac4bac95d67d0c2034832e590b44",
+      "sha256": "411f79d3cb2a654b05889476817d9b03781569b862cae6f176b6718a145a1cea",
+      "strict_report_policy": true
+    },
+    {
+      "path": "/vaults/index.html",
+      "sha1": "278c1484e024297866dc124c3cf34259490f5ba7",
+      "sha256": "cfb732270cc10882068c4987c77d5fb055cc668b81e6b38aa298869e643ef166",
+      "strict_report_policy": false
+    },
+    {
+      "path": "/vaults/nado-nlp/index.html",
+      "sha1": "1c919979b6b620a0f1d0b0f755f7dfd9e68aad01",
+      "sha256": "cf4230d2acc2cdae41d2e8a1729753ea02b543fc9e24d5bf76723ce8156165ec",
+      "strict_report_policy": true
+    }
+  ],
+  "editorial_reviewer": "TIDR",
+  "editorial_receipt_sha256": "c263d22490b69d03a4439ee5b4025ee947b3528bad777e3782a791f51a243a1a",
+  "failures": [],
+  "migration_exemptions": false,
+  "no_deployment_performed": true
+}

@@ -1,0 +1,47 @@
+---
+import axisTitles from "@/lib/protocol-report-axes.json";
+
+interface Props {
+  headings: { depth: number; slug: string; text: string }[];
+  scope: string;
+  lastVerified?: Date;
+  lastRevised?: Date;
+}
+
+const { headings, scope, lastVerified, lastRevised } = Astro.props;
+const sections = axisTitles.map((title, index) => {
+  const heading = headings.find((item) => item.depth === 2 && item.text === title);
+  if (!heading) throw new Error(`Missing protocol risk section: ${title}`);
+  return { number: index + 1, title, slug: heading.slug };
+});
+const day = (value: Date) => value.toISOString().slice(0, 10);
+---
+
+<aside data-protocol-risk-sidebar class="bg-card border border-border p-6 space-y-4 text-sm">
+  <nav aria-label="Protocol risk contents">
+    <h2 class="eyebrow mb-3">Risk analysis</h2>
+    <ol class="space-y-2">
+      {sections.map(({ number, title, slug }) => (
+        <li><a href={`#${slug}`} data-protocol-axis={number}>{number}. {title}</a></li>
+      ))}
+    </ol>
+  </nav>
+  <div class="border-t border-border pt-3">
+    <p class="eyebrow mb-2">Scope</p>
+    <p>{scope}</p>
+    {lastRevised && <p class="mt-2">Targeted review <time datetime={day(lastRevised)}>{day(lastRevised)}</time></p>}
+    {lastVerified && <p class="mt-2">Last full verification <time datetime={day(lastVerified)}>{day(lastVerified)}</time></p>}
+  </div>
+</aside>
+
+<style is:inline>
+  @media (max-width: 1023px) {
+    [data-protocol-sidebar-position] { grid-row: 1; }
+  }
+  [data-protocol-format="six-axis"] .prose-report table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+  [data-protocol-format="six-axis"] .prose-report h2 { scroll-margin-top: 6rem; }
+</style>

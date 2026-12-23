@@ -350,13 +350,16 @@ const tradfiEquity = z.object({
 const protocolReport = z.object({
   ...common,
   last_verified: z.coerce.date(),
+  framework_version: z.literal("protocol-risk/2").optional(),
+  assessment_scope: z.string().optional(),
+  overall_score: score.optional(),
   asset: z.never().optional(),
   protocol: z.string(),
   category: z.literal("protocol"),
   protocol_category: z.string().optional(),
-  contract_score: score,
-  economic_score: score,
-  project_score: score,
+  contract_score: score.optional(),
+  economic_score: score.optional(),
+  project_score: score.optional(),
   score_weights: z
     .object({
       contract: z.number(),
@@ -378,6 +381,12 @@ const protocolReport = z.object({
   incident_history: z.boolean().optional(),
   is_fork: z.boolean().optional(),
   fork_of: z.string().optional(),
+}).superRefine((v, ctx) => {
+  const scores = [v.overall_score, v.contract_score, v.economic_score, v.project_score];
+  const valid = v.framework_version === "protocol-risk/2"
+    ? Boolean(v.assessment_scope?.trim()) && scores.every((score) => score === undefined) && !v.score_weights
+    : scores.every((score) => typeof score === "number");
+  if (!valid) ctx.addIssue({ code: z.ZodIssueCode.custom, message: "Protocol grade fields must match the declared report format" });
 });
 
 const vaultReport = z.object({
@@ -394,10 +403,50 @@ const vaultReport = z.object({
   published: z.boolean().default(true), production: z.boolean().default(false),
 });
 
+const perpLpVaultReport = z.object({
+  vault: z.string(), symbol: z.string(), slug: z.enum(["nado-nlp", "hlp", "gusdc"]),
+  protocol: z.string(), category: z.literal("perp-lp"),
+  identity_kind: z.enum(["exchange-ledger", "erc20-vault"]),
+  chain: z.string(), chain_id: z.number().int().positive().optional(),
+  pool_id: z.string().optional(), product_id: z.number().int().optional(), quote_product_id: z.number().int().optional(),
+  system_vault_id: z.string().regex(/^0x[0-9a-fA-F]{40}$/).optional(),
+  vault_address: z.string().regex(/^0x[0-9a-fA-F]{40}$/).nullable(),
+  strategy_address: z.string().regex(/^0x[0-9a-fA-F]{40}$/).nullable(),
+  denomination: z.string(), assessment_status: z.literal("reviewed"),
+  score_status: z.enum(["provisional_scoped", "assessed"]), risk_summary: z.string(),
+  evidence_version: z.string().regex(/^sha256:[0-9a-f]{64}$/).optional(),
+  date: z.coerce.date(), last_verified: z.coerce.date(),
+  snapshot_block: z.number().int().positive().nullable(), snapshot_at: z.coerce.date(),
+  total_assets: z.number().positive(), idle_assets: z.null(),
+  largest_allocation_pct: z.number().min(0).max(100).nullable(),
+  risk_areas: z.object({
+    strategy_loss_allocation: score,
+    controls_operation: score,
+    withdrawal_settlement: score,
+    external_dependencies: score,
+  }),
+  last_revised: z.coerce.date().optional(),
+  gross_open_perp_notional: z.number().nonnegative().optional(),
+  unfilled_quote_count: z.number().int().nonnegative().optional(),
+  unfilled_quote_limit_notional: z.number().nonnegative().optional(),
+  overall_score: score, assessment_version: z.string(),
+  published: z.boolean().default(true), production: z.literal(false).default(false),
+}).superRefine((v, ctx) => {
+  const invalid = v.slug === "nado-nlp"
+    ? v.identity_kind !== "exchange-ledger" || v.pool_id !== "ink:nlp" || v.chain !== "ink" || v.chain_id !== 57073 || v.product_id !== 11 || v.quote_product_id !== 0 || v.vault_address !== null || v.strategy_address !== null || v.snapshot_block !== null
+    : v.slug === "hlp"
+    ? v.identity_kind !== "exchange-ledger" || v.pool_id !== "hypercore:0xdfc24b077bc1425ad1dea75bcb6f8158e10df303" || v.system_vault_id !== "0xdfc24b077bc1425ad1dea75bcb6f8158e10df303" || v.chain !== "hypercore" || v.vault_address !== null || v.strategy_address !== null || v.snapshot_block !== null
+    : v.identity_kind !== "erc20-vault" || v.chain !== "arbitrum" || v.chain_id !== 42161 || v.vault_address !== "0xd3443ee1e91af28e5fb858fbd0d72a63ba8046e0" || v.strategy_address !== "0xff162c694eaa571f685030649814282ea457f169" || v.snapshot_block === null;
+  if (v.score_status === "assessed" && (v.slug !== "nado-nlp" || !v.evidence_version)) {
+    ctx.addIssue({ code: z.ZodIssueCode.custom, message: "Assessed Perp LP status requires the scoped Nado NLP evidence digest" });
+  }
+  if (invalid) ctx.addIssue({ code: z.ZodIssueCode.custom, message: "Perp LP identity does not match the selected product" });
+});
+
 export const collections = {
   vaults: defineCollection({
     loader: glob({ pattern: "**/*.md", base: "./src/content/vaults" }),
-    schema: vaultReport,
+    schema: z.union([perpLpVaultReport, vaultReport]),
   }),
   reports: defineCollection({
     loader: glob({ pattern: "**/*.md", base: "./src/content/reports" }),

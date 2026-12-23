@@ -3,6 +3,7 @@ import { isDependency, DEPENDENCY_NOTE } from "@/lib/dashboards";
 import BaseLayout from "./BaseLayout.astro";
 import RiskSidebar from "@/components/report/RiskSidebar.astro";
 import DashboardEmbed from "@/components/report/DashboardEmbed.astro";
+import ProtocolRiskSidebar from "@/components/report/ProtocolRiskSidebar.astro";
 import ScoreHero from "@/components/report/ScoreHero.astro";
 import StickyToc from "@/components/report/StickyToc.astro";
 import CollapsibleSections from "@/components/report/CollapsibleSections.astro";
@@ -30,6 +31,7 @@ const { data, hasDashboard = false, headings = [], dashboardUrl } = Astro.props;
 const dependency = isDependency(data);
 const reportName = data.protocol ?? data.asset;
 const isProtocol = data.category === "protocol";
+const qualitativeProtocol = isProtocol && data.framework_version === "protocol-risk/2";
 const collectionPath = isProtocol ? "/protocols" : "/reports";
 const description = `${reportName} risk assessment — ${data.category.replace("-", " ")} | TID Research`;
 
@@ -41,12 +43,12 @@ const description = `${reportName} risk assessment — ${data.category.replace("
 const liveDashboardUrl: string | undefined = data.live_dashboard_url;
 const pdfComingSoon: boolean = Boolean(data.pdf_coming_soon);
 const hasCta = Boolean(dashboardUrl) || pdfComingSoon;
-const isInstitutional = data.audience === "institutional";
+const isInstitutional = data.audience === "institutional" && !qualitativeProtocol;
 const showTrustDisclaimer: boolean = Boolean(data.trust_disclaimer);
 ---
 
 <BaseLayout title={`${reportName} — Risk Assessment | TID Research`} description={description}>
-  <article class={`container-page py-12 ${isInstitutional ? "institutional-report" : ""}`}>
+  <article data-protocol-format={qualitativeProtocol ? "six-axis" : undefined} class={`container-page py-12 ${isInstitutional ? "institutional-report" : ""}`}>
     <div class="mb-8 print-hide flex items-center justify-between gap-4">
       <a
         href={collectionPath}
@@ -128,7 +130,7 @@ const showTrustDisclaimer: boolean = Boolean(data.trust_disclaimer);
               <p class="text-muted-foreground text-sm mt-2 max-w-2xl">{DEPENDENCY_NOTE}</p>
             </div>
           )}
-          {isProtocol && <ScoreHero data={data} />}
+          {isProtocol && !qualitativeProtocol && <ScoreHero data={data} />}
           <div class="prose-report">
             <slot />
             {hasDashboard && (
@@ -168,8 +170,8 @@ const showTrustDisclaimer: boolean = Boolean(data.trust_disclaimer);
             </section>
           )}
         </div>
-        <div class="lg:sticky lg:top-28 lg:self-start">
-          <RiskSidebar data={data} dashboardUrl={dashboardUrl} />
+        <div class="lg:sticky lg:top-28 lg:self-start" data-protocol-sidebar-position={qualitativeProtocol ? true : undefined}>
+          {qualitativeProtocol ? <ProtocolRiskSidebar headings={headings} scope={data.assessment_scope} lastVerified={data.last_verified} lastRevised={data.last_revised} /> : <RiskSidebar data={data} dashboardUrl={dashboardUrl} />}
         </div>
       </div>
     )}
